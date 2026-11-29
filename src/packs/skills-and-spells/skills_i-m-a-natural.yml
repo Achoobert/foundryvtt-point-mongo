@@ -1,0 +1,41 @@
+_id: Wde3lEY4JQ5ycFfH
+_key: '!items!Wde3lEY4JQ5ycFfH'
+name: I'm a natural!
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Natural talent on demand: a temporary bonus rank in your other skills for a scene. Governed by Constitution.</em></p><p>You''re that obnoxious person who is just oddly good at everything you do... choose 1 of your other skills and give it +1 to its rank.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/skills/i-m-a-natural">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: Touch
+  cooldown: ''
+  limitations: Cannot exceed a skill above Rank 15
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: bTtawJkrnVtcc4eE
+      rankThreshold: 5
+      description: <p>Increase bonus to two skills</p>
+    - id: lkdAiy8pEsF9UXOE
+      rankThreshold: 10
+      description: <p>Increase bonus from +1 to +2</p>
+    - id: 4irlohmT6CvgaNcd
+      rankThreshold: 15
+      description: <p>Increase bonus to three skills and from +2 to +3</p>
+flags:
+  point-mongo:
+    id: 1418
+    category: skills
+    slug: i-m-a-natural
+    url: https://pointmongo.com/browse/skills/i-m-a-natural
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1786069Z'
+    needsRestat: false
+    missingFields: []

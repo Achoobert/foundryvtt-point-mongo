@@ -1,0 +1,23 @@
+_id: VFGXifPpSL7wu5ve
+_key: '!items!VFGXifPpSL7wu5ve'
+name: Sufferfest Naturalist
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Druid class for the burned-out gifted kid who ran off to the mountains, trading Charisma for brains, brawn and a kit of earth and water skills.</em></p><p>Well, well, well, if it isn''t the former "gifted" child! Your constant strive for perfection has led you to a life of academic overachievement, exercise addiction, and social reclusion, but you have a solution! Instead of therapy, you pretend your problems don''t exist by escaping to the mountains and spending time disconnected in nature. This druid-based class combines your brains, brawn, and connection to Mother Earth, manifesting in a wide, elementally-focused skill set and reliance on high intelligence and constitution. While your knowledge is vast, it is a narrow skillset, and the lonely independent pursuit of your studies has caused your charisma to take a hit. This is the class for independent, athletic nerds who are oddly in tune with the outdoors, best away from general society.</p><table><tbody><tr><th>Prerequisites</th><td>Vertebrate classes only; cannot have a milk allergy/intolerance and must be able to swim</td></tr><tr><th>Bonus box</th><td>Earth Hobby Box</td></tr><tr><th>Build points</th><td>35</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Intelligence</li><li>+3 Constitution</li><li>+2 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+4 I''m a natural! Skill</li><li>+2 Unarmed Combat Skill</li><li>+2 Nature''s Breath Spell</li><li>+2 Spore Burst Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Your Mana recovers at twice the normal rate in a natural environment <em>(minor)</em></li><li>You can breathe underwater <em>(moderate)</em></li><li>+1 Rank to a linked group of five Skills (Alter Terrain, Tidal Force, Return to Earth, Drink your milk!, I''m a natural!) <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Limited choice of weapons: Quarterstaff only, Unarmed Combat unaffected <em>(2 pt)</em></li><li>Disadvantage on all Charisma-based Skills <em>(2 pt)</em></li><li>+1 Mana cost for Spells not favored by your Class <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/classes/sufferfest-naturalist">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Druid
+  prerequisites: Vertebrate classes only; cannot have a milk allergy/intolerance and must be able to swim
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1413
+    category: classes
+    slug: sufferfest-naturalist
+    url: https://pointmongo.com/browse/classes/sufferfest-naturalist
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1726495Z'
+    needsRestat: false
+    missingFields: []

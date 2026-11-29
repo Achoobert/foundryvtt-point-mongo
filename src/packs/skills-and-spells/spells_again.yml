@@ -5,14 +5,15 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><strong>Missing:</strong> type (Attack or Passive)</p><p><em>An Enchantment spell that forces a mob or crawler to repeat their last action, scaling into extra repeated turns.</em></p><p><strong>School:</strong> Enchantment · <strong>AoE:</strong> 1 target within earshot · <strong>Duration:</strong> 1 round · <strong>Cost:</strong> 10 MP</p><p>Lv1: target repeats their last action next turn, +1 bonus per spell level. Lv5: repeats over the next two turns. Lv10: adds a bonus action to repeat (-5 to succeed). Lv15: bonus-action repeat with no penalty.</p><hr><p><em>Source: Community submission — Alex (Crawler #1736). From <a href="https://pointmongo.com/browse/spells/again">Point Mongo</a>.</em></p>'
+  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>An Enchantment spell that forces a mob or crawler to repeat their last action, scaling into extra repeated turns.</em></p><p><strong>School:</strong> Enchantment · <strong>AoE:</strong> 1 target within earshot · <strong>Duration:</strong> 1 round · <strong>Cost:</strong> 10 MP</p><p>Lv1: target repeats their last action next turn, +1 bonus per spell level. Lv5: repeats over the next two turns. Lv10: adds a bonus action to repeat (-5 to succeed). Lv15: bonus-action repeat with no penalty.</p><hr><p><em>Source: Community submission — Alex (Crawler #1736). From <a href="https://pointmongo.com/browse/spells/again">Point Mongo</a>.</em></p>'
   governingStat: int
   manaCost: 10
   range: Earshot
   duration: 1 Round
   cooldown: ''
-  isPassive: false
-  castingKeywords: []
+  isPassive: true
+  castingKeywords:
+    - passive
   favoredClasses: []
   baseDamage:
     dice: ''
@@ -39,7 +40,6 @@ flags:
       - dcc-ccs
       - spells
       - enchantment
-    updatedAt: '2026-09-08T02:59:11.8306673Z'
+    updatedAt: '2026-11-28T17:19:55.1489614Z'
     needsRestat: true
-    missingFields:
-      - type (Attack or Passive)
+    missingFields: []

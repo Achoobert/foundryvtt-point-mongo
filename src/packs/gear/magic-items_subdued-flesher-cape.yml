@@ -1,0 +1,19 @@
+_id: 5Qgnmj4SC4Qfi5B8
+_key: '!items!5Qgnmj4SC4Qfi5B8'
+name: Subdued Flesher Cape
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A tamed Flesher worn as a cape and held in check by its marble clasp: it smothers your enemies and raises skeletons for you, until the clasp breaks.</em></p><p>This cape is made from a tamed Flesher. The marble clasp on this cape keeps the Flesher under your will. It lacks self autonomy in this state but can act under your orders smothering a target or reviving skeletal remains to serve you.</p><p>WARNING: (Seriously ... Read this)</p><p>If the Marble Clasp keeping the Flesher placid is broken the Flesher will revert to its natural form and act accordingly...which will likely end with someone''s skeleton being stolen and we don''t want that (wink).</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr><tr><th>Limitations</th><td>If Marble clasp is broken it reverts to a normal enemy Flesher</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Constitution</li><li>Smother: Flesher makes an Opposed Dexterity Check with the Target. If the Target fails it suffers the Suffocation debuff until it wins an Opposed Dexterity Check at the cost of an action. Cooldown: Once per combat.</li><li>Suffocation Debuff: Takes 1D6+F Necrotic/Psychic (half and half) Damage  per round afflicted until an Opposed Dexterity Check is passed at the cost of an action.</li><li>Boned: You reanimate 1xF number of skeletal remains to become minions under your control for a duration of 1.5xF minutes before they turn to bone meal. Cooldown: 6 hours</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/subdued-flesher-cape">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1410
+    category: magic-items
+    slug: subdued-flesher-cape
+    url: https://pointmongo.com/browse/magic-items/subdued-flesher-cape
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.0023313Z'
+    needsRestat: false
+    missingFields: []

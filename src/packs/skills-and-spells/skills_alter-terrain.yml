@@ -1,0 +1,41 @@
+_id: V7z1GvuAw1uW0wCJ
+_key: '!items!V7z1GvuAw1uW0wCJ'
+name: Alter Terrain
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Reshape the dirt, sand and stone around you, from erasing footprints to turning a tower wall into sand or diamond. Governed by Constitution.</em></p><p>You don''t let the environment change you, you change the environment! Well, sort of... You can make slight modifications to natural materials (dirt, sand, mud, soil, clay, etc.). Below Rank 5, the most you can accomplish are simple tasks, like erasing footprints, raising a mound a foot high, or making a hole a foot deep.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/skills/alter-terrain">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 5 feet
+  cooldown: ''
+  limitations: Both the user and the target material must be touching the ground (until Rank 10, though the user must always remain grounded)
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: XTzSYuqJ4hulsqpd
+      rankThreshold: 5
+      description: <p>You can now manipulate things much bigger now, going from 1 foot to 5 foot</p>
+    - id: tBsL19EaZ5Ow3sbB
+      rankThreshold: 10
+      description: <p>You can launch loose earth (sand, gravel, soil) up to 15 feet away, but it will not do damage</p>
+    - id: xLfveH3RxwwMEciF
+      rankThreshold: 15
+      description: <p>You can change the composition of your material, though it must remain earth-based; turn that tower's wall into a pile of sand about to fall or reinforce it by turning it into impenetrable diamond!</p>
+flags:
+  point-mongo:
+    id: 1414
+    category: skills
+    slug: alter-terrain
+    url: https://pointmongo.com/browse/skills/alter-terrain
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1747125Z'
+    needsRestat: false
+    missingFields: []

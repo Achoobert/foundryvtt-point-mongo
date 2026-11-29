@@ -1,0 +1,44 @@
+_id: 190vjgFK9sogdU1a
+_key: '!items!190vjgFK9sogdU1a'
+name: Spore Burst
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>A burst of spores that infects a target with a random affliction, from sleepiness to hallucinations, and at high Ranks hands you control of it. Governed by Intelligence.</em></p><p>You''re actually a pretty fun guy who happens to have an affinity for fungi! You release a burst of spores around you, with their effects changing by rank. On a success, the target is infected. Roll a d6 for the effect, which you can''t choose: 1 - Sleepy (Disadvantage on attacks), 2 - Paralysis (loses its next action), 3 - Poison (damage over time), 4 - Blind, 5 - Hallucination (acts randomly for 1 round), 6- Sneezing fit (Disadvantage on Evade)</p><table><tbody><tr><th>Limitations</th><td>For Ranks 10 and 15: One target at a time; infecting a second target ends the first infection. Bosses are immune to control.</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/spells/spore-burst">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 10
+  range: 15 feet
+  duration: 1 minute
+  cooldown: 5 minutes
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Druid
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: Bw78bhB937LMnBzp
+      rankThreshold: 5
+      description: <p>Spell range increases to 30 feet</p>
+    - id: gjqrHT9bFZDf6In0
+      rankThreshold: 10
+      description: <p>Leaves lasting poison damage that continues after the spell ends, the target takes 1 Spore Burst Rank damage die of Poison damage at the start of each round</p>
+    - id: p13BntEc4giugpYh
+      rankThreshold: 15
+      description: <p>You control the target for the spell's duration</p>
+flags:
+  point-mongo:
+    id: 1412
+    category: spells
+    slug: spore-burst
+    url: https://pointmongo.com/browse/spells/spore-burst
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1518899Z'
+    needsRestat: false
+    missingFields:
+      - base damage

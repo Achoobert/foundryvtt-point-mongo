@@ -1,0 +1,41 @@
+_id: VMQyMZ45aKx1mGIP
+_key: '!items!VMQyMZ45aKx1mGIP'
+name: Mascot
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>A party-wide boost whenever your pet draws blood, bigger and longer-lasting when it gets the kill.</em></p><p>Party gains a 5% buff to constitution and dexterity for 1 minute whenever your pet damages an enemy. This extends to 5 minutes when your pet kills an enemy. This effect does not stack.</p><table><tbody><tr><th>Category</th><td>Passive</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/mascot">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  category: passive
+  attackType: ''
+  isPassive: true
+  range: 50 ft
+  cooldown: ''
+  limitations: Must have a pet
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: chziZ6wnpbk4WQfB
+      rankThreshold: 5
+      description: <p>Extend duration to 5 minutes for damaging a foe and 30 minutes for killing a foe.</p>
+    - id: iFjBy1MmavoQmob8
+      rankThreshold: 10
+      description: <p>Increase buff from 5% to 10%. Party deals d6 additional damage to enemies your pet damages for the duration of the buff.</p>
+    - id: 87N85kawWVh8SwFE
+      rankThreshold: 15
+      description: <p>Extend duration to 1 hour on kill. Increase bonus damage to enemies your pet damages to 2d6.</p>
+flags:
+  point-mongo:
+    id: 1419
+    category: skills
+    slug: mascot
+    url: https://pointmongo.com/browse/skills/mascot
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1796313Z'
+    needsRestat: false
+    missingFields: []

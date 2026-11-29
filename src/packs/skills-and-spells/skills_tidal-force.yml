@@ -1,0 +1,41 @@
+_id: h0poQgsmO4gb80KO
+_key: '!items!h0poQgsmO4gb80KO'
+name: Tidal Force
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Whip moving water into stronger currents and bigger waves, and at high Ranks pull water out of thin air. Governed by Constitution.</em></p><p>You''re used to catching waves, now make some! Amplify existing water movement (current, tide, waves, rain; will not work on still water).</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/skills/tidal-force">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 10 feet
+  cooldown: ''
+  limitations: User must be physically touching the water being targeted.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: ImgJACGbLIIUY16n
+      rankThreshold: 5
+      description: <p>Increase the effect of the water being targeted (faster flow, larger waves, heavier rainfall)</p>
+    - id: 9lCNjrqqpDbelUk1
+      rankThreshold: 10
+      description: <p>Lift water from the ground or concentrate it from rain; launchable up to 20 feet</p>
+    - id: PKqiT1P3mWJB5R2V
+      rankThreshold: 15
+      description: <p>If there's no water present, pull it from the air! If you can condense water vapor, you can also freeze water or boil it too, just sayin...</p>
+flags:
+  point-mongo:
+    id: 1415
+    category: skills
+    slug: tidal-force
+    url: https://pointmongo.com/browse/skills/tidal-force
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.175777Z'
+    needsRestat: false
+    missingFields: []

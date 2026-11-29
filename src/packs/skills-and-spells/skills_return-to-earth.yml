@@ -1,0 +1,41 @@
+_id: hdFEt69cuT3O0K5T
+_key: '!items!hdFEt69cuT3O0K5T'
+name: Return to Earth
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Rot anything that isn''t alive into dust with a touch, from an enemy''s sword up to a whole building. Governed by Constitution.</em></p><p>It''s a cycle, man! With a simple touch, speed up the decay process, and turn something into dust or soil in 2 minutes; this includes an opponent''s armor or weapon, size-permitting!</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/skills/return-to-earth">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: Touch
+  cooldown: ''
+  limitations: Cannot be used on living things, plants included; limited to hand-sized objects
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: epnggXsFtg2kL8jo
+      rankThreshold: 5
+      description: <p>Increase limitation to body-sized objects</p>
+    - id: wshPIdZzUhf9RjRX
+      rankThreshold: 10
+      description: <p>Decrease decay time to 1 minute</p>
+    - id: UZZUCmhgXs17zkXZ
+      rankThreshold: 15
+      description: <p>Building-sized objects are now afflicted by your touch, though decay can take up to 5 minutes, depending on the object size</p>
+flags:
+  point-mongo:
+    id: 1416
+    category: skills
+    slug: return-to-earth
+    url: https://pointmongo.com/browse/skills/return-to-earth
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1766722Z'
+    needsRestat: false
+    missingFields: []

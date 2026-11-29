@@ -1,0 +1,23 @@
+_id: MVnzZ4eUG7cnRvKM
+_key: '!items!MVnzZ4eUG7cnRvKM'
+name: Owlin
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A grounded, water-shy cousin of the Skyfowl, quick on its feet and keen of eye, with working hands at the ends of its wings.</em></p><p>A distant relation of the Skyfowl, Owlin possess the relative fragility of avian races while lacking almost all of their flying ability.    Sometimes referred to as "Grounded" by other avians, they tend to inhabit arid, open environments and often make their homes on or under the ground.</p><p>Unlike skyfowl, they also have working hands at the ends of their wings. So they have that going for them, which is nice. These guys are quick on their feet, keen of eye, and tend to be very hydrophobic.</p><table><tbody><tr><th>Size</th><td>Petite (3)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 dexterity</li><li>+4 intelligence</li><li>-2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+ 2 Move Silently</li><li>+2 Talon Strike</li><li>+3 Perception</li></ul><p><strong>Benefits</strong></p><ul><li>Darkvision <em>(minor)</em></li><li>+5ft to movement <em>(minor)</em></li><li>Limited Flight - can fly up [dex] feet once every hour <em>(minor)</em></li><li>advantage on vision based perception checks <em>(moderate)</em></li><li>natural weapon - foot claws, d6 + str damage <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage to checks involving swimming or checks made while in water <em>(2 pt)</em></li><li>Grounded - disadvantage to charisma checks with skyfowl and other avian species <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/owlin">Point Mongo</a>.</em></p>'
+  size: Petite (3)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1411
+    category: races
+    slug: owlin
+    url: https://pointmongo.com/browse/races/owlin
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1245402Z'
+    needsRestat: false
+    missingFields: []

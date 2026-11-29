@@ -1,0 +1,41 @@
+_id: fRRlatU4Jykz1HLl
+_key: '!items!fRRlatU4Jykz1HLl'
+name: Drink your milk!
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Chug milk from your inventory for a coin-flip boost: extra DR or harder Strength-based hits. Governed by Constitution.</em></p><p>You were raised on a glass of milk a day, the lactose intolerant fear you... you can instantly drink milk from your inventory by making a Con check. If successful, you receive either a +1 DR Buff or +1 Bludgeoning damage to Str-based strikes (unarmed, gauntlet, quarterstaff) from your increased bone density, it''s a 50/50!</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/skills/drink-your-milk">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: Touch
+  cooldown: 1 day
+  limitations: Must have milk in your inventory (duh)
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: cOF6kmXtV0wsV0Gy
+      rankThreshold: 5
+      description: <p>Buff becomes +2</p>
+    - id: dBySIyKmKsUMZhEF
+      rankThreshold: 10
+      description: <p>Buffs last until next rest instead of just 10 rounds</p>
+    - id: PBvhUb31GRxIUoCc
+      rankThreshold: 15
+      description: <p>Both buffs take effect at +3</p>
+flags:
+  point-mongo:
+    id: 1417
+    category: skills
+    slug: drink-your-milk
+    url: https://pointmongo.com/browse/skills/drink-your-milk
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-11-28T17:19:55.1775627Z'
+    needsRestat: false
+    missingFields: []
