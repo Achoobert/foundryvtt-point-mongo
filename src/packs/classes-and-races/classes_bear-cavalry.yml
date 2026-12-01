@@ -1,0 +1,24 @@
+_id: ARKFpCjBiK6DEK8f
+_key: '!items!ARKFpCjBiK6DEK8f'
+name: Bear Cavalry
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter/Druid class that rides a grizzly bear into battle.</em></p><p>Yeah. You''re pretty much fucked.</p><p>These terrifying crawlers ride a literal bear into battle. I don''t know what else there is to say.</p><table><tbody><tr><th>Prerequisites</th><td>Riding and handle animal skills lvl 5+</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Strength</li><li>+4 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 to any one weapon skill</li><li>+2 animal handling skill</li><li>+2 Riding skill</li><li>+2 Intimidate Skill</li></ul><p><strong>Benefits</strong></p><ul><li>gain a grizzly bear pet/mount <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>if you fail an intimidate check, you take disadvantage on your next roll. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/bear-cavalry">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Druid
+  prerequisites: Riding and handle animal skills lvl 5+
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1433
+    category: classes
+    slug: bear-cavalry
+    url: https://pointmongo.com/browse/classes/bear-cavalry
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.5020345Z'
+    needsRestat: false
+    missingFields: []

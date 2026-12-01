@@ -1,0 +1,23 @@
+_id: HxKBCRAheIN61HId
+_key: '!items!HxKBCRAheIN61HId'
+name: Raccoon
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The trash panda: quick, slick, poison-resistant and compelled to pocket whatever shiny thing is in the room.</em></p><p>Ah, the beloved Trash Panda. Earth is littered with these scamps. Some of these tricky little bastards have made it into the dungeon. They''re not terribly strong, but they''re quick, slick, and real good at getting into and out of places you might not want them.</p><table><tbody><tr><th>Size</th><td>Small (2)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 dexterity</li><li>+2 charisma</li><li>+1 constitution</li><li>-4 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Dumpster Diving skill</li><li>+2 Light on Your Feet</li><li>+2 Escape Artist</li></ul><p><strong>Benefits</strong></p><ul><li>resist poison <em>(moderate)</em></li><li>resistant to trap damage <em>(moderate)</em></li><li>darkvision <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>kleptomaniac - roll a d20 whenever you''re in a room with stuff. On a 6-10 you''re tempted to take something from the room. On a 2-5 you''re compelled to steal something. On a 1 you feel the need to take the shiniest thing you can see. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/raccoon">Point Mongo</a>.</em></p>'
+  size: Small (2)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1427
+    category: races
+    slug: raccoon
+    url: https://pointmongo.com/browse/races/raccoon
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4853512Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,24 @@
+_id: tdRBkEjgcb4xByuk
+_key: '!items!tdRBkEjgcb4xByuk'
+name: Mushkin
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><strong>Missing:</strong> Build Point tiers on each benefit</p><p><em>Rabbit-faced fungus folk of the Umami Pantheon who don''t need to breathe and can puff out a cloud of psychedelic spores.</em></p><p>A people of the Umami Pantheon. They are short with some rabbit like features to the face. If I didn''t know better I''d guess they were a Game Mascot. It''s believed they were originally 2 separate races, being a rabbit-folk and a parasitic fungus but have evolved into a single cohesive species over time. They are nimble with a self defence mechanism that entails expelling a cloud of spores that have a psychedelic effect.</p><table><tbody><tr><th>Size</th><td>Small (2)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Dexterity</li><li>+3 Charisma</li><li>-2 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Hole</li></ul><p><strong>Benefits</strong></p><ul><li>Not required to Breathe <em>(major)</em></li><li>Immune to Poison <em>(extreme)</em></li><li>+5 Movement <em>(major)</em></li><li>Spore Cloud: You expel a cloud of psychedelic spores in a 20 ft sphere. Spores inflict 1xF D2 Poison damage and a 50% chance to inflict the Zonked Debuff. Has a cooldown of 2 hours. <em>(epic)</em></li><li>Zonked Debuff: Afflicted targets have a 50% chance to not follow through on an action and fall prone.</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/races/mushkin">Point Mongo</a>.</em></p>'
+  size: Small (2)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1423
+    category: races
+    slug: mushkin
+    url: https://pointmongo.com/browse/races/mushkin
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4818302Z'
+    needsRestat: false
+    missingFields:
+      - Build Point tiers on each benefit

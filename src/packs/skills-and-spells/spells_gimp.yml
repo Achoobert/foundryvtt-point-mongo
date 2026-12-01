@@ -1,0 +1,45 @@
+_id: mkSwrFk0gDb2OtEj
+_key: '!items!mkSwrFk0gDb2OtEj'
+name: Gimp
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> governing stat</p><p><em>Summons a gimp in a latex suit who can''t fight but is extremely, extremely distracting.</em></p><p>Summons a heavy set middle aged man in a zip up latex gimp suit. The gimp has no attack but can be extremely distracting as he grinds against mobs and begs for the punishment he so desperately deserves.</p><p>Gimp has hp = 10xfloor</p><p>Gimp is immune to fear and seeks out pain.</p><table><tbody><tr><th>Base damage</th><td>None</td></tr></tbody></table><hr><p><em>Source: Community submission — Kedler. From <a href="https://pointmongo.com/browse/spells/gimp">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 20
+  range: 100 ft.
+  duration: 10 minutes
+  cooldown: None
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Frat boy
+    - Dominatrix
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: TjAAfgJjCdXezhXf
+      rankThreshold: 5
+      description: <p>Gimp unzips his mouth and shouts “I want to play” as he runs around</p>
+    - id: pPFSZwc5kmS7K0kb
+      rankThreshold: 10
+      description: <p>Gimp is covered in baby oil making him slippery and flammable</p>
+    - id: WV9ARtZ7kx5P0udU
+      rankThreshold: 15
+      description: <p>Party time, summon 3d20 gimps instead of just one.</p>
+flags:
+  point-mongo:
+    id: 1434
+    category: spells
+    slug: gimp
+    url: https://pointmongo.com/browse/spells/gimp
+    source: Community submission — Kedler
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.512722Z'
+    needsRestat: false
+    missingFields:
+      - governing stat

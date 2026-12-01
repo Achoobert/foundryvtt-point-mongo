@@ -1,0 +1,23 @@
+_id: 3QSesBPxvHHSTohQ
+_key: '!items!3QSesBPxvHHSTohQ'
+name: Kobold (Western)
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The reptilian kobold: chaotic, fire-resistant, and never shutting up about the drop of dragon blood in its veins.</em></p><p>This variation of the Kobold depicted the Western Reptilian variety. Both variations are chaotic little fuckers but have a very different set of skills. Western Kobolds carry a drop of dragon blood in their veins and they will never shut up about it. They can muster a smidge of draconic magic</p><table><tbody><tr><th>Size</th><td>Petite (3)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>-6 Strength</li><li>+3 Dexterity</li><li>+1 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 Fire Fingers</li><li>+1 Draconic Breath (Fire)</li><li>+1 Bite</li><li>+1 Escape Artist</li></ul><p><strong>Benefits</strong></p><ul><li>+1 Cockroach Skill <em>(extreme)</em></li><li>Resistance to Fire Damage <em>(extreme)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/races/kobold-western">Point Mongo</a>.</em></p>'
+  size: Petite (3)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1424
+    category: races
+    slug: kobold-western
+    url: https://pointmongo.com/browse/races/kobold-western
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4827373Z'
+    needsRestat: false
+    missingFields: []

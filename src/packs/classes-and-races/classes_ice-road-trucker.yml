@@ -1,0 +1,23 @@
+_id: Gzc75GiyWY9nOhzA
+_key: '!items!Gzc75GiyWY9nOhzA'
+name: Ice Road Trucker
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Ranger class for the hardy fools who haul too much over the worst roads on the planet, built tough and cold-resistant.</em></p><p>You humans really have a thing for living in environments that your planet would rather you stay clear of. You route irrigation systems so you can play golf in remote deserts. You develop complex geological monitoring systems so you can live in the shadows of volcanoes. You live in frozen wastelands where night persists for days on end and there is literally nothing but ice to sustain yourselves on. But hey, you do you.</p><p>This class is for all you idiots who believe it''s a testament to the human spirit to try to survive in the least hospitable conditions.</p><p>The Ice Road Truckers are a sort of folk hero in the zeitgeist of the early 2000s'' aggrandizement of the most idiotic professions. Part trailblazer, part repairman, and all balls, these hardy bastards brave the most treacherous paths on the planet to get where they''re going carrying way more than is advisable on roads as likely to fling them into a snowdrift as they are to crack open and dump them into frigid waters.</p><table><tbody><tr><th>Bonus box</th><td>Earth Hobby box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Dexterity</li><li>+6 constitution</li><li>-2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Pathfinder skill</li><li>+3 CDL skill</li><li>+3 repair skill</li></ul><p><strong>Benefits</strong></p><ul><li>cold resistance <em>(moderate)</em></li><li>Traction - no penalty for moving across slippery terrain <em>(minor)</em></li><li>no penalty for unsafe resting <em>(moderate)</em></li><li>deal +1 damage for every ton of junk in your inventory <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>+3 mana cost for non-ranger spells <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/ice-road-trucker">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Ranger
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1431
+    category: classes
+    slug: ice-road-trucker
+    url: https://pointmongo.com/browse/classes/ice-road-trucker
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.5002566Z'
+    needsRestat: false
+    missingFields: []

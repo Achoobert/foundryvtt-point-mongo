@@ -1,0 +1,23 @@
+_id: TEX7Kwy6Fusf648z
+_key: '!items!TEX7Kwy6Fusf648z'
+name: Kobold (Eastern)
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The canine kobold: chaotic, all but indistinguishable from a Chihuahua, with fantastic instincts for danger.</em></p><p>This variation of the Kobold depicted the Eastern Canine variety. Both variations are chaotic little fuckers but have a very different set of skills. There is not much separating Eastern Kobolds from Chihuahuas ... seriously the similarity is uncanny. I''m talking 0.1% difference in their DNA. To their credit, they have fantastic danger instincts.</p><table><tbody><tr><th>Size</th><td>Petite (3)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>-6 Strength</li><li>+3 Dexterity</li><li>+1 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 Ping</li><li>+1 Acute Ears</li><li>+1 Bite</li><li>+1 Escape Artist</li></ul><p><strong>Benefits</strong></p><ul><li>+1 Cockroach Skill <em>(extreme)</em></li><li>+1 Pathfinder Skill <em>(extreme)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/races/kobold-eastern">Point Mongo</a>.</em></p>'
+  size: Petite (3)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1425
+    category: races
+    slug: kobold-eastern
+    url: https://pointmongo.com/browse/races/kobold-eastern
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4836164Z'
+    needsRestat: false
+    missingFields: []

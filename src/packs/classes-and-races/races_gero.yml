@@ -1,0 +1,23 @@
+_id: 3WSnQnI2gPAZKFh5
+_key: '!items!3WSnQnI2gPAZKFh5'
+name: Gero
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Small, swift and pitch black, a technology-shunning clan species that has somehow slipped through the Reavers'' fingers.</em></p><p>Little is known about the elusive Gero. They are a clannish species found on a few worlds throughout Reaver-controlled space. It is hypothesized that they are the remnants of a species that was subsumed into the Reavers, but there are few records of their history.</p><p>What is known is this: they are small, swift, and sneaky. They eschew technology. Their skin is pitch black and their eyes are bright yellow. They have thin limbs with 3 fingers and opposable thumbs. They favor loose-fitting hooded garments. Generally they live in small, nomadic clan groups and are distrusting of outsiders.</p><p>Honestly, that the Reavers haven''t completely eradicated them yet is a testament to how damn slippery they are.</p><table><tbody><tr><th>Size</th><td>Small (2)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+7 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 dodge</li><li>+2 to one edged weapon skill</li><li>+2 hide in shadows</li></ul><p><strong>Benefits</strong></p><ul><li>advantage to all dexterity related skill checks <em>(epic)</em></li><li>+1 Light on Your Feet skill <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage on all tech-related skill checks (hacking, engineering, driving, repair, etc) <em>(2 pt)</em></li><li>cannot wear heavy or medium armor or wield 2-handed weapons. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/gero">Point Mongo</a>.</em></p>'
+  size: Small (2)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1428
+    category: races
+    slug: gero
+    url: https://pointmongo.com/browse/races/gero
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4862511Z'
+    needsRestat: false
+    missingFields: []

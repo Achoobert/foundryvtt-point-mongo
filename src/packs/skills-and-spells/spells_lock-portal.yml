@@ -1,0 +1,44 @@
+_id: xCKOE4i3AqJos35G
+_key: '!items!xCKOE4i3AqJos35G'
+name: Lock Portal
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Seals a portal shut for a few minutes so nothing gets through. Governed by Intelligence.</em></p><p>Block a portal from being used for 2x[spell level] minutes.</p><p>Portals include things like the entrance to tutorial guilds, entrances to personal spaces, entrances to Desperado Club and Club Vanquisher,  etc.</p><table><tbody><tr><th>Limitations</th><td>Can only be used on portals. Not normal doors.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/lock-portal">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 20
+  range: 50 ft
+  duration: 2x[spell level] minutes
+  cooldown: 10 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Mage
+    - Cleric
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: yPWTM1wDxahS3zLr
+      rankThreshold: 5
+      description: <p>You may end the effect prematurely.</p>
+    - id: DrZQK3tjh2vPYqr0
+      rankThreshold: 10
+      description: <p>Reduce cooldown to 3 hours.</p>
+    - id: tUd4kmkgl2TlBPzS
+      rankThreshold: 15
+      description: <p>You may still use a portal you have locked. Duration can be extended to 2x[spell level]+INT minutes</p>
+flags:
+  point-mongo:
+    id: 1437
+    category: spells
+    slug: lock-portal
+    url: https://pointmongo.com/browse/spells/lock-portal
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.515412Z'
+    needsRestat: false
+    missingFields: []

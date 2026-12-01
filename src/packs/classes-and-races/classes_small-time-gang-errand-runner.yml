@@ -1,0 +1,24 @@
+_id: aGFUY5ZwcDZIOFRl
+_key: '!items!aGFUY5ZwcDZIOFRl'
+name: Small-Time Gang Errand Runner
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue/Warlock class for the syndicate''s lowest rung, armed with a dagger, a handgun and the potential to climb all the way up.</em></p><p>So you''re a gangster. You think you''re tough shit hardened by the cold dark streets?... WRONG, you''re a bitch. But you''re a bitch with PERKS! You work for your Syndicate Leader carrying out odd jobs given to you in exchange for protection and that sweet dough. Who knows, if you prove yourself you might go up in the ranks. If this Class excels at anything it''s the potential to rise in the ranks.</p><p>You will choose a subclass on the 6th floor should you make it.</p><table><tbody><tr><th>DR</th><td>1</td></tr><tr><th>Prerequisites</th><td>Cannot be a Member of Club Vanquisher</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Charisma</li><li>+3 Intelligence</li><li>+2 Dexterity</li><li>+2 Constitution</li><li>+2 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Chopper Pilot</li><li>+1 Double Tap</li></ul><p><strong>Benefits</strong></p><ul><li>Patron Benefit <em>(moderate)</em></li><li>Membership to the Desperado Club <em>(minor)</em></li><li>Street Talent: +1 to the Streetwise, Dagger, Handgun, Aiming and Catcher Skills. <em>(extreme)</em></li><li>All skills can be raised to Rank 20 <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Banned from Club Vanquisher <em>(1 pt)</em></li><li>Can only use Dagger or Handgun Weapons <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/classes/small-time-gang-errand-runner">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+    - Warlock
+  prerequisites: Cannot be a Member of Club Vanquisher
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1429
+    category: classes
+    slug: small-time-gang-errand-runner
+    url: https://pointmongo.com/browse/classes/small-time-gang-errand-runner
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4984495Z'
+    needsRestat: false
+    missingFields: []

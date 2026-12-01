@@ -1,0 +1,25 @@
+_id: V8AgTUCBC2BbVoOm
+_key: '!items!V8AgTUCBC2BbVoOm'
+name: Thrift Store Treasure Hunter
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><strong>Missing:</strong> stat bonuses</p><p><em>An Arcanist/Fighter class whose secondhand gear hits harder and protects better, at the cost of never touching anything new.</em></p><p>This class specialises in sifting through the junk and finding diamonds in the rough. You''re able to see the value in items others cannot see. One man''s trash is another one''s treasure and TRUST ME, it''s far better off in your hands. May not be a flashy lifestyle but you know an item''s true potential. Though it comes with a Major Drawback. You may only equip items that are preowned for a minimum amount of time. New items are off limits for you hippie.</p><table><tbody><tr><th>Bonus box</th><td>Thrifter Box</td></tr></tbody></table><p><strong>Skill bonuses</strong></p><ul><li>+5 Determine Value</li><li>+2 Dumpster Diving</li><li>+1 Salvage</li></ul><p><strong>Benefits</strong></p><ul><li>10% Discount at Stores <em>(minor)</em></li><li>Second Hand Hitter: Preowned Weapon''s damage dice are upgraded to the next rank up. E.g d2&gt;d4, d4&gt;d6, d6&gt;d8, d8&gt;d10, d10&gt;d12, d12&gt;d12+Skill Rank. (This skill does not stack). <em>(epic)</em></li><li>Thrifted Armaments: All Preowned Armour Equipped provides an additional +1 DR on top of what they already provide. (Max of additional +3 DR total on top of base). <em>(epic)</em></li><li>Harnessed Heirloom: All preowned items that provide at least +1 to a Skill/Spell provide an additional +1 Bonus to that skill while you have it equipped (1 Skill per Item). You also have advantage on Skill Progression check of skills from those equipped items. <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Hand Me Down: You can only equip items that have been preowned by another Crawler or NPC for a bare minimum of 5 days of actual use. Items bought as new from Shops or preowned for less than 5 days cannot be equipped. <em>(2 pt)</em></li><li>Thrifty Loyalty: Cannot receive new Items from loot boxes. Exceptions are preowned items from Deities, Sponsors, or Crawlers from previous seasons. Perishables/Consumables are also an Exception. <em>(3 pt)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/classes/thrift-store-treasure-hunter">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Arcanist
+    - Fighter
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1430
+    category: classes
+    slug: thrift-store-treasure-hunter
+    url: https://pointmongo.com/browse/classes/thrift-store-treasure-hunter
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4993344Z'
+    needsRestat: false
+    missingFields:
+      - stat bonuses

@@ -1,0 +1,24 @@
+_id: rcDY6yWdwmGAhncZ
+_key: '!items!rcDY6yWdwmGAhncZ'
+name: Human Cannonball
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter/Monk class that solves every problem headfirst, literally, with a skull that no longer minds being a weapon.</em></p><p>Launching humans as projectiles has been a tradition as old as catapults and trebuchets. However, it was never considered a viable career until the 1870s, when a cross-dressing young man, Samuel "Lulu Leap" Wasgate, was first shot from a custom made cannon by his adoptive father. What a pioneer.</p><p>This started a tradition of circus acts that has endured ever since, and we are proud to introduce our own take on this celebrated art form.</p><p>If you prefer taking challenges head-on, and if you find punches and kicks aren''t cerebral enough for you, then lean in with your brain box and get bashing. The human cannonball uses its head, literally, to solve any problem it faces. So long as that problem can be smashed with the skull. Kiss your brain cells and your worries goodbye.</p><table><tbody><tr><th>Prerequisites</th><td>Level 5 in skullcracker or noggin knocker skill</td></tr><tr><th>Bonus box</th><td>Earth Hobby box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+2 dexterity</li><li>+5 constitution</li><li>-2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 noggin knocker skill</li><li>+3 skullcracker skill</li><li>+2 Stage Dive skill</li></ul><p><strong>Benefits</strong></p><ul><li>head no longer takes damage from being used as a weapon <em>(moderate)</em></li><li>resist fall damage <em>(moderate)</em></li><li>+5ft move <em>(major)</em></li><li>Skullcracker can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>intelligence based skills/spells are used at disadvantage in combat <em>(3 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/human-cannonball">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - monk
+  prerequisites: Level 5 in skullcracker or noggin knocker skill
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1432
+    category: classes
+    slug: human-cannonball
+    url: https://pointmongo.com/browse/classes/human-cannonball
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.5011648Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,42 @@
+_id: 3dOCd41XrRAtrfCz
+_key: '!items!3dOCd41XrRAtrfCz'
+name: Cold Snap
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A sweeping arc of cold that keeps rolling outward the next round. Governed by Intelligence.</em></p><p>Wave your arm and release a wave of cold in a 10 ft arc in front of yourself that deals ice damage to enemies.</p><table><tbody><tr><th>Base damage</th><td>1d6 + INT</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/cold-snap">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 10
+  range: 10 ft arc
+  duration: Instant
+  cooldown: 30 seconds
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: 1d6
+    stat: int
+    damageType: ice
+  upgrades:
+    - id: GNaWKWQFsV7Q7ASc
+      rankThreshold: 5
+      description: <p>Arc progresses another 10 feet from caster next round and deals half damage in that secondary arc.</p>
+    - id: 4kCibNlcJ6oov4J5
+      rankThreshold: 10
+      description: <p>Deals 2d6+int ice damage in a 20 ft arc, dealing 1d6+int ice damage in an additional 20 ft arc out from that in the next round of combat..</p>
+    - id: K9UpxyiShIt4Pm5H
+      rankThreshold: 15
+      description: <p>Deals 3d6+int in the initial 20 ft and applies Frosted to enemies who fail a constitution save. Still deals 1d6 +Int in the secondary effect radius on the subsequent round of combat.</p>
+flags:
+  point-mongo:
+    id: 1438
+    category: spells
+    slug: cold-snap
+    url: https://pointmongo.com/browse/spells/cold-snap
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.5162657Z'
+    needsRestat: false
+    missingFields: []

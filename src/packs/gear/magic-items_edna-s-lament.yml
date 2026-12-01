@@ -1,0 +1,19 @@
+_id: KBdOpnehWR3UomGh
+_key: '!items!KBdOpnehWR3UomGh'
+name: Edna's Lament
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>The only cape Edna Mode ever made, and it''s an illusion: it shrugs off mundane blades, arrows and clubs, and sharpens your eye for traps.</em></p><p>The only cape* created by the talented Edna Mode, this "cape" protects the wearer from non-magical slashing, piercing and bludgeoning attacks and increases the trap detection skill.</p><p>*When equipped, the item presents itself as an incorporeal illusion of a flowing, superhero style cape.</p><p>"No capes, Robert."</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>Provides no environmental protection from temperature, exposure etc.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to non-magical slashing, piercing and bludgeoning attacks.</li><li>+5 trap detection.</li></ul><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/magic-items/edna-s-lament">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1420
+    category: magic-items
+    slug: edna-s-lament
+    url: https://pointmongo.com/browse/magic-items/edna-s-lament
+    source: ''
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.3441578Z'
+    needsRestat: false
+    missingFields: []

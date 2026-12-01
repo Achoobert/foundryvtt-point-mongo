@@ -1,0 +1,45 @@
+_id: eVzC6iajdjT9OX6J
+_key: '!items!eVzC6iajdjT9OX6J'
+name: Halitosis
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>A cone of breath so foul it leaves enemies Queasy. Governed by Intelligence.</em></p><p>Unleash a cloud of foul smelling breath upon your enemies, inflicting them with Queasy for 1 minute on failed constitution save.</p><p>Maybe brush your teeth.</p><table><tbody><tr><th>Limitations</th><td>Cannot be used underwater or in a vacuum</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/halitosis">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 12
+  range: 10 foot cone
+  duration: Instant
+  cooldown: 1 minute
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Mage
+    - warlock
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: BkJ6atgAqw5IOdi2
+      rankThreshold: 5
+      description: <p>Inflict 1d4 +int poison damage on targets.</p>
+    - id: dQgMZeToKwPhmvoP
+      rankThreshold: 10
+      description: <p>Increase cone size to 20 feet.</p>
+    - id: CrytyyMveP91SyAj
+      rankThreshold: 15
+      description: <p>Applies queasy for 5 minutes. Increase damage to 4d4+int</p>
+flags:
+  point-mongo:
+    id: 1435
+    category: spells
+    slug: halitosis
+    url: https://pointmongo.com/browse/spells/halitosis
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.5136535Z'
+    needsRestat: false
+    missingFields:
+      - base damage

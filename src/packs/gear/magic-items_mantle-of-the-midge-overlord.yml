@@ -1,0 +1,19 @@
+_id: ZkHJ5lhzmtOswArY
+_key: '!items!ZkHJ5lhzmtOswArY'
+name: Mantle of the Midge Overlord
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A gossamer cape made from the wings of the Midge Overlord''s rival, for quick crawlers who charm insects and lead from the front.</em></p><p>This gossamer cape looks an awful lot like a pair of wings. In fact, these wings were prised from the Midge Overlord''s rival on her ascension to rulership. Having ripped the wings from the second-strongest midge, they were crafted into this fashionable cape and enchanted to commemorate the occasion.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Advantage to charisma checks used against insectoid creatures.</li><li>+5 Dexterity</li><li>+2 Dodge skill</li><li>+2 Leadership skill</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/mantle-of-the-midge-overlord">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1421
+    category: magic-items
+    slug: mantle-of-the-midge-overlord
+    url: https://pointmongo.com/browse/magic-items/mantle-of-the-midge-overlord
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.3980492Z'
+    needsRestat: false
+    missingFields: []

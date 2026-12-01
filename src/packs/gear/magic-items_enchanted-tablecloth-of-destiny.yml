@@ -1,0 +1,19 @@
+_id: MSvK0gIDmscPXSjV
+_key: '!items!MSvK0gIDmscPXSjV'
+name: Enchanted Tablecloth of Destiny
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A red-and-white checked tablecloth worn as a cape, veteran of forty Sunday lunches and at least one war.</em></p><p>A red-and-white checked tablecloth, knotted at the neck and worn as a cape. It has survived forty Sunday lunches and at least one war.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Intelligence</li><li>+1 Rank improvised Weapons</li></ul><hr><p><em>Source: Community submission — DangerousDave. From <a href="https://pointmongo.com/browse/magic-items/enchanted-tablecloth-of-destiny">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1422
+    category: magic-items
+    slug: enchanted-tablecloth-of-destiny
+    url: https://pointmongo.com/browse/magic-items/enchanted-tablecloth-of-destiny
+    source: Community submission — DangerousDave
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.3993075Z'
+    needsRestat: false
+    missingFields: []

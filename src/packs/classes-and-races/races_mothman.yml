@@ -1,0 +1,23 @@
+_id: fdOY0t5lOulPcJsQ
+_key: '!items!fdOY0t5lOulPcJsQ'
+name: Mothman
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A living omen of disaster: a winged cryptid with unlimited flight, eyes that pierce the dark and an awkward attraction to open flames.</em></p><p>You''ve become the reason conspiracy theorists refuse to go outside after dark! With enormous moth-like wings, piercing crimson eyes, and a shadowy humanoid physique, the Mothman is a living omen of impending catastrophe.</p><p>These nocturnal cryptids possess an uncanny ability to sense approaching danger, navigate absolute darkness, and instil an overwhelming sense of dread in those unfortunate enough to encounter them. Whether they actually cause disasters or simply have a habit of showing up before everything goes horribly wrong remains a subject of debate.</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>-4 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 Find Crawler</li><li>+5 Fear</li><li>+1 Intimidate</li></ul><p><strong>Benefits</strong></p><ul><li>Can see twice as far as most creatures <em>(minor)</em></li><li>Can see in complete Darkness <em>(minor)</em></li><li>Flight without Limits <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Vulnerable to Holy Damage <em>(1 pt)</em></li><li>When around an open flame you have disadvantage on all Charisma checks as you try to resist flying into it. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/races/mothman">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1426
+    category: races
+    slug: mothman
+    url: https://pointmongo.com/browse/races/mothman
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-11-30T18:00:09.4844975Z'
+    needsRestat: false
+    missingFields: []
