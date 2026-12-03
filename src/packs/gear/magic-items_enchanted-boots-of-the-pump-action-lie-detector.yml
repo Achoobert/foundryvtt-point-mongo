@@ -1,0 +1,19 @@
+_id: vsSeflnPdu8fMC2b
+_key: '!items!vsSeflnPdu8fMC2b'
+name: Enchanted Boots of the Pump Action Lie Detector
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Rugged tactical boots for the crawler who asks questions with a shotgun and knows when you''re lying.</em></p><p>This tactical footwear is a Platinum Tier magical item.  These rugged tactical boots combine the need for athletic agility with rugged field durability.    When equipped, it bestows the following benefits:  +4 Shotgun Skill, +3 Detect Lies Skill, +5% Constitution.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Shotgun Skill</li><li>+5% Constitution</li><li>+3 Detect Lies Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-pump-action-lie-detector">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1462
+    category: magic-items
+    slug: enchanted-boots-of-the-pump-action-lie-detector
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-pump-action-lie-detector
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0326062Z'
+    needsRestat: false
+    missingFields: []

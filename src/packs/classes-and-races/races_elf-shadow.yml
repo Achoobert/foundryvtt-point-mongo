@@ -1,0 +1,23 @@
+_id: JtFuJhordrkQEiL7
+_key: '!items!JtFuJhordrkQEiL7'
+name: Elf, Shadow
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The emo branch of the elf family, pale, brooding and insistent it''s not a phase, with a gift for stealth and shadow magic.</em></p><p>Don''t you dare confuse them with night elves. The shadow elves are the elves that keep telling their kin "It''s not a phase." They are comparable in appearance and stature to other elves, just more . . . Emo. They tend to have a sickly pale to grayish complexion and dark or ashen hair.</p><p>It is said that they inherited their dark, brooding nature to their lineage being corrupted with shadow magics somewhere deep in the past, possibly at the hands of High Elves. As such, they have an affinity for stealth and shadow magic.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Dexterity</li><li>+2 intelligence</li><li>+2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Stealth skills</li><li>+2 hide in shadows skill</li><li>+2 Darkness spell</li></ul><p><strong>Benefits</strong></p><ul><li>darkvision <em>(minor)</em></li><li>advantage to hide in shadows and stealth while in darkness <em>(moderate)</em></li><li>add one to skill advancement checks for stealth and shadow magic skills <em>(moderate)</em></li><li>add d4 to your roll on evade checks <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage on your first check made in full or bright light each day. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/elf-shadow">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1447
+    category: races
+    slug: elf-shadow
+    url: https://pointmongo.com/browse/races/elf-shadow
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.5614781Z'
+    needsRestat: false
+    missingFields: []

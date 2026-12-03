@@ -1,0 +1,43 @@
+_id: gRxAhCqAfAKO5QKi
+_key: '!items!gRxAhCqAfAKO5QKi'
+name: Eye Beam
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A beam of force fired from your eyes that hits the first thing in its path, and at high Ranks shoves it into the nearest wall. Governed by Intelligence.</em></p><p>Eye see you.</p><p>You shoot a beam of force from your eye(s) damaging the first target hit.</p><table><tbody><tr><th>Base damage</th><td>1d8 + Int</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/eye-beam">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 10
+  range: 20 feet
+  duration: Instant
+  cooldown: 10 seconds
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Mage
+  baseDamage:
+    dice: 1d8
+    stat: int
+    damageType: force
+  upgrades:
+    - id: ifwQnutEsyuk6dhw
+      rankThreshold: 5
+      description: <p>Increase range to 30 feet. Increase damage to d10+Int</p>
+    - id: UP2R7kdsXVrWrVZ6
+      rankThreshold: 10
+      description: <p>Pushes target 10 feet along path of the beam on a failed strength save. If they are pushed into a surface they receive Staggered debuff.</p>
+    - id: PZTE37WJ4mjaX9X3
+      rankThreshold: 15
+      description: <p>Increase damage to 2d10+Int. Increase range to 50 feet. If target fails str save they are pushed to end of range. They take fall damage equivalent to distance traveled if they strike a surface from this forced movement and become Staggered.</p>
+flags:
+  point-mongo:
+    id: 1443
+    category: spells
+    slug: eye-beam
+    url: https://pointmongo.com/browse/spells/eye-beam
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.5475012Z'
+    needsRestat: false
+    missingFields: []

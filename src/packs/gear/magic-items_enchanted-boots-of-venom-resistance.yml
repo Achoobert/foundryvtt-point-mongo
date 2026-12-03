@@ -1,0 +1,19 @@
+_id: JmOr4g27B10v1u55
+_key: '!items!JmOr4g27B10v1u55'
+name: Enchanted Boots of Venom Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Red boots made from a manticore''s hide: tough and poison-resistant, but any manticore that sees them will want revenge.</em></p><p>These calf length, red leather boots are crafted from the hide of a venomous manticore.  These boots are a Platinum Tier enchanted item.  When equipped they bestow the following benefits: +2 Damage Resistance.  Resistance to Poison Damage.  If another manticore were to spot you wearing these boots, they would immediately be aggressive towards you because of the crimes you have committed against their species.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Poison damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-venom-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1464
+    category: magic-items
+    slug: enchanted-boots-of-venom-resistance
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-venom-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0345786Z'
+    needsRestat: false
+    missingFields: []

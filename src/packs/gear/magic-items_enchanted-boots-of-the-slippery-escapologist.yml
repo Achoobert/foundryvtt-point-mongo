@@ -1,0 +1,19 @@
+_id: NDnoby76FqRTfaXy
+_key: '!items!NDnoby76FqRTfaXy'
+name: Enchanted Boots of the Slippery Escapologist
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Flashy black boots for the escape artist who''s always one step out of reach.</em></p><p>These flashy, high gloss, black leather full length boots make a bold statement.  This pair of boots is a Platinum Tier enchanted item.  When equipped, they grant the following benefits: +5% Dexterity, +2 Escape Artist Skill, Resistance to Electric Damage.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Dexterity</li><li>Resistance to Electric damage</li><li>+2 Escape Artist Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-slippery-escapologist">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1465
+    category: magic-items
+    slug: enchanted-boots-of-the-slippery-escapologist
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-slippery-escapologist
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0354632Z'
+    needsRestat: false
+    missingFields: []

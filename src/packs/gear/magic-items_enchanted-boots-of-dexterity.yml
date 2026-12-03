@@ -1,0 +1,19 @@
+_id: 4dw81MrAbKevnTI2
+_key: '!items!4dw81MrAbKevnTI2'
+name: Enchanted Boots of Dexterity
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Black leather riding boots, the height of Dungeon fashion, that make their wearer much quicker on their feet.</em></p><p>These long, supple black leather riding boots are the height of Dungeon Fashion.  They are also a Gold Tier magical item.  When equipped, they bestow the following benefits: +1 Damage Resistance, +5 Dexterity.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Dexterity</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-dexterity">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1452
+    category: magic-items
+    slug: enchanted-boots-of-dexterity
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-dexterity
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0219908Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: 3Ho9Q15j46LmLSjJ
+_key: '!items!3Ho9Q15j46LmLSjJ'
+name: Enchanted Boots of Electric Force Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Tan work boots built for the job site, tough against both force and lightning.</em></p><p>This heavy pair of leather boots resemble a pair of tan, lace up work boots with dark leather trim.  These are a Platinum Tier magical item.  When equipped they bestow the following benefits: Resistance to Force Damage, Resistance to Electric Damage, +5% Strength.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Force damage</li><li>+5% Strength</li><li>Resistance to Electric damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-electric-force-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1461
+    category: magic-items
+    slug: enchanted-boots-of-electric-force-resistance
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-electric-force-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.031564Z'
+    needsRestat: false
+    missingFields: []

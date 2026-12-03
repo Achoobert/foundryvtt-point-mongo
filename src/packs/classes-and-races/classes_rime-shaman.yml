@@ -1,0 +1,23 @@
+_id: wxyHaKWHZDcEAjjy
+_key: '!items!wxyHaKWHZDcEAjjy'
+name: Rime Shaman
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Druid class for the hardy folk of the frozen north, immune to ice and wielding the cold against their enemies.</em></p><p>In the northern wastes, where life is bleak, dark, and frigid and life is only afforded to the strong and hardy, there are those who venerate the cold and the endurance needed to survive. These hardened folk are led by those who can read the icy winds, discern the paths through the snow drifts, and can turn the blizzard into a veil to mask their passing.</p><p>The Rime Shaman feels the bite of winter and says, "Harder, Daddy". They not only embrace the cold, they wield it expertly against their foes. While Cryomancers get all the attention, these cold-based spellcasters are much tougher and less likely to be a little bitch around a warm fire. Grab your heavy furs and a strong drink, because winter is coming to a dungeon near you.</p><table><tbody><tr><th>Prerequisites</th><td>Frost Scar spell level 5</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 constitution</li><li>+6 intelligence</li><li>+2 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Frostbite Spell</li><li>+2 Cold Snap spell</li><li>+2 Survival skill</li></ul><p><strong>Benefits</strong></p><ul><li>immune to ice damage <em>(major)</em></li><li>-2 mana cost to ice spells to a minimum of 5 mana <em>(moderate)</em></li><li>advantage to constitution or intelligence based skill checks when in or concerning frozen environments <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>fire based spells deal 50% less damage <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/rime-shaman">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Druid
+  prerequisites: Frost Scar spell level 5
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1442
+    category: classes
+    slug: rime-shaman
+    url: https://pointmongo.com/browse/classes/rime-shaman
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.465966Z'
+    needsRestat: false
+    missingFields: []

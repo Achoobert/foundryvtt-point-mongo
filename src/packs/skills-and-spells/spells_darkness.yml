@@ -1,0 +1,44 @@
+_id: JpB06FSWkf6AUpgy
+_key: '!items!JpB06FSWkf6AUpgy'
+name: Darkness
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Snuffs out every light in a wide radius, leaving anyone without darkvision fumbling in the dark. Governed by Intelligence.</em></p><p>Lights out!</p><p>Create a magical area as dark as night in a 50 foot radius from the point it is cast. Any light sources in the area of effect are extinguished. All creatures without darkvision are affected as though in darkness. Any light sources within the field of effect will not function.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/darkness">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 5
+  range: 50 ft
+  duration: 30 seconds
+  cooldown: 10 minutes
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Mage
+    - Druid
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: rx9LOuuo8MXF8YmE
+      rankThreshold: 5
+      description: <p>Increase duration to 1 minute.</p>
+    - id: 4BwlIYqQjiexiIeY
+      rankThreshold: 10
+      description: <p>Increase area of effect to 100 foot radius.</p>
+    - id: hecHH2bb20Bswfv8
+      rankThreshold: 15
+      description: <p>Area of effect is cast into a supernatural absence of light. All creatures in the area of effect except the caster act as in darkness unless they have supernatural vision or other specific sensory exceptions (blind sight, tremor sense, etc)</p>
+flags:
+  point-mongo:
+    id: 1444
+    category: spells
+    slug: darkness
+    url: https://pointmongo.com/browse/spells/darkness
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.5484584Z'
+    needsRestat: false
+    missingFields: []

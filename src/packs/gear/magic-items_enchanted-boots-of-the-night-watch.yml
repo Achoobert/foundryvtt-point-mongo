@@ -1,0 +1,19 @@
+_id: fryIQ3SvjOiNll8U
+_key: '!items!fryIQ3SvjOiNll8U'
+name: Enchanted Boots of the Night Watch
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Well-worn hobnail boots from the night watchmen of Larracos, for crawlers who investigate everything.</em></p><p>These well worn hobnail boots are a Platinum Tier enchanted item.  When equipped, they bestow the following benefits: +1 Damage Resistance, Resistance to Force Damage, +4 Investigation Skill.   Once the standard issue footwear of the night watchmen of the City of Larracos, these enchanted boots have now been repurposed by the System AI.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Force damage</li><li>+4 Investigation Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-night-watch">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1458
+    category: magic-items
+    slug: enchanted-boots-of-the-night-watch
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-the-night-watch
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0281477Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: ermtNTPMd0GXi6yZ
+_key: '!items!ermtNTPMd0GXi6yZ'
+name: Enchanted Boots of Slashing Defense
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Black boots with rolled cuffs, a fashion statement that no blade can cut through.</em></p><p>This pair of long, supple black leather boots feature rolled cuffs and make quite the fashion statement.  They are a Platinum Tier enchanted item.  When equipped they bestow the following benefits: Immunity to Slashing Damage, +1 Damage Resistance, +5% Strength.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to Slashing damage</li><li>+5% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-slashing-defense">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1457
+    category: magic-items
+    slug: enchanted-boots-of-slashing-defense
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-slashing-defense
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-02T18:58:51.0269898Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: Vm7D3tt7d0AnboTb
+_key: '!items!Vm7D3tt7d0AnboTb'
+name: These Boots Were Made For Walkin'
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Boots for walking. And stepping on things. They turn a Step into a full Move over any terrain and give Smush a few extra stomps per floor.</em></p><p>Boots to help you walk. And step on things.</p><p>What else did you fucking expect? They''re boots. You walk in them. You step on things. Use your fucking grey matter, Einstein.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Charges</th><td>3</td></tr><tr><th>Limitations</th><td>Non-walking movement types are halved (Swimming, climbing, jumping, etc.)</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>When the equipped Crawler takes an action, instead of taking a Step, they may take a Move Action. Difficult terrain is treated as normal terrain during these movements.</li><li>Travel at Fast Pace no longer gives Disadvantage on Perception and Survival Skill checks.</li><li>Equipped Crawler can use one charge to have Smush add 2 damage at Rank 1 (before multiplying damage), 3 damage at Rank 5, and 4 damage at Rank 15</li><li>Once Smush has been used three times on a floor, the boots no longer give damage bonuses until the next floor.</li></ul><hr><p><em>Source: Community submission — Mark H, crawler #5937. From <a href="https://pointmongo.com/browse/magic-items/these-boots-were-made-for-walkin">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1445
+    category: magic-items
+    slug: these-boots-were-made-for-walkin
+    url: https://pointmongo.com/browse/magic-items/these-boots-were-made-for-walkin
+    source: 'Community submission — Mark H, crawler #5937'
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.5579935Z'
+    needsRestat: false
+    missingFields: []

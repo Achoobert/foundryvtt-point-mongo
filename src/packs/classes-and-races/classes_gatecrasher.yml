@@ -1,0 +1,24 @@
+_id: 24jEAk3jIJNOF5S0
+_key: '!items!24jEAk3jIJNOF5S0'
+name: Gatecrasher
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue/Mage class honoring the guild that made the 9th floor hell for sponsors, built to teleport out of trouble and lock enemies out of safety.</em></p><p>Once upon a time there was a guild of Crawlers who banded together to make the game a living hell for sponsors. These crawlers banded together in the Hunting Grounds and were nearly untouchable to the hunters, such was their ability to find and stay out of trouble.</p><p>They honed their skills over the next several floors, and by the time they reached the 9th floor they had perfected the art of hit and run attacks using teleport spells. They found ways to lock foes out of safe spaces. They made the 9th Floor an annoying death trap for sponsors and really cocked up the Faction Wars that season until the Factions banded together to eradicate them.</p><p>They called themselves The Gatecrashers.</p><p>In their memory, we have crafted this class for those who are fond of getting out of trouble quickly while causing trouble for others.</p><table><tbody><tr><th>Prerequisites</th><td>Must have access to a portal-related spell or a teleport/blink spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 strength</li><li>+4 dexterity</li><li>+4 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 find portal spell</li><li>+2 lock portal spell</li><li>+2 puddle jumper spell</li><li>+2 escape Plan skill</li></ul><p><strong>Benefits</strong></p><ul><li>portal and teleport spells have advantage on advancement rolls <em>(major)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/gatecrasher">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+    - Mage
+  prerequisites: Must have access to a portal-related spell or a teleport/blink spell
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1440
+    category: classes
+    slug: gatecrasher
+    url: https://pointmongo.com/browse/classes/gatecrasher
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.4090462Z'
+    needsRestat: false
+    missingFields: []

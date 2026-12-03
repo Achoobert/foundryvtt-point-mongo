@@ -1,0 +1,23 @@
+_id: TdIlySkfYPaKHWnK
+_key: '!items!TdIlySkfYPaKHWnK'
+name: Soccer Mom
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class for the minivan veteran who found catharsis in the apocalypse: quick, tough, impossible to slow down, and great at rallying the team.</em></p><p>Imagine: Your best years are behind you. You spent your adolescence getting trashed in a field somewhere, smoking Camels you bummed off some dude named Troy who peaked about 5 years ago, when he was a teen too. The same Troy you would later lose your virginity to.</p><p>You graduated,  of course. Might have gotten a job, an associate degree, or hell, even graduated a four-year program with a bachelor''s degree. You got married. Squeezed out a few kids before you turned 30. Now you''re sitting behind the wheel of a Toyota Sienna after listening to Todd snore beside you all night long, your spawn bickering in the back as you try to get to their 9am game on time.</p><p>Then the entire world ends. You somehow survive and find sweet catharsis in killing without consequence. You''ve made it through the strangest two weeks of your life soaked in blood and freed of inhibitions. Now you face class selection and you feel like something is missing.</p><p>Boy, do we have a treat for you...</p><table><tbody><tr><th>Prerequisites</th><td>Driving skill level 5+</td></tr><tr><th>Bonus box</th><td>Earth hobby box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 dexterity</li><li>+4 constitution</li><li>+1 charisma</li><li>-2 strength</li><li>-2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 driving skill</li><li>+2 Pathfinder skill</li><li>+2 Catcher skill</li></ul><p><strong>Benefits</strong></p><ul><li>resist damage from crashing/ramming with your vehicle <em>(moderate)</em></li><li>+5 ft move <em>(major)</em></li><li>once per scene grant all party members advantage on their next str, con, or dex based check <em>(major)</em></li><li>In a Hurry - immune to slow, +d4 to saves against other movement restriction effects, 50% stronger speed buffs <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage for driving checks for any vehicles size 4 or smaller. <em>(1 pt)</em></li><li>perimenopause - it''s just what you think. Roll a d6 at the start of each scene. On a 1 you''re irrationally sad, on a 2 you suffer hot flashes, no effect on a 3 or 4, on a 5 you are too cold, and on a 6 you are irritable. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/soccer-mom">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: Driving skill level 5+
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1441
+    category: classes
+    slug: soccer-mom
+    url: https://pointmongo.com/browse/classes/soccer-mom
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-02T03:28:25.4637358Z'
+    needsRestat: false
+    missingFields: []
