@@ -1,0 +1,19 @@
+_id: x9ztQd4ZMB7sRHCn
+_key: '!items!x9ztQd4ZMB7sRHCn'
+name: Santa's Boots
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Black boots with white fur for sneaking down chimneys, picking locks without tools, and seeing who''s naughty or nice.</em></p><p>These black boots with white fur look like a good, hearty boot! They don''t grant any combat advantages; that would be naughty. They do allow for sneaking and getting into tight areas, because apparently breaking and entering is nice as long as you leave a gift for someone. You''re also keyed in to a list of who''s been bad and good--it''s been checked twice, don''t worry--so do with that information what you will. Normally, the one downside is that children keep bugging you with their wants and wishes. Luckily, since there are no children in the dungeon, that won''t affect you....just don''t go to the child care center. Trust me. Your sanity will jump out the window.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Gain Advantage on Hiding or Sneaking</li><li>Snowy terrain no longer counts as Difficult terrain</li><li>You no longer roll Lockpicking Skill checks with Disadvantage if you lack the proper tools. At Rank 15, Lockpicking Skill lets you roll with Advantage without the proper tools</li><li>A dialogue box appears above everyone you see, telling you whether they are naughty or nice</li></ul><hr><p><em>Source: Community submission — Mark H, crawler #5937. From <a href="https://pointmongo.com/browse/magic-items/santa-s-boots">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1470
+    category: magic-items
+    slug: santa-s-boots
+    url: https://pointmongo.com/browse/magic-items/santa-s-boots
+    source: 'Community submission — Mark H, crawler #5937'
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.132519Z'
+    needsRestat: false
+    missingFields: []

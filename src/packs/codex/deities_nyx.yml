@@ -1,0 +1,23 @@
+_id: uKhNcJE1q1f7k6Ve
+_key: '!journal!uKhNcJE1q1f7k6Ve'
+name: Nyx
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: B0MO6pyomf4fsjYK
+    _key: '!journal.pages!uKhNcJE1q1f7k6Ve.B0MO6pyomf4fsjYK'
+    name: Nyx
+    type: text
+    text:
+      format: 1
+      content: '<p><em>The Night Mother, an Old God of night who may have survived Apito''s rise, patient and kind to her faithful and coldly formidable to her enemies.</em></p><p>Nyx, The Night Mother, Goddess of Night</p><p>Nyx was one of the Old Gods, and she personified the night. Some say she was slain along with Nekhebit and the other Old Gods in the ascendance of Apito. Others claim that she spread herself among her various progeny to avoid destruction. Whatever the case, she is still worshipped in dark places where her devout need not fear persecution from Hellik and the other offspring of Apito. She is a patient goddess and is kind to those who venerate her, but possesses a calculating coldness that would make her a formidable enemy.</p><p>Temple: The Umbral Sanctum</p><p>High Priestess: Alia Niklaus</p><p>Nightly offering: 10 minutes of quiet reflection at her shrine</p><p>Rivals: possibly Apito and Hellik</p><p>Likely Sponsor: The Valtay Corporation</p><p>Signature Skills: Darkness spell, stealth skill</p><p>Signature stat: dexterity</p><p>Symbol: a black circle with a crescent moon and stars within.</p><p>Additional Acolyte Benefits: advantage to stealth checks, Darkvision</p><p>Additional Devotee benefits: immunity to blindness, double dex mod for all skill checks for 10 minutes once per day</p><p>Additional Zealot benefits: rank 10 stealth skill (or +2 Stealth if already lvl 10+), double dex mod for all skill checks for 4 hours once per day, level 20 Darkness spell once per day.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/deities/nyx">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1476
+    category: deities
+    slug: nyx
+    url: https://pointmongo.com/browse/deities/nyx
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.2246748Z'
+    needsRestat: false
+    missingFields: []

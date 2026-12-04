@@ -1,0 +1,19 @@
+_id: Fh7imr69j3HLjZLc
+_key: '!items!Fh7imr69j3HLjZLc'
+name: Gnawtria Lonely Hearts Plushie
+type: item
+img: https://pointmongo.com/img/entries/magic-items-gnawtria-lonely-hearts-plushie.jpg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A well-loved stuffed gnawtria that, once activated, draws every gnawtria for miles to it in a state of palpable excitement.</em></p><p>This, ahem, well loved stuffed Gnawtria is made of worn-down faux fur. This toy has seen a lot in its time, and now exerts an irresistible influence on the creatures it was designed to resemble. When activated, the stuffed animal creates a, uh, palpable excitement in all nearby gnawtria, drawing them to it, wherever it happens to be.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Doll</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Duration</th><td>10 minutes</td></tr><tr><th>Charges</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>When activated, summons Gnawtria to the stuffed rodent as per the ''Summon Ye, Vermin'' spell. This only affects Gnawtria, and does not affect other rodents or creature types.  Spell radius is equal to &lt;caster level&gt; X 1 mile. The effect lasts 10 minutes, and the item disappears after the effect ends.</li></ul><hr><p><em>Source: Community submission — Greg Holkan. From <a href="https://pointmongo.com/browse/magic-items/gnawtria-lonely-hearts-plushie">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1472
+    category: magic-items
+    slug: gnawtria-lonely-hearts-plushie
+    url: https://pointmongo.com/browse/magic-items/gnawtria-lonely-hearts-plushie
+    source: Community submission — Greg Holkan
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.1343777Z'
+    needsRestat: false
+    missingFields: []

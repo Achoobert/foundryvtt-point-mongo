@@ -1,0 +1,23 @@
+_id: RYRKNse4n3901l7u
+_key: '!items!RYRKNse4n3901l7u'
+name: Dwarven Defender
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class for the toughest, most stubborn dwarves, an immovable shield wall that keeps the rest of the army alive.</em></p><p>When you encounter dwarves on the field of battle you come to expect certain things. You expect heavy armor, flying axes, siege weapons. You expect the fortified positions. You expect the impenetrable front line. And that line, packed with interlocked, massive metal shields, are formed by the Dwarven Defenders.</p><p>The toughest, most stubborn of all the dwarves, the Defenders provide an ironclad wall behind which the remainder of the army takes shelter and lob projectiles from their siege weapons. To their allies they are steadfast allies, unwavering and able to keep everyone safe from massive amounts of damage. To their enemies they are a deterrent at best and an immovable object upon which their attacks fail at worst.</p><table><tbody><tr><th>DR</th><td>3</td></tr><tr><th>Prerequisites</th><td>Must be a dwarf. Minimum Con 30.</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+8 constitution</li><li>+2 strength</li><li>-4 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Shield Block skill</li><li>+2 catcher skill</li><li>+2 endurance skill</li></ul><p><strong>Benefits</strong></p><ul><li>once every day you can gain Rooted In Place and + [con mod] DR for up to 30 seconds. <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>-1 to advancement checks for all non-defensive skills <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/dwarven-defender">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: Must be a dwarf. Minimum Con 30.
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1478
+    category: classes
+    slug: dwarven-defender
+    url: https://pointmongo.com/browse/classes/dwarven-defender
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.2328369Z'
+    needsRestat: false
+    missingFields: []

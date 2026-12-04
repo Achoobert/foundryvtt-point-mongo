@@ -1,0 +1,19 @@
+_id: j2or7uSmVxf18854
+_key: '!items!j2or7uSmVxf18854'
+name: knot-boots
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Boots for walking with trees: root yourself in place and listen to the root network for what''s moving nearby.</em></p><p>these boots are meant for walking....with trees. They allow you to communicate via the root network. While doing so you are Rooted... or at least your feet are...</p><p>the information you can gain from the root network are as follows:</p><p>number of creatures in a half mile radius with breakdown on size</p><p>the dampness of the soil</p><p>what vegetation is being eaten (fun fact, everyone feels a shadow pain when someone connected to the root network is harmed)</p><p>how large the root network is</p><p>what kinds of Flora is in the network</p><p>the general health of the network</p><p>Duration: until you turn it off.</p><p>cooldown: on rest or 30 hours</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>2</td></tr><tr><th>Duration</th><td>until turned off</td></tr><tr><th>Cooldown</th><td>30 hours</td></tr><tr><th>Charges</th><td>1</td></tr><tr><th>Limitations</th><td>must have feet, cannot be made of liquids or fire</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Root Communication (see Description)</li></ul><hr><p><em>Source: Community submission — MelanieLaFey. From <a href="https://pointmongo.com/browse/magic-items/knot-boots">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1471
+    category: magic-items
+    slug: knot-boots
+    url: https://pointmongo.com/browse/magic-items/knot-boots
+    source: Community submission — MelanieLaFey
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.1334964Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 0ZJ6XnbJ7Sz05Vid
+_key: '!items!0ZJ6XnbJ7Sz05Vid'
+name: Velkh
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A one-eyed, three-tentacled race from space legend that speaks by telepathy, doesn''t need to breathe and shoots lasers from its eye.</em></p><p>It''s never really been clear whether the Velkh have truly existed outside of the dungeon. Across systems there are rumors and legends of similar creatures under a number of names: Watchers, Eye Sores, Tripods. They are said to exist in dark caves, in deep oceans, even in the depths of interstellar space. They observe. They abduct. Normal alien stuff.</p><p>Across descriptions a few traits remain the same.</p><p>They possess one large eye in the center of their mass, which has a hardened carapace around it. From the carapace extend three muscular tentacles. These tentacles are interchangeably used for locomotion and manipulating objects. They do not speak, communicating through telepathy. They feed on matter by breaking it down with a firm stare. And they shoot eye lasers.</p><p>So we''ve taken these creatures of space legend and turned them into a crawler race for those of you who prefer psychic abilities, powerful spells, or have a weird thing for tentacles.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr><tr><th>Prerequisites</th><td>Access to the Eye Beam spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Eye Beam spell</li><li>+2 Mental Probe spell</li></ul><p><strong>Benefits</strong></p><ul><li>advantage on vision-based perception checks <em>(moderate)</em></li><li>replace Con with Int for determining health bar values <em>(major)</em></li><li>infrared vision for [Int mod] minutes once a day <em>(major)</em></li><li>the ability to survive without breathing <em>(major)</em></li><li>3rd prehensile tentacle limb <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>no slot for chest wear or pants <em>(2 pt)</em></li><li>-2 to all weapons skills <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/velkh">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: Access to the Eye Beam spell
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1474
+    category: races
+    slug: velkh
+    url: https://pointmongo.com/browse/races/velkh
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.2173643Z'
+    needsRestat: false
+    missingFields: []

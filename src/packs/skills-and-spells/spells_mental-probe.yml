@@ -1,0 +1,44 @@
+_id: rmxLnuFqj4GQnqLC
+_key: '!items!rmxLnuFqj4GQnqLC'
+name: Mental Probe
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Read a target''s thoughts, and at high Ranks eavesdrop on their plans without them ever knowing. Governed by Intelligence.</em></p><p>Psychically detect target''s thoughts for up to 30 seconds upon a failed INT save. They can feel the invasion of their privacy and may act accordingly.</p><p>If you are in combat this requires one action per round to maintain.</p><table><tbody><tr><th>Limitations</th><td>Does not work on unintelligent targets</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/mental-probe">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 16
+  range: 30 ft
+  duration: 30 seconds
+  cooldown: 6 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Mage
+    - warlock
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: PM1FrKHxAbSTuZu7
+      rankThreshold: 5
+      description: <p>Increase duration to 1 minute. Target suffers disadvantage on its first action every round if in combat.</p>
+    - id: 9RNGFjm9A85ckgzp
+      rankThreshold: 10
+      description: <p>Extend range to 100 feet. You may now pull out specific information.</p>
+    - id: moq3mnyCA7NWEfNx
+      rankThreshold: 15
+      description: <p>Target no longer senses you in their mind. You eavesdrop on any conversations they are having and gain their impressions, thoughts, and plans being formed during that time. Duration can be up to 5 minutes.</p>
+flags:
+  point-mongo:
+    id: 1475
+    category: spells
+    slug: mental-probe
+    url: https://pointmongo.com/browse/spells/mental-probe
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-03T04:30:51.2224812Z'
+    needsRestat: false
+    missingFields: []
