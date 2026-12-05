@@ -1,0 +1,19 @@
+_id: XFqQ260I7RGemzbV
+_key: '!items!XFqQ260I7RGemzbV'
+name: Legendary Boots of the Salvaged Menagerie
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Full-length brown leather boots that ready the wearer for beasts, scrap heaps and whatever else the dungeon throws at them.</em></p><p>These full length brown leather boots are a Legendary Tier enchanted item.  When equipped they bestow the following benefits: Resistance to Force Damage, Resistance to Electrical Damage, +5 Animal Handling Skill, +5 Salvage Skill.  Hey meatpuppet! These boots prepare their wearer for many diverse situations...see if you can survive long enough to put them to use.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Force damage</li><li>Resistance to Electric damage</li><li>+5 Animal Handling Skill</li><li>+5 Salvage Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-the-salvaged-menagerie">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1487
+    category: magic-items
+    slug: legendary-boots-of-the-salvaged-menagerie
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-the-salvaged-menagerie
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.0993312Z'
+    needsRestat: false
+    missingFields: []

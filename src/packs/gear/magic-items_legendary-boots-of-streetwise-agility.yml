@@ -1,0 +1,19 @@
+_id: OrF0z8ylPs0dzAQO
+_key: '!items!OrF0z8ylPs0dzAQO'
+name: Legendary Boots of Streetwise Agility
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Fashionable suede ankle boots for the quick-footed crawler who knows how the streets work and shrugs off a beating.</em></p><p>These fashionable and sturdy brown suede ankle boots are a Legendary Tier enchanted item.  When equipped they bestow the following benefits: +10% Dexterity, +5 Streetwise Skill, Resistance to Acid damage, Immunity to Bludgeoning Damage.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Dexterity</li><li>Resistance to Acid damage</li><li>Immunity to Bludgeoning damage</li><li>+5 Streetwise Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-streetwise-agility">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1490
+    category: magic-items
+    slug: legendary-boots-of-streetwise-agility
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-streetwise-agility
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.1021733Z'
+    needsRestat: false
+    missingFields: []

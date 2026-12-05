@@ -1,0 +1,24 @@
+_id: 4mEkTqTpjT4LrXan
+_key: '!items!4mEkTqTpjT4LrXan'
+name: Stealth Archer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><strong>Missing:</strong> benefits</p><p><em>The path of least resistance: a sneaky bow-wielding rogue who softens enemies up from afar and never quite closes the distance.</em></p><p>Ah yes, the Stealth Archer. You know how they say "nature loves a crab"? The Stealth Archer is like that for RPGs. You start playing with the notion of being some big, burly fighting class. But invariably things drift off course. You find a bow. You know sneak attacks deal bonus damage, so maybe you get some levels in a stealth skill. Suddenly you''re hitting enemies from afar to "soften them up" for combat. But we all know what''s really happening, you pansy. You''re taking the path of least resistance. You''re responding to the pressures of the game the way most unskilled players do and in doing so finding success.</p><p>If it worked for Skyrim, it''ll probably work in here too. Right?</p><p><strong>Stat bonuses</strong></p><ul><li>+7 dexterity</li><li>-2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 bow or crossbow skill</li><li>+3 Stealth skill</li><li>+3 Ambush skill</li><li>+2 Aiming skill</li><li>+2 hide in shadows skill</li></ul><p><strong>Detriments</strong></p><ul><li>non-ranged weapons deal 50% less damage <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/stealth-archer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1493
+    category: classes
+    slug: stealth-archer
+    url: https://pointmongo.com/browse/classes/stealth-archer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.2004616Z'
+    needsRestat: false
+    missingFields:
+      - benefits

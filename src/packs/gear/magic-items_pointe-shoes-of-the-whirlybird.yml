@@ -1,0 +1,19 @@
+_id: eFy1KhoS4InotGQc
+_key: '!items!eFy1KhoS4InotGQc'
+name: Pointe Shoes of the Whirlybird
+type: item
+img: https://pointmongo.com/img/entries/magic-items-pointe-shoes-of-the-whirlybird.jpg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Pink ballet pointe shoes that reward a well-timed spin with deadly control of the space around you.</em></p><p>When you think of a difficult profession, I bet Ballerina wasn''t the first on your mind. Those wildly reckless people spend countless hours bending and torturing their poor tootsies, not to mention the leaping, balancing, and wearing spandex! These babies are not only terrible and deadly, but in a lovely shade of European pink.</p><p><em>Photo: Elena Kloppenburg / Unsplash</em></p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Slippers</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>In order to gain the +3 Zone of Control Skill bonus, you must have one leg in the air while spinning.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Dexterity</li><li>+1 Dodge Skill</li><li>+3 Zone Of Control Skill (Conditional)</li></ul><hr><p><em>Source: Community submission — Sweet Peter. From <a href="https://pointmongo.com/browse/magic-items/pointe-shoes-of-the-whirlybird">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1481
+    category: magic-items
+    slug: pointe-shoes-of-the-whirlybird
+    url: https://pointmongo.com/browse/magic-items/pointe-shoes-of-the-whirlybird
+    source: Community submission — Sweet Peter
+    tags: []
+    updatedAt: '2026-12-04T06:01:46.9170144Z'
+    needsRestat: false
+    missingFields: []

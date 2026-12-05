@@ -1,0 +1,19 @@
+_id: 2AAktUNiHZKVhSqD
+_key: '!items!2AAktUNiHZKVhSqD'
+name: Legendary Boots of the Nimble Piker
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Stylish black leather boots for the light-footed polearm and warhammer fighter with an unshakable mind.</em></p><p>This pair of stylish black leather boots is a Legendary Tier enchanted item.  When equipped they bestow the following benefits: +10% Dexterity, +5 Warhammer Skill, +5 Polearm Skill, Immunity to Psychic Damage.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Warhammer Skill</li><li>+10% Dexterity</li><li>+5 Polearm Skill</li><li>Immunity to Psychic damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-the-nimble-piker">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1486
+    category: magic-items
+    slug: legendary-boots-of-the-nimble-piker
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-the-nimble-piker
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.0983282Z'
+    needsRestat: false
+    missingFields: []

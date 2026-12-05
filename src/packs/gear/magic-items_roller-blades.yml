@@ -1,0 +1,19 @@
+_id: mB74PD4U51XKVy7R
+_key: '!items!mB74PD4U51XKVy7R'
+name: Roller-BLADES
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Rollerblades whose wheels have been swapped for spinning, sharpened blades, turning every kick into a slash.</em></p><p>They''re called Roller-BLADES for a good reason.</p><p>Rollerblades whose standard wheels have been replaced by rotating, sharpened blades</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10 ft. Move on suitable terrain</li><li>+3 Skill Ranks in Foot Soldier</li><li>When attacking with Foot Soldier, Bludgeoning Damage is replaced with Slashing Damage.</li></ul><hr><p><em>Source: Community submission — Beutel. From <a href="https://pointmongo.com/browse/magic-items/roller-blades">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1480
+    category: magic-items
+    slug: roller-blades
+    url: https://pointmongo.com/browse/magic-items/roller-blades
+    source: Community submission — Beutel
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.0917903Z'
+    needsRestat: false
+    missingFields: []

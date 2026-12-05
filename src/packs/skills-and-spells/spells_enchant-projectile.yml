@@ -1,0 +1,44 @@
+_id: vrEUefi5zkHIT6dM
+_key: '!items!vrEUefi5zkHIT6dM'
+name: Enchant Projectile
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Imbues your next arrow, bolt or stone with extra damage, as long as you fire it before the next round.</em></p><p>Imbue the next projectile you shoot with an additional d4 damage of piercing (or bludgeoning for slingshots).</p><p>Warning: if you do not shoot the projectile before your next round of combat, it loses its enchantment.</p><table><tbody><tr><th>Limitations</th><td>This can only be cast on projectiles you yourself are going to shoot. Enchantment is wasted if you do not shoot the projectile before the next round of combat.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/enchant-projectile">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 6
+  range: Self
+  duration: Instant
+  cooldown: 1 round
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Ranger
+    - Paladin
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: SKj8xAdZ96PCaXNv
+      rankThreshold: 5
+      description: <p>Damage increases to +[Int mod]</p>
+    - id: 580NgIR5zmH6g4YU
+      rankThreshold: 10
+      description: <p>You are able to declare the additional damage to be acid, fire, ice, lightning, force, necrotic, or holy</p>
+    - id: pJo3puIYvYmyMwwj
+      rankThreshold: 15
+      description: <p>Damage bonus is now a flat +15. Refund 50% of the mana cost if the attack kills the target.</p>
+flags:
+  point-mongo:
+    id: 1496
+    category: spells
+    slug: enchant-projectile
+    url: https://pointmongo.com/browse/spells/enchant-projectile
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.2060434Z'
+    needsRestat: false
+    missingFields: []

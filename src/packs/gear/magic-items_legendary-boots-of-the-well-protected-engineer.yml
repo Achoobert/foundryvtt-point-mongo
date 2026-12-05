@@ -1,0 +1,19 @@
+_id: 2Ty5LfpEGfZGJJ5d
+_key: '!items!2Ty5LfpEGfZGJJ5d'
+name: Legendary Boots of the Well Protected Engineer
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Soft lambskin boots that shield the tinkerer from the blowback of their own experiments.</em></p><p>These soft, lambskin boots are a Legendary Tier enchanted item.  When equipped, they bestow the following benefits: Resistance to Sonic, Acid, and Force Damage.  +5 Engineering Skill.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Sonic damage</li><li>Resistance to Acid damage</li><li>+5 Engineering Skill</li><li>Resistance to Force damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-the-well-protected-engineer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1489
+    category: magic-items
+    slug: legendary-boots-of-the-well-protected-engineer
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-the-well-protected-engineer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.1013046Z'
+    needsRestat: false
+    missingFields: []

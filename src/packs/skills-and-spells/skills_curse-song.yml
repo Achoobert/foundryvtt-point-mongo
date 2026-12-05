@@ -1,0 +1,41 @@
+_id: tXPzEXrsdlQCRVuY
+_key: '!items!tXPzEXrsdlQCRVuY'
+name: Curse Song
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>A bard''s channeled song that dooms every enemy in range for as long as you keep performing.</em></p><p>Afflict all enemies with the Doomed debuff after a successful Performance check. This debuff remains active for as long as you channel the ability.</p><p>Channeling the ability requires you to spend one action each turn to maintain the effect by singing or playing an instrument. Any actions that would disrupt your performance can end the effect. So if you are singing you must make another performance check at disadvantage to call a play verbally. If you are playing a two handed instrument and you wish to make an attack with a one-handed weapon you would also check with disadvantage to maintain the effect. You cannot attack with a two handed weapon while playing a two-handed instrument without losing the effect.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/curse-song">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 30 ft
+  cooldown: 3 hours
+  limitations: Bard skill. Must spend an action singing or playing an instrument each turn to maintain.
+  aiFavor: 1
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 2nHB0HSUaVsXquxa
+      rankThreshold: 5
+      description: <p>While Doomed affected targets have disadvantage on the first check they face each round.</p>
+    - id: TmnPAIAVnMmkhVuB
+      rankThreshold: 10
+      description: <p>While Doomed targets deal d4 less damage and have disadvantage on checks against Fear effects.</p>
+    - id: 34wlCCW8x3O96pZz
+      rankThreshold: 15
+      description: <p>Doomed targets heal one less health bar slot while affected to a minimum of zero. When determining damage against foes affected by Curse Song, round up if damage is greater than half the last affected health bar. (For instance 18 damage on a [con5] health bar would round up to 4 bars)</p>
+flags:
+  point-mongo:
+    id: 1494
+    category: skills
+    slug: curse-song
+    url: https://pointmongo.com/browse/skills/curse-song
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.2028645Z'
+    needsRestat: false
+    missingFields: []

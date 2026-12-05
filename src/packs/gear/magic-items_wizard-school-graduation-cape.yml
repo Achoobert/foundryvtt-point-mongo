@@ -5,7 +5,7 @@ type: item
 img: icons/svg/item-bag.svg
 folder: IAic1C8xuCprLJVv
 system:
-  description: '<p><em>A maroon, star-spangled graduation cape that boosts Intelligence and teaches three spells, at some cost to your dignity.</em></p><p>This is a standard issue graduation cape for the average wizard school. It is maroon with gold stars adorning it. The fabric of this garment enhances the mana of the student wearing them ... While making you look like a wannabe loser nerd!</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 intelligence</li><li>2 Charisma</li><li>+1 Magic Missile Spell</li><li>+1 Fire Fingers Spell</li><li>+1 Frost Scar Spell</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/wizard-school-graduation-cape">Point Mongo</a>.</em></p>'
+  description: '<p><em>A maroon, star-spangled graduation cape that boosts Intelligence and teaches three spells, at some cost to your dignity.</em></p><p>This is a standard issue graduation cape for the average wizard school. It is maroon with gold stars adorning it. The fabric of this garment enhances the mana of the student wearing them ... While making you look like a wannabe loser nerd!</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Cape</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 intelligence</li><li>+2 Charisma</li><li>+1 Magic Missile Spell</li><li>+1 Fire Fingers Spell</li><li>+1 Frost Scar Spell</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/wizard-school-graduation-cape">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 1297
@@ -14,6 +14,6 @@ flags:
     url: https://pointmongo.com/browse/magic-items/wizard-school-graduation-cape
     source: Community submission — Connor MT Dargan
     tags: []
-    updatedAt: '2026-11-24T01:10:12.057151Z'
+    updatedAt: '2026-12-05T06:25:01.1749519Z'
     needsRestat: false
     missingFields: []

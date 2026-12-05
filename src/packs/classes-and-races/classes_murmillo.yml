@@ -1,0 +1,23 @@
+_id: VGTtV67cLQo5ICWb
+_key: '!items!VGTtV67cLQo5ICWb'
+name: Murmillo
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A shield-slinging gladiator showboat who tanks hits, turns defense into offense and plays to the crowd.</em></p><p>The Murmillo was first introduced to the world of gladiatorial combat during the rule of Augustus Caesar. They were heavily armored and fairly immobile sword and board fighters. But that shit is boring, so we''ve scrapped the historical context.</p><p>In 2003 LucasArts Games released its magnum opus - a turn-based gladiator RPG wherein you build a team of gladiators to fight through coliseums for gold and glory. There was a decent underlying story too. It was in this game that the Murmillo shed its historical shackles and shone as a medium armored, shield slinging showboat that could ramp up crowd favor with difficult to execute skills.</p><p>This is the vision that inspired the Dungeon''s own take on the class. So grab a shield, tank some damage, and use your defense as your offense to really throw your enemies off balance.</p><table><tbody><tr><th>DR</th><td>1</td></tr><tr><th>Prerequisites</th><td>Access to the shield toss skill. Must be able to set Strength or Dexterity and Charisma to 25 on class selection.</td></tr><tr><th>Bonus box</th><td>Silver Earth box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+3 dexterity</li><li>+3 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 shield toss</li><li>+2 shield block</li><li>+2 taunt</li></ul><p><strong>Benefits</strong></p><ul><li>crowd pleaser - killing with a critical hit with your shield guarantees +1 popularity <em>(moderate)</em></li><li>advantage to advancement rolls for shield based skills <em>(major)</em></li><li>Manager benefit <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>cannot use ranged weapons <em>(1 pt)</em></li><li>-1 to checks to advance melee weapon skills <em>(1 pt)</em></li><li>+3 mana cost to all spells that are not combat buffs <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/murmillo">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: Access to the shield toss skill. Must be able to set Strength or Dexterity and Charisma to 25 on class selection.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1499
+    category: classes
+    slug: murmillo
+    url: https://pointmongo.com/browse/classes/murmillo
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-05T06:19:03.9765887Z'
+    needsRestat: false
+    missingFields: []

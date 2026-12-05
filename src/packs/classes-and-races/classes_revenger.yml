@@ -1,0 +1,24 @@
+_id: PNLpBltxTxg4Z2Py
+_key: '!items!PNLpBltxTxg4Z2Py'
+name: Revenger
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A bounty-hunting gun-and-blade professional with a Syndicate Bounty Master handing out contracts, dossiers and a fat paycheck, minus a 10% cut.</em></p><p>You didn''t come down here to make friends, and you definitely didn''t come down here to be a hero. You''re a professional problem-solver, provided the problem can be solved with a bullet, a blade, and a nice paycheck. Whether it''s a rogue Mob, a pretentious Elite, or a crawler with a fat price on their head, you track them down, tag them, and collect the reward. Just try not to get hit while you''re doing it.</p><p>---</p><p>The Bounty Master</p><p>Well look at you Mr. Big-Shot who needs a powerful figure to tell you what to kill, does it help ease your conscience?</p><p>The Bounty Master is a jaded, contract-obsessed Syndicate fixer who operates out of your personal space and can contact you via your HUD and Saferooms.</p><p>- Bounty Board Access: At the beginning of each floor, including the third one, you''ll be getting assigned up to 3 exclusive Bounty Contracts targeting specific local Mobs, Elites, Bosses, or Player-Killer Crawlers (how fun is that!). Completing a contract awards bonus gold (F × 500g to F × 2000g) or an Assassin''s/Quest Box scaled to the target.</p><p>- Target Dossiers: Before engaging your target, the Bounty Master provides a briefing, revealing a mechanical weakness, resistance, or signature attack of the target. (Equivalent to a Look for Clues success before combat starts).</p><p>- There''s No Free Lunch: unlike your typical Manager, the Bounty Master takes a 10% cut of all bounty payouts and expects you to take on at least one contract per floor.</p><table><tbody><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Intelligence</li><li>+2 Dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 to Attack of Opportunity (or Zone of Control) Skill</li><li>+1 to Dodge Skill</li><li>+1 to Double Tap Skill</li><li>+1 to Tracking Skill</li><li>+1 to the Bang Bro Spell</li><li>+1 to the Ping Spell</li></ul><p><strong>Benefits</strong></p><ul><li>+1 to Ranged Weapon Skills (Handgun, Shotgun, Bow, Crossbow, or other Firearm) <em>(extreme)</em></li><li>+1 to Edged Weapon Skills (Axe, Dagger, Longsword, Rapier) <em>(extreme)</em></li><li>Bounty Master (Manager Benefit): Gain a Syndicate Bounty Master who provides floor contracts and target dossiers <em>(major)</em></li><li>Ranged Weapon Skills can be raised to Rank 20 <em>(moderate)</em></li><li>Mobs and contract targets killed by your attacks drop 1 × F extra gold <em>(moderate)</em></li><li>Access to the Desperado Club <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Glass Jaw - Your Unenhanced Constitution is capped at 10 and cannot be raised with level-up Stat points (may still be increased by gear, Buffs, and potions) <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Spookz. From <a href="https://pointmongo.com/browse/classes/revenger">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Rogue
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1497
+    category: classes
+    slug: revenger
+    url: https://pointmongo.com/browse/classes/revenger
+    source: Community submission — Spookz
+    tags: []
+    updatedAt: '2026-12-05T06:19:03.9001734Z'
+    needsRestat: false
+    missingFields: []

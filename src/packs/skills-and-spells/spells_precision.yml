@@ -1,0 +1,45 @@
+_id: yC8Igau2EEcJernF
+_key: '!items!yC8Igau2EEcJernF'
+name: Precision
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A quick blessing that sharpens your or an ally''s next attack roll.</em></p><p>Aim true. Grant yourself or an allied target +1d4 to their next attack roll.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/precision">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 5
+  range: 30 ft
+  duration: Instant
+  cooldown: 1 minute
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Paladin
+    - Bard
+    - Ranger
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: qJu0m2OpWeOmiS6n
+      rankThreshold: 5
+      description: <p>Critical hits can occur on 19 or 20 for the next attack.</p>
+    - id: Qw1TGvjKqinVGVrX
+      rankThreshold: 10
+      description: <p>Instead of +1d4, add +[int/dex/cha mod] to the next attack roll depending on whichever stat has the highest modifier.</p>
+    - id: ZxOS4glyVQCQNsHb
+      rankThreshold: 15
+      description: <p>If the next attack hits a target below 30% health they take 3x damage. This compounds to a total of 6x damage on a critical hit.</p>
+flags:
+  point-mongo:
+    id: 1495
+    category: spells
+    slug: precision
+    url: https://pointmongo.com/browse/spells/precision
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.2051342Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: wMJsmHBm6KtHIGzR
+_key: '!items!wMJsmHBm6KtHIGzR'
+name: Legendary Boots of the Icicle Infantry
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Hard-soled black leather boots for the frontline foot soldier fighting in the cold.</em></p><p>These hard soled black leather boots are a Legendary Tier enchanted item.  When equipped they bestow the following benefits: +10% Strength, +1 Damage Resistance, Resistance to Ice Damage, +5 Foot Soldier Skill.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Foot Soldier Skill</li><li>Resistance to Ice damage</li><li>+10% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-the-icicle-infantry">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1491
+    category: magic-items
+    slug: legendary-boots-of-the-icicle-infantry
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-the-icicle-infantry
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.1030386Z'
+    needsRestat: false
+    missingFields: []

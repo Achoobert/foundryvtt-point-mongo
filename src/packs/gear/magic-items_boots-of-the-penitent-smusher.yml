@@ -1,0 +1,19 @@
+_id: dgH0gUnecHqL6J5h
+_key: '!items!dgH0gUnecHqL6J5h'
+name: Boots of the Penitent Smusher
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Spiked-sole boots that turn every smush into a lesson in shared pain, at the cost of some of your health bar.</em></p><p>Know thy enemy. It’s in the art of war or some shit… Anyway, the best way to know thy enemy is to know their pain. Little spikes extend from the soles of these boots, causing pain with every smush.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Limitations</th><td>Your max HB is reduced to 90% while wearing these boots.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Smush skill</li><li>+3 Strength</li><li>Smush deals+ 1d2 piercing damage</li></ul><hr><p><em>Source: Community submission — Jonnyppgm. From <a href="https://pointmongo.com/browse/magic-items/boots-of-the-penitent-smusher">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1479
+    category: magic-items
+    slug: boots-of-the-penitent-smusher
+    url: https://pointmongo.com/browse/magic-items/boots-of-the-penitent-smusher
+    source: Community submission — Jonnyppgm
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.0354432Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: EqjJDlEssVqniYcZ
+_key: '!items!EqjJDlEssVqniYcZ'
+name: Mesikämmen
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A towering, antlered bear demigod of Finnish myth with a natural command over beasts and a way with words.</em></p><p>The Finnish had many names for the Bear, but all were spoken with reverence. This one in particular is the silliest of the choices. Meaning "Honey Palms", this race is what happens when you mix Winnie the Pooh with a fledgling deity, a creature of myth. I guess Pooh''s already kind of in that tier though, isn''t he?</p><p>Standing over most other sentient races, this large ursine has a crown of brightly shimmering antlers upon their head and a natural command over beasts as their lord.</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Strength</li><li>+4 Constitution</li><li>+4 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Leadership</li></ul><p><strong>Benefits</strong></p><ul><li>Membership to Club Vanquisher <em>(minor)</em></li><li>See in Total Darkness <em>(minor)</em></li><li>Turn a Successful Check using Charisma into a Critical success when in a Forest Biome (Gain a non-combat benefit once per session under very specific conditions) <em>(minor)</em></li><li>Double Mana regeneration from mending and resting outside of a settlement or safe room. <em>(minor)</em></li><li>Membership in the Dungeon Book of the Floor Club (Druid, Cleric, and Bard only) <em>(moderate)</em></li><li>Natural Antler attack at [Rank = Floor Number] that deals 1d8+Str piercing damage. <em>(major)</em></li><li>Swap Intelligence for Charisma for the purposes of determining Maximum Mana. <em>(major)</em></li><li>All of the Following Skills can be raised to Rank 20: Good Impression, Diplomacy, Leadership, Negotiation, Persuasion, Animal Handling <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Limited Weapon Choice (Cannot equip unless they can strap on to an appendage) <em>(2 pt)</em></li><li>Cannot Worship a Deity <em>(1 pt)</em></li><li>Disadvantage on using a thematically linked group of Skills (Dextrous Hand Movements i.e. Sleight of Hand) <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — BoscoTheBear. From <a href="https://pointmongo.com/browse/races/mesik-mmen">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1492
+    category: races
+    slug: mesik-mmen
+    url: https://pointmongo.com/browse/races/mesik-mmen
+    source: Community submission — BoscoTheBear
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.1951948Z'
+    needsRestat: false
+    missingFields: []

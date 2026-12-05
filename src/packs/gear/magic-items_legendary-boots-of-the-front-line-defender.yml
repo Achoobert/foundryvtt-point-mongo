@@ -1,0 +1,19 @@
+_id: hGzYpAJtbQwa4zew
+_key: '!items!hGzYpAJtbQwa4zew'
+name: Legendary Boots of the Front Line Defender
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Sturdy grey leather boots that harden the wearer''s body for holding the line.</em></p><p>These sturdy full length grey leather boots are a Legendary enchanted item!  When equipped they bestow the following benefits: +2 Damage Resistance, +10% Strength, + 10% Constitution.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Strength</li><li>+10% Constitution</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-boots-of-the-front-line-defender">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1482
+    category: magic-items
+    slug: legendary-boots-of-the-front-line-defender
+    url: https://pointmongo.com/browse/magic-items/legendary-boots-of-the-front-line-defender
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-04T05:57:39.0944902Z'
+    needsRestat: false
+    missingFields: []
