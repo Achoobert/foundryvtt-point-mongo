@@ -1,0 +1,19 @@
+_id: fQS5iOj4df7hx0uZ
+_key: '!items!fQS5iOj4df7hx0uZ'
+name: Celestial Boots of the Unholy Iron Hydra
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Gleaming copper-capped western boots made from planar hydra hide, granting regeneration, iron skin and a powerful strike.</em></p><p>These gleaming western style boots are fashioned from the skin of a Planar Hydra.  They are adorned with copper toe caps.   They are a Celestial Tier enchanted item.  When equipped they bestow the following benefits:  Regeneration at Rank 6, Powerful Strike at Rank 6, Iron Skin Buff, Catcher Skill at Rank 6, Resistance to Holy Damage.  Hope you never meet a celestial hydra in the World Dungeon, as they will take offence to you wearing the skin of their kin.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Celestial</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Regeneration Skill at Rank 6</li><li>Powerful Strike Skill at Rank 6</li><li>Iron Skin Buff</li><li>Catcher Skill at Rank 6</li><li>Resistance to Holy damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-boots-of-the-unholy-iron-hydra">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1503
+    category: magic-items
+    slug: celestial-boots-of-the-unholy-iron-hydra
+    url: https://pointmongo.com/browse/magic-items/celestial-boots-of-the-unholy-iron-hydra
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8902748Z'
+    needsRestat: false
+    missingFields: []

@@ -5,7 +5,7 @@ type: item
 img: icons/svg/item-bag.svg
 folder: DQe5zLLcJ9ViGbgq
 system:
-  description: '<p><strong>Missing:</strong> slot, effects</p><p><em>An epic long coat granting endurance and constitution buffs, cursed to make short-statured beings irresistibly attracted to the wearer.</em></p><p><strong>Type:</strong> Cursed Coat</p><p>Grants Brisk-Walk (doubles pace), enhanced endurance (less fatigue), +10 Constitution, and Short-Shanks Summon (item spell, 1x/30 hrs, summons 4 short stout warriors who fight and cook, remembering each death). The curse: makes the wearer irresistibly appealing to anyone under 4'' tall, with +15% charisma toward short-folk, who may start following the wearer around.</p><table><tbody><tr><th>Type</th><td>Coat</td></tr></tbody></table><hr><p><em>Source: Community submission — Jay (Crawler #221). From <a href="https://pointmongo.com/browse/loot/leather-duster-of-long-walks">Point Mongo</a>.</em></p>'
+  description: '<p><em>A long, waxed leather western duster that doubles your travel, toughens you up and charms the shorter folk.</em></p><p><strong>Type:</strong> Coat</p><p>Long, brown, waxed leather, western-styled coat that grants multiple benefits.</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Coat</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Brisk Walk (doubles travel distance for one day per floor).</li><li>+10 Constitution.</li><li>Fatigue Resistance.</li><li>+50% Charisma bonus to Halflings/Hobbits and other similar shorter-folk.</li></ul><hr><p><em>Source: Community submission — Jay (Crawler #221). From <a href="https://pointmongo.com/browse/loot/leather-duster-of-long-walks">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 158
@@ -16,9 +16,6 @@ flags:
     tags:
       - dcc-ccs
       - loot
-      - cursed
-    updatedAt: '2026-09-03T16:30:37.1367304Z'
+    updatedAt: '2026-12-05T17:12:10.744016Z'
     needsRestat: false
-    missingFields:
-      - slot
-      - effects
+    missingFields: []

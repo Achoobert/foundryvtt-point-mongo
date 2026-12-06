@@ -1,0 +1,19 @@
+_id: CtbzXjFreuXIQg4K
+_key: '!items!CtbzXjFreuXIQg4K'
+name: Celestial Iron Boots of Horse Power
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Boots with iron horseshoes nailed to the soles for endurance, speed and a mean kick.</em></p><p>These boots have iron horse shoes nailed into the soles. They imbue the wearer with great endurance and speed, as well as a mean high powered kick. They will render you Neigh untouchable.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Dexterity</li><li>+3 Strength</li><li>+5 Foot Soldier</li><li>+5 Smush</li><li>+10 Movement</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/celestial-iron-boots-of-horse-power">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1507
+    category: magic-items
+    slug: celestial-iron-boots-of-horse-power
+    url: https://pointmongo.com/browse/magic-items/celestial-iron-boots-of-horse-power
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8939303Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: IBQdYqLvbJEoZGhs
+_key: '!items!IBQdYqLvbJEoZGhs'
+name: Celestial Boots of Pugilistic Enhancement
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Blue patent leather boxing boots for the crawler who fights with their fists and plays to the crowd.</em></p><p>These lace up, blue patent leather boots resemble the footwear worn by professional boxers before the collapse.  They are a Celestial Tier enchanted item.  When equipped, they bestow the following benefits:  +6 Pugilism Skill, Resistance to Electric Damage, +1 Damage Resistance, +20% Charisma, +20% Strength.  Float like a butterfly, sting like a Brindled Vespa.  Just be sure to play for the crowd.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+6 Pugilism Skill</li><li>Resistance to Electric damage</li><li>+20% Charisma</li><li>+20% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-boots-of-pugilistic-enhancement">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1505
+    category: magic-items
+    slug: celestial-boots-of-pugilistic-enhancement
+    url: https://pointmongo.com/browse/magic-items/celestial-boots-of-pugilistic-enhancement
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8921268Z'
+    needsRestat: false
+    missingFields: []

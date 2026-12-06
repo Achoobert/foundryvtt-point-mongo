@@ -9,15 +9,15 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A thousand Earth hobbies to hang on a crawler, or on whatever the potion decides they are now.</em></p><p>A thousand hobbies from back home, collected by Chorus of Sanctuary. Draw as many as you need; the same hobby never comes up twice in one draw.</p><p>A handful appear under two names, because they have two. Cycling is also biking, draughts is also checkers.</p><hr><p><em>Source: Chorus of Sanctuary. From <a href="https://pointmongo.com/browse/roll-tables/1000-hobbies">Point Mongo</a>.</em></p>'
+      content: '<p><em>A thousand Earth hobbies to hang on a crawler, or on whatever the potion decides they are now.</em></p><p>A thousand hobbies from back home, collected by PinePorcupine. Draw as many as you need; the same hobby never comes up twice in one draw.</p><p>A handful appear under two names, because they have two. Cycling is also biking, draughts is also checkers.</p><hr><p><em>Source: PinePorcupine. From <a href="https://pointmongo.com/browse/roll-tables/1000-hobbies">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 809
     category: roll-tables
     slug: 1000-hobbies
     url: https://pointmongo.com/browse/roll-tables/1000-hobbies
-    source: Chorus of Sanctuary
+    source: PinePorcupine
     tags: []
-    updatedAt: '2026-11-26T02:21:29.1050876Z'
+    updatedAt: '2026-12-05T16:31:30.2792765Z'
     needsRestat: false
     missingFields: []

@@ -1,0 +1,43 @@
+_id: aoPsjuplm0Uf9ga6
+_key: '!items!aoPsjuplm0Uf9ga6'
+name: Tingle
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A distracting tingle at the back of the target''s skull that throws off their next roll.</em></p><p>You give the target a distracting tingle in the back of their head on passing an opposed charisma check. This grants them disadvantage on their next roll.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/tingle">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  manaCost: 5
+  range: 30 ft
+  duration: Instant
+  cooldown: 30 seconds
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Bard
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: ibp7EUKtGwBf4Vwg
+      rankThreshold: 5
+      description: <p>Target suffers disadvantage on all rolls for 10 seconds.</p>
+    - id: 5DzkRPf393xwUoty
+      rankThreshold: 10
+      description: <p>Add + rank to your charisma check.</p>
+    - id: ymjvbmHGcGn4NMb7
+      rankThreshold: 15
+      description: <p>Target also receives Woozy debuff. On Great Success target suffers disadvantage to all attacks and strength based checks for 1 minute.</p>
+flags:
+  point-mongo:
+    id: 1502
+    category: spells
+    slug: tingle
+    url: https://pointmongo.com/browse/spells/tingle
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8858807Z'
+    needsRestat: false
+    missingFields: []

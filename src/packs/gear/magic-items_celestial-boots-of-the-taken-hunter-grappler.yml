@@ -1,0 +1,19 @@
+_id: stI1CDeclys4B9WS
+_key: '!items!stI1CDeclys4B9WS'
+name: Celestial Boots of the Taken Hunter-Grappler
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Self-fitting black leather boots built by the System AI for tracking down a crawler and choking them out.</em></p><p>These long black leather boots will re-size themselves to fit any foot.  They are a Celestial Tier enchanted item.  When equipped they bestow the following benefits: Choke Out Skill at Rank 6, Toss Skill at Rank 6, Find Crawler Skill at Rank 6, +20% Strength, +6 Detect Trap Skill.  These boots were designed by the System AI to enhance a very specific set of skills.  A crawler wearing them is a nightmare for his chosen prey.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Celestial</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Choke Out Skill at Rank 6</li><li>Find Crawler Skill at Rank 6</li><li>+20% Strength</li><li>+6 Detect Trap Skill</li><li>Toss Skill at Rank 6</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-boots-of-the-taken-hunter-grappler">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1504
+    category: magic-items
+    slug: celestial-boots-of-the-taken-hunter-grappler
+    url: https://pointmongo.com/browse/magic-items/celestial-boots-of-the-taken-hunter-grappler
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8912147Z'
+    needsRestat: false
+    missingFields: []

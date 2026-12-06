@@ -1,0 +1,19 @@
+_id: ydmVL7IxRgY09kO0
+_key: '!items!ydmVL7IxRgY09kO0'
+name: Stabletto Heels
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Razor-sharp stiletto heels with bladed heels for fabulous, ankle-wrecking kicks, especially against anyone already on the ground.</em></p><p>These are razor sharp stiletto heels with steel soles and blades for the heel.</p><p>Have you ever dreamed of looking absolutely fabulous while kicking ass, well these naughty girls you live out that ferocious dream with peak efficiency. However the dungeon will not be held responsible for what happens to your ankles next.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Piercing</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>(Fashion is pain) disadvantage when traversing difficult terrain.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>(Heel strike): allows the wearer to perform a 1d6 piercing attack +dex.</li><li>(Slay Queen) when striking a prone enemy increase the damage dice to 1d10.</li></ul><hr><p><em>Source: Community submission — Leastbadge. From <a href="https://pointmongo.com/browse/magic-items/stabletto-heels">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1506
+    category: magic-items
+    slug: stabletto-heels
+    url: https://pointmongo.com/browse/magic-items/stabletto-heels
+    source: Community submission — Leastbadge
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8930413Z'
+    needsRestat: false
+    missingFields: []

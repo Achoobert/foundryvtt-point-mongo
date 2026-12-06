@@ -1,0 +1,19 @@
+_id: S4ZXMbdLBkci8EqU
+_key: '!items!S4ZXMbdLBkci8EqU'
+name: Michael's Sneakers of Schoolyard Chic
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>The flashiest sneakers on the playground, boosting your moves and letting you hang in the air, as long as you keep them clean.</em></p><p>You remember that one kid in the Schoolyard with the Fanciest brand new sneakers, they practically glowed, they were always great at sports &amp; they were always surrounded by all the popular kids. Now that kid is you!</p><p>These sneakers grants the wearer a boost to dexterity, charisma, the jump skill and grants the Hangtime ability.</p><p>Hangtime - One per hour, the wearer a may cast Hover with a limited duration of 1 second. If these sneakers are pristine and clean the wearer may cast the ability every 5mins and the duration is 5 seconds.</p><p>Warning! These sneakers will aggravate dog mobs to attack your feet.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Charges</th><td>1/hour*</td></tr><tr><th>Limitations</th><td>Warning! These sneakers will aggravate dog mobs to attack your feet.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 dexterity</li><li>+3 charisma</li><li>+3 jump skill</li><li>Hangtime ability</li></ul><hr><p><em>Source: Community submission — Walschie. From <a href="https://pointmongo.com/browse/magic-items/michael-s-sneakers-of-schoolyard-chic">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1508
+    category: magic-items
+    slug: michael-s-sneakers-of-schoolyard-chic
+    url: https://pointmongo.com/browse/magic-items/michael-s-sneakers-of-schoolyard-chic
+    source: Community submission — Walschie
+    tags: []
+    updatedAt: '2026-12-05T17:12:10.8956423Z'
+    needsRestat: false
+    missingFields: []
