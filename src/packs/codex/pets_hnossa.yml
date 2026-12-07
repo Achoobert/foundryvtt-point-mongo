@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A shorthaired tortoiseshell cat raised in a litter, mischievous and playful.</em></p><dl class="stat-block"><dt>Species</dt><dd>Feline</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>Shorthaired Tortoiseshell Cat. Youth: Litter Raised. Training: Mischievous. Adult: Scrapper. Quirk: Playful.</p><hr><p><em>Source: Community submission — Kyton786 (Crawler #11890), Crawler #11892. From <a href="https://pointmongo.com/browse/pets/hnossa">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A shorthaired tortoiseshell cat raised in a litter, mischievous and playful.</em></p><dl class="stat-block"><dt>Species</dt><dd>Feline</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>Shorthaired Tortoiseshell Cat. Youth: Litter Raised. Training: Mischievous. Adult: Scrapper. Quirk: Playful.</p><table><tbody><tr><th>origin</th><td>Earth-born</td></tr></tbody></table><hr><p><em>Source: Community submission — Kyton786 (Crawler #11890), Crawler #11892. From <a href="https://pointmongo.com/browse/pets/hnossa">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 33
@@ -21,6 +21,8 @@ flags:
       - animal-companion
       - pet
       - cat
-    updatedAt: '2026-08-31T17:12:29.7258171Z'
+    updatedAt: '2026-12-07T01:20:58.2909966Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

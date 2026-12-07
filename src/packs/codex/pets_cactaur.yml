@@ -10,7 +10,7 @@ pages:
     src: https://pointmongo.com/img/entries/pets-cactaur.jpg
     text:
       format: 1
-      content: '<p><img src="https://pointmongo.com/img/entries/pets-cactaur.jpg"></p><p><em>A cactus-horse with spines on every attack that fires back a needle blast at anything that hits it in melee.</em></p><p>They say it was created by a mad mage, but I asked and none of them admitted to this. Still, this cactus-horse abomination isn’t the sickest shit in the dungeon. In fact, it’s pretty tame. Just don’t be surprised if everyone laughs at you when you throw one of these at them.</p><p>Size: Infant - Medium, Adult - Huge</p><p>Bonded Role: Aggressive</p><p>Move 60ft</p><p>Spines: Adds an additional +F damage to all attacks</p><p>Back Claw and Bite</p><p>Level 15 Benefits:</p><p>Needle Blast: 60ft range, Fd10 Piercing damage. Note: The Cactaur will automatically cast Needle Blast, with advantage, against enemies that hit it in Melee.</p><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/cactaur">Point Mongo</a>.</em></p>'
+      content: '<p><img src="https://pointmongo.com/img/entries/pets-cactaur.jpg"></p><p><em>A cactus-horse with spines on every attack that fires back a needle blast at anything that hits it in melee.</em></p><p>They say it was created by a mad mage, but I asked and none of them admitted to this. Still, this cactus-horse abomination isn’t the sickest shit in the dungeon. In fact, it’s pretty tame. Just don’t be surprised if everyone laughs at you when you throw one of these at them.</p><p>Size: Infant - Medium, Adult - Huge</p><p>Bonded Role: Aggressive</p><p>Move 60ft</p><p>Spines: Adds an additional +F damage to all attacks</p><p>Back Claw and Bite</p><p>Level 15 Benefits:</p><p>Needle Blast: 60ft range, Fd10 Piercing damage. Note: The Cactaur will automatically cast Needle Blast, with advantage, against enemies that hit it in Melee.</p><table><tbody><tr><th>infantSize</th><td>4</td></tr><tr><th>adultSize</th><td>6</td></tr><tr><th>role</th><td>Aggressive</td></tr><tr><th>abilities</th><td>["60ft Move"]</td></tr><tr><th>attacks</th><td>[{"name":"Back Claw","as":"Back Claw"},{"name":"Bite","as":"Bite"}]</td></tr><tr><th>level15</th><td>Needle Blast: 60ft range, Fd10 Piercing damage. Note: The Cactaur will automatically cast Needle Blast, with advantage, against enemies that hit it in Melee.</td></tr></tbody></table><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/cactaur">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 1277
@@ -19,6 +19,6 @@ flags:
     url: https://pointmongo.com/browse/pets/cactaur
     source: Community submission — Drossithrax
     tags: []
-    updatedAt: '2026-11-21T22:50:09.5293523Z'
+    updatedAt: '2026-12-07T01:20:58.2845902Z'
     needsRestat: false
     missingFields: []

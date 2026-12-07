@@ -10,7 +10,9 @@ pages:
     src: https://pointmongo.com/img/entries/pets-lunar-highland-cow.jpg
     text:
       format: 1
-      content: '<p><img src="https://pointmongo.com/img/entries/pets-lunar-highland-cow.jpg"></p><p><em>A fluffy, moon-jumping highland cow that lends you its Charisma and later bursts into stunning Milky Way sparkles.</em></p><p>Born of the herd whose ancestor includes the cow that jumped over the moon.</p><p>Size: Infant - small, Adult - huge</p><p>Bonded Role: Utility</p><p>Jump Move 50ft</p><p>Resistance to Psychic damage</p><p>Level 15 Benefits:</p><p>Milky Way: A blinding storm of sparkles blasts out in a 20ft radius burst. Everyone inside this area has advantage on skill check to hide. This also provides illumination, and fascinates enemies. Make an opposed charisma check, on a failure, targets gain the Stun debuff.</p><p>You may add the pet’s Charisma bonus to your social skill checks to influence NPCs and crawlers.</p><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/lunar-highland-cow">Point Mongo</a>.</em></p>'
+      content: |-
+        <p><img src="https://pointmongo.com/img/entries/pets-lunar-highland-cow.jpg"></p><p><em>A fluffy, moon-jumping highland cow that lends you its Charisma and later bursts into stunning Milky Way sparkles.</em></p><p>Born of the herd whose ancestor includes the cow that jumped over the moon.</p><p>Size: Infant - small, Adult - huge</p><p>Bonded Role: Utility</p><p>Jump Move 50ft</p><p>Resistance to Psychic damage</p><p>Level 15 Benefits:</p><p>Milky Way: A blinding storm of sparkles blasts out in a 20ft radius burst. Everyone inside this area has advantage on skill check to hide. This also provides illumination, and fascinates enemies. Make an opposed charisma check, on a failure, targets gain the Stun debuff.</p><p>You may add the pet’s Charisma bonus to your social skill checks to influence NPCs and crawlers.</p><table><tbody><tr><th>infantSize</th><td>2</td></tr><tr><th>adultSize</th><td>6</td></tr><tr><th>role</th><td>Utility</td></tr><tr><th>abilities</th><td>["Jump 50ft","Resistance: Psychic"]</td></tr><tr><th>level15</th><td>Milky Way: A blinding storm of sparkles blasts out in a 20ft radius burst. Everyone inside this area has advantage on skill check to hide. This also provides illumination, and fascinates enemies. Make an opposed charisma check, on a failure, targets gain the Stun debuff.
+        You may add the pet’s Charisma bonus to your social skill checks to influence NPCs and crawlers.</td></tr></tbody></table><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/lunar-highland-cow">Point Mongo</a>.</em></p>
 flags:
   point-mongo:
     id: 1275
@@ -19,6 +21,6 @@ flags:
     url: https://pointmongo.com/browse/pets/lunar-highland-cow
     source: Community submission — Drossithrax
     tags: []
-    updatedAt: '2026-11-21T22:50:09.5283073Z'
+    updatedAt: '2026-12-07T01:20:58.2929696Z'
     needsRestat: false
     missingFields: []

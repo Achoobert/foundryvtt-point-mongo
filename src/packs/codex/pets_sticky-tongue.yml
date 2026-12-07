@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A pangolin companion with natural armor plates, climbing claws, and a defensive curl-into-a-ball ability.</em></p><dl class="stat-block"><dt>Species</dt><dd>Pangolin</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p><strong>Traits:</strong> Natural Armor Plates, Whip Tongue, Natural Claws.</p><p><strong>Skills:</strong></p><ul><li>Rugged Climbing — can climb near-smooth surfaces due to curved claws on each leg</li><li>Total Protection — when curled into a ball, increases toughness by 500%, but cannot make physical attacks while active</li><li>Bonded Skill: Ball Shield — when bonded, the pangolin curls up into a ball on your hand and forearm, activating Total Protection</li></ul><p><strong>Bonus:</strong> Racial Enemy — Insects. +5% damage increase to all physical damage against creatures with the insect trait at level 1 (up to 50% at level 15, and 200% at level 20).</p><hr><p><em>Source: Community submission — Blackscyes (Crawler #33822). From <a href="https://pointmongo.com/browse/pets/sticky-tongue">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A pangolin companion with natural armor plates, climbing claws, and a defensive curl-into-a-ball ability.</em></p><dl class="stat-block"><dt>Species</dt><dd>Pangolin</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p><strong>Traits:</strong> Natural Armor Plates, Whip Tongue, Natural Claws.</p><p><strong>Skills:</strong></p><ul><li>Rugged Climbing — can climb near-smooth surfaces due to curved claws on each leg</li><li>Total Protection — when curled into a ball, increases toughness by 500%, but cannot make physical attacks while active</li><li>Bonded Skill: Ball Shield — when bonded, the pangolin curls up into a ball on your hand and forearm, activating Total Protection</li></ul><p><strong>Bonus:</strong> Racial Enemy — Insects. +5% damage increase to all physical damage against creatures with the insect trait at level 1 (up to 50% at level 15, and 200% at level 20).</p><hr><p><em>Source: Community submission — Blackscyes (Crawler #33822). From <a href="https://pointmongo.com/browse/pets/sticky-tongue">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 36
@@ -21,6 +21,8 @@ flags:
       - animal-companion
       - pet
       - pangolin
-    updatedAt: '2026-08-31T17:12:29.7279521Z'
+    updatedAt: '2026-12-07T01:20:58.3064334Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

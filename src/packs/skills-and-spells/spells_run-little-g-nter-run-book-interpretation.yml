@@ -1,0 +1,42 @@
+_id: MfQpe5JlZCW2BXOM
+_key: '!items!MfQpe5JlZCW2BXOM'
+name: Run, Little Günter, Run (Book Interpretation)
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Summon Little Günter, load him with an attack, and send him running at your enemy before it goes off.</em></p><p>Summons a small, fat, child-like creature named Little Günter. Little Günter only has a single HB slot and will remain in front of you until you cast a spell, use a skill, or otherwise attack him. Attacking Günter activates him. The effects of the attack will be temporarily “stored” until Günter times out. Once activated, Günter will run away from you as fast as he can.</p><p>You must activate Little Günter within 30 seconds of summoning him, otherwise he will dissipate.</p><p>If you designate a target, Günter will run toward your target. The stored attack will trigger once he reaches the target or times out.</p><p>If you do not designate a target, Günter will try to flee from you in a random direction.</p><p>Once activated, Günter’s constitution mod will increase to that of the caster. If a second attack kills Little Günter before he reaches his target or times out, he will immediately trigger the stored attack.</p><p>Günter has only one action, can only take the move action, and has a move of 20ft and a step of 10ft.</p><table><tbody><tr><th>Limitations</th><td>You must activate Little Günter within 30 seconds of summoning him, otherwise he will dissipate.</td></tr></tbody></table><hr><p><em>Source: Community submission — Dewey. From <a href="https://pointmongo.com/browse/spells/run-little-g-nter-run-book-interpretation">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 20
+  range: Melee
+  duration: 20 seconds + the number of seconds equal to mana added
+  cooldown: 10 Hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 15aDsZ83Dogqmwj6
+      rankThreshold: 5
+      description: <p>Seconds added to duration is changed to 2 seconds for every mana added to this spell above the minimum</p>
+    - id: Gh7yi2VNJeayAqRk
+      rankThreshold: 10
+      description: <p>Cooldown is decreased to 5 hours and Günter is given two actions. Günter is spend an action to split into two Günters for two separate targets. The same target cannot be selected by a split Günter.</p>
+    - id: mQMzThAKbUXKkbFy
+      rankThreshold: 15
+      description: <p>Cooldown is changed to 1 hour and Günter can split into five different Günters for five different targets and gains a move of 30ft and a Step of 15ft.</p>
+flags:
+  point-mongo:
+    id: 1524
+    category: spells
+    slug: run-little-g-nter-run-book-interpretation
+    url: https://pointmongo.com/browse/spells/run-little-g-nter-run-book-interpretation
+    source: Community submission — Dewey
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.8021922Z'
+    needsRestat: false
+    missingFields: []

@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A longhaired tortoiseshell cat raised free-range, with a curious quirk.</em></p><dl class="stat-block"><dt>Species</dt><dd>Feline</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>Longhaired Tortoiseshell Cat. Youth: Abandoned. Training: Free Range. Adult: Pile of Floof. Quirk: Curious.</p><hr><p><em>Source: Community submission — Kyton786 (Crawler #11890), Crawler #11891. From <a href="https://pointmongo.com/browse/pets/freya">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A longhaired tortoiseshell cat raised free-range, with a curious quirk.</em></p><dl class="stat-block"><dt>Species</dt><dd>Feline</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>Longhaired Tortoiseshell Cat. Youth: Abandoned. Training: Free Range. Adult: Pile of Floof. Quirk: Curious.</p><table><tbody><tr><th>origin</th><td>Earth-born</td></tr></tbody></table><hr><p><em>Source: Community submission — Kyton786 (Crawler #11890), Crawler #11891. From <a href="https://pointmongo.com/browse/pets/freya">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 32
@@ -21,6 +21,8 @@ flags:
       - animal-companion
       - pet
       - cat
-    updatedAt: '2026-08-31T17:12:29.7251511Z'
+    updatedAt: '2026-12-07T01:20:58.2884602Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

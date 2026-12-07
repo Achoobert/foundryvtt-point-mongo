@@ -1,0 +1,19 @@
+_id: kMtPQI2bTAFKTL6t
+_key: '!items!kMtPQI2bTAFKTL6t'
+name: Enchanted Boots of Walkin
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Celestial cowgirl boots that double your speed and leave a trail of sheol fire behind you.</em></p><p>These cowgirl boots were made for walkin, activate these to walk twice as fast and leaving a trail of sheol fire.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>Damage type</th><td>Fire</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Cooldown</th><td>Once every 12 hours</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Double Speed</li><li>Trail of Sheol fire (5d10)</li></ul><hr><p><em>Source: Community submission — Gestaltgear. From <a href="https://pointmongo.com/browse/magic-items/enchanted-boots-of-walkin">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1516
+    category: magic-items
+    slug: enchanted-boots-of-walkin
+    url: https://pointmongo.com/browse/magic-items/enchanted-boots-of-walkin
+    source: Community submission — Gestaltgear
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7493761Z'
+    needsRestat: false
+    missingFields: []

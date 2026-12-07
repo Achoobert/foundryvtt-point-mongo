@@ -10,7 +10,9 @@ pages:
     src: https://pointmongo.com/img/entries/pets-gryphungus.jpg
     text:
       format: 1
-      content: '<p><img src="https://pointmongo.com/img/entries/pets-gryphungus.jpg"></p><p><em>A gryphon fused with a ''Shroom Bloom whose spores make wounded enemies explode in a chain reaction.</em></p><p>A symbiotic combination of a ‘Shroom Bloom from the 4th Floor and a Gryphon, the Gryphungus is a majestic mountain of decay.</p><p>Size: Infant - Tiny, Adult - Large</p><p>Bonded Role: Aggressive</p><p>Resistance to Poison and Necrotic Damage</p><p>Back Claw and Bite</p><p>Level 15 Benefits:</p><p>Flying Move 50 ft</p><p>Spore Burst: All targets below 25% HB that are within a 30ft radius of the Gryphungus explode in a Spore Burst, suffering Fd8 Necrotic damage. After a creature explodes, whether it lives or dies, all creatures within a 20ft radius of that creature that are below 25% HB also explode. This continues to chain as long as there are eligible targets within 20 ft of an explosion. A creature may only explode like this once per combat round.</p><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/gryphungus">Point Mongo</a>.</em></p>'
+      content: |-
+        <p><img src="https://pointmongo.com/img/entries/pets-gryphungus.jpg"></p><p><em>A gryphon fused with a 'Shroom Bloom whose spores make wounded enemies explode in a chain reaction.</em></p><p>A symbiotic combination of a ‘Shroom Bloom from the 4th Floor and a Gryphon, the Gryphungus is a majestic mountain of decay.</p><p>Size: Infant - Tiny, Adult - Large</p><p>Bonded Role: Aggressive</p><p>Resistance to Poison and Necrotic Damage</p><p>Back Claw and Bite</p><p>Level 15 Benefits:</p><p>Flying Move 50 ft</p><p>Spore Burst: All targets below 25% HB that are within a 30ft radius of the Gryphungus explode in a Spore Burst, suffering Fd8 Necrotic damage. After a creature explodes, whether it lives or dies, all creatures within a 20ft radius of that creature that are below 25% HB also explode. This continues to chain as long as there are eligible targets within 20 ft of an explosion. A creature may only explode like this once per combat round.</p><table><tbody><tr><th>infantSize</th><td>1</td></tr><tr><th>adultSize</th><td>5</td></tr><tr><th>role</th><td>Aggressive</td></tr><tr><th>abilities</th><td>["Resistance: Poison","Resistance: Necrotic"]</td></tr><tr><th>attacks</th><td>[{"name":"Back Claw","as":"Back Claw"},{"name":"Bite","as":"Bite"}]</td></tr><tr><th>level15</th><td>Flying Move 50 ft
+        Spore Burst: All targets below 25% HB that are within a 30ft radius of the Gryphungus explode in a Spore Burst, suffering Fd8 Necrotic damage. After a creature explodes, whether it lives or dies, all creatures within a 20ft radius of that creature that are below 25% HB also explode. This continues to chain as long as there are eligible targets within 20 ft of an explosion. A creature may only explode like this once per combat round.</td></tr></tbody></table><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/gryphungus">Point Mongo</a>.</em></p>
 flags:
   point-mongo:
     id: 1281
@@ -19,6 +21,6 @@ flags:
     url: https://pointmongo.com/browse/pets/gryphungus
     source: Community submission — Drossithrax
     tags: []
-    updatedAt: '2026-11-21T22:50:09.5318171Z'
+    updatedAt: '2026-12-07T01:20:58.2905292Z'
     needsRestat: false
     missingFields: []

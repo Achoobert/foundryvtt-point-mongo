@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A pet bunny that wandered into the dungeon and became a loyal Dire Rabbit.</em></p><dl class="stat-block"><dt>Species</dt><dd>Rabbit</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>A poor pet bunny that wandered into the dungeon, pursued by its owner.</p><p><strong>Changes after entering the Dungeon:</strong> Became a Dire Rabbit — a ferocious beast known to devour creatures multiple times its size. It is loyal to a fault, never leaving your side unless ordered. With its cute form, enemies will underestimate it at their peril.</p><hr><p><em>Source: Community submission — The Royal Grumble (Crawler #9002). From <a href="https://pointmongo.com/browse/pets/fluffy-dire-rabbit">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A pet bunny that wandered into the dungeon and became a loyal Dire Rabbit.</em></p><dl class="stat-block"><dt>Species</dt><dd>Rabbit</dd><dt>Stats</dt><dd>Level 1</dd><dt>Class</dt><dd>See Description</dd></dl><p>A poor pet bunny that wandered into the dungeon, pursued by its owner.</p><p><strong>Changes after entering the Dungeon:</strong> Became a Dire Rabbit — a ferocious beast known to devour creatures multiple times its size. It is loyal to a fault, never leaving your side unless ordered. With its cute form, enemies will underestimate it at their peril.</p><table><tbody><tr><th>origin</th><td>Earth-born</td></tr></tbody></table><hr><p><em>Source: Community submission — The Royal Grumble (Crawler #9002). From <a href="https://pointmongo.com/browse/pets/fluffy-dire-rabbit">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 31
@@ -21,6 +21,8 @@ flags:
       - animal-companion
       - pet
       - rabbit
-    updatedAt: '2026-08-31T17:12:29.7244136Z'
+    updatedAt: '2026-12-07T01:20:58.2874897Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

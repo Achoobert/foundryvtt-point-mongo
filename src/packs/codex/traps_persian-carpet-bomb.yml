@@ -1,0 +1,23 @@
+_id: XgLi7Cf4obZgaFfr
+_key: '!journal!XgLi7Cf4obZgaFfr'
+name: Persian Carpet Bomb
+folder: i4V5JDum8ZGrgq0L
+pages:
+  - _id: UFjQr8RA4K7FuS2n
+    _key: '!journal.pages!XgLi7Cf4obZgaFfr.UFjQr8RA4K7FuS2n'
+    name: Persian Carpet Bomb
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A beautiful Persian rug whose tassels turn into fuses the moment someone steps in the middle.</em></p><p>Intricately woven and beautifully designed Persian carpet. Will activate 30 seconds after being set down. Anything placed on it within that time frame will not detonate. When someone steps on the center, the tassels light and spark, burning down in a second like fuses. This causes 2d6 Bludgeoning damage with a 5ft Blast radius and +5ft Splash. This carpet will definitely send you flying, but not in the way you''d hoped.</p><hr><p><em>Source: Community submission — evilranma42. From <a href="https://pointmongo.com/browse/traps/persian-carpet-bomb">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1525
+    category: traps
+    slug: persian-carpet-bomb
+    url: https://pointmongo.com/browse/traps/persian-carpet-bomb
+    source: Community submission — evilranma42
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.819018Z'
+    needsRestat: false
+    missingFields: []

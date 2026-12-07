@@ -1,0 +1,44 @@
+_id: 8XnWTdQnjAmK8Bmz
+_key: '!items!8XnWTdQnjAmK8Bmz'
+name: Remote Viewing
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A psychic scrying spell that lets you silently watch a known location on the floor from anywhere.</em></p><p>I always feel like somebody''s watching meee!</p><p>For decades your spy agencies have tried to train operatives to be able to spy on people from afar. Then you developed satellites.</p><p>This spell lets you scry a known location to view events occurring there for [int mod] minutes. No satellites required.</p><p>The area of effect is 5x[INT] sq feet with a cap at 500sq ft.  You may see the events in the area as though you are present, but there is no sound, taste, touch or smell. And you cannot interact with the environment. If the area is protected against scrying, the effect fails.</p><p>You must maintain concentration on this effect or it fails.</p><p>This is a psychic ability/spell.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/remote-viewing">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 40
+  range: Any known location on the floor.
+  duration: '[Int mod] minutes'
+  cooldown: 30 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Mage
+    - Cleric
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: y0owvZqlGPkSCAfn
+      rankThreshold: 5
+      description: <p>You may roll an INT check at disadvantage to scry a protected location.</p>
+    - id: kBimanUiP7CL93aH
+      rankThreshold: 10
+      description: <p>You may roll opposed INT check to use this on a specific crawler, NPC, or mob you know.</p>
+    - id: YBwtxTyIanTJ1c0W
+      rankThreshold: 15
+      description: <p>INT checks made in this spell are rolled with advantage. The spell transposes events into your notepad for storage. It will even try to transcribe spoken words if you are looking at the speaker, though errors may occur.</p>
+flags:
+  point-mongo:
+    id: 1521
+    category: spells
+    slug: remote-viewing
+    url: https://pointmongo.com/browse/spells/remote-viewing
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7970337Z'
+    needsRestat: false
+    missingFields: []

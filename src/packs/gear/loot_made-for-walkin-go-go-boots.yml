@@ -1,0 +1,19 @@
+_id: sflht5oLWobwY2Z8
+_key: '!items!sflht5oLWobwY2Z8'
+name: '"Made for Walkin''" Go-Go Boots'
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>Pristine white 1960s go-go boots with a vengeful aura, made for walking all over your enemies.</em></p><p>A pair of pristine, knee-high white patent leather boots from the mid-1960s, complete with chunky block heels. Despite being completely impractical for dungeon-delving, they carry the lingering, vengeful aura of a woman who has had just about enough of your lies.</p><p>***Note from the System AI: "Ugh. Really? You''re putting leather over those glorious, pristine piggies? You''re suffocating perfection. It’s a tragedy. A crime against humanity. Take them off. Now. Please."</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Damage type</th><td>Sonic</td></tr><tr><th>Cooldown</th><td>5 hours</td></tr><tr><th>Limitations</th><td>Cursed Effect: • Foot Fetishist''s Lament: Because these boots completely cover your feet, you suffer a -50% penalty to all Smush skill gains. Additionally, any loot boxes awarded for stomp-related achievements are automatically downgraded</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Dexterity</li><li>+3 Charisma</li><li>+15% Movement Speed (Doubled when walking away from an argument or an active explosion)</li><li>That''s Just What They''ll Do (Passive): You completely ignore all non-magical difficult terrain (mud, rubble, viscera, and the shattered egos of your enemies). You cannot be slowed, knocked prone, or immobilized by ground-based effects while moving forward.</li><li>Walk All Over You (Active - 5 hours cooldown): Target a knocked-down, stunned, or smaller enemy within melee range. You deliver a devastating stomp attack that deals 300% unarmed kick damage and inflicts the Humiliated debuff, reducing the target''s Armor and Willpower by 25% for 15 seconds.</li><li>Are You Ready, Boots? Start Walkin'' (Active - 5-hour cooldown): For 15 seconds, a phantom bassline echoes through the dungeon. Every step you take leaves behind a glowing, high-contrast footprint that detonates after 5 seconds, dealing moderate sonic and force damage to anyone following in your tracks. (1d6 in a 5 ft radius)</li></ul><hr><p><em>Source: Community submission — Seladriana. From <a href="https://pointmongo.com/browse/loot/made-for-walkin-go-go-boots">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1528
+    category: loot
+    slug: made-for-walkin-go-go-boots
+    url: https://pointmongo.com/browse/loot/made-for-walkin-go-go-boots
+    source: Community submission — Seladriana
+    tags: []
+    updatedAt: '2026-12-07T04:37:53.5554489Z'
+    needsRestat: false
+    missingFields: []

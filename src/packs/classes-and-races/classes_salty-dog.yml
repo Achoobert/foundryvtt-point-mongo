@@ -1,0 +1,24 @@
+_id: CtynFnaij1S8YHhQ
+_key: '!items!CtynFnaij1S8YHhQ'
+name: Salty Dog
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A hardened pirate dog, sharpest at sea, with the sea legs to match.</em></p><p>Every dog has its day. Particularly lucky dogs get to have their day at sea. The luckiest dogs get to leave home, join a pirate crew, and spend their lives looting and pillaging. Beloved of captain and crew, these mutts serve as mascots and a bellwether for morale.</p><p>Except now we''re dealing with a dog with a higher degree of intelligence. A dog who has survived mutinies and boarding parties and has gone days without drinking and weeks without eating. Who has been hardened by life on the sea, but not broken by it. Nay. This dog has taken its floggings, has drowned its sorrows in mead and rum. This dog is a new man . . .? Woman?</p><p>I''ve lost the thread.</p><p>You''re a kick ass pirate dog. Yo ho!</p><table><tbody><tr><th>Prerequisites</th><td>Dog or canine-like species</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+1 strength</li><li>+4 dexterity</li><li>+3 constitution</li><li>-2 intelligence</li><li>-2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 swimming skill</li><li>+2 balance skill</li><li>+2 survival skill</li><li>+1 ropework skill</li><li>+2 to any one weapon or attack skill</li></ul><p><strong>Benefits</strong></p><ul><li>access to Desperado Club <em>(minor)</em></li><li>advantage on charisma checks when dealing with other pirates/seafarers <em>(minor)</em></li><li>drowning resistance <em>(moderate)</em></li><li>+2 bonus to str, dex, and con-based skills while in water or on a seafaring craft <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>no access to club vanquisher <em>(1 pt)</em></li><li>cannot worship any gods that are not to do with water, seafaring, or rogues <em>(1 pt)</em></li><li>sea legs - disadvantage on dex-based skill checks if you have not been in water or on a vessel on water for at least 30 minutes every 30 hours <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/salty-dog">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Rogue
+  prerequisites: Dog or canine-like species
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1518
+    category: classes
+    slug: salty-dog
+    url: https://pointmongo.com/browse/classes/salty-dog
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7684528Z'
+    needsRestat: false
+    missingFields: []

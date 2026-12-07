@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A young Pembroke Corgi who chased her runaway cat straight into the dungeon.</em></p><dl class="stat-block"><dt>Species</dt><dd>Corgi (Canine)</dd><dt>Stats</dt><dd>Level 1</dd></dl><p>She enters chasing/herding her kitty, who was running away and went down the stairs that appeared in front of her. She is only two years old, so still has her puppiness, but is getting her corgi body — aka potato-ness. She has high charisma, decent strength (she Kool-Aid Man''s through the door when coming inside), and high intelligence.</p><hr><p><em>Source: Community submission — Chewyz (Crawler #408). From <a href="https://pointmongo.com/browse/pets/lady-luna-andarna">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A young Pembroke Corgi who chased her runaway cat straight into the dungeon.</em></p><dl class="stat-block"><dt>Species</dt><dd>Corgi (Canine)</dd><dt>Stats</dt><dd>Level 1</dd></dl><p>She enters chasing/herding her kitty, who was running away and went down the stairs that appeared in front of her. She is only two years old, so still has her puppiness, but is getting her corgi body — aka potato-ness. She has high charisma, decent strength (she Kool-Aid Man''s through the door when coming inside), and high intelligence.</p><table><tbody><tr><th>origin</th><td>Earth-born</td></tr></tbody></table><hr><p><em>Source: Community submission — Chewyz (Crawler #408). From <a href="https://pointmongo.com/browse/pets/lady-luna-andarna">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 34
@@ -21,6 +21,8 @@ flags:
       - animal-companion
       - pet
       - dog
-    updatedAt: '2026-08-31T17:12:29.726595Z'
+    updatedAt: '2026-12-07T01:20:58.2924618Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

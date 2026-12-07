@@ -1,0 +1,43 @@
+_id: bLM20MGXNwsmG2wx
+_key: '!items!bLM20MGXNwsmG2wx'
+name: Sticky Fingers
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>An invisible magic hand for fetching small objects at range, or lifting them from someone''s pockets.</em></p><p>You create an invisible magical force that allows you to manipulate and retrieve small objects from a distance.</p><p>You can pull an unattended object weighing up to 5 lbs toward yourself, provided it is within range and you have a clear path to it. The object floats through the air at a speed of 10 feet per round.</p><p>You may also attempt to steal small objects from creatures. Make an Int-Opposed Check against the target. On Success, you retrieve an eligible object from their possession without them immediately noticing.</p><table><tbody><tr><th>Limitations</th><td>Objects that are firmly held, worn, attached, or secured require an Int-Opposed Check. You cannot use this spell to remove equipped weapons or armor.</td></tr></tbody></table><hr><p><em>Source: Community submission — Dewey. From <a href="https://pointmongo.com/browse/spells/sticky-fingers">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 3
+  range: 30ft
+  duration: 1 Round
+  cooldown: ''
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 3VF5tiGZ4dZGYIMr
+      rankThreshold: 5
+      description: <p>Increase the maximum object weight to 15 lbs. You can manipulate objects at a speed of 20 feet per round.</p>
+    - id: FGHKAl416ETPYFoz
+      rankThreshold: 10
+      description: <p>Increase the maximum object weight to 30 lbs. You can manipulate objects with greater precision, allowing you to turn keys, open unlocked doors, pull levers, press buttons, and operate simple mechanisms.</p>
+    - id: 8y3Isezv3eqtB4IC
+      rankThreshold: 15
+      description: <p>Increase the maximum object weight to 50 lbs. You can manipulate up to three objects simultaneously. You may also attempt to disarm an opponent by magically pulling an equipped weapon from their grasp, requiring a successful INT-Opposed Check.</p>
+flags:
+  point-mongo:
+    id: 577
+    category: spells
+    slug: sticky-fingers
+    url: https://pointmongo.com/browse/spells/sticky-fingers
+    source: Community submission — Dewey
+    tags:
+      - spells
+    updatedAt: '2026-12-07T04:40:30.2984089Z'
+    needsRestat: false
+    missingFields: []

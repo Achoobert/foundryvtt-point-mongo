@@ -1,0 +1,24 @@
+_id: 4LhvSmKJcn9txJsr
+_key: '!items!4LhvSmKJcn9txJsr'
+name: Peltast
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>An ancient-style javelin skirmisher who skewers threats from afar before they can reach the party.</em></p><p>Throwing shit has always been a combat technique humans have used. You started with rocks and sticks. Then you made those sticks more aerodynamic, and suddenly you had thrown impaling weapons. During the rise of ancient western civilizations, lightly armored skirmishers would use thrown weapons to harry enemy formations in hit and run maneuvers. They would be stationed in difficult terrain to prevent enemies from taking superior tactical positions, and they provided much needed flank support for the traditional phalanx.</p><p>The javelin, once a time-honored weapon of war, has since found itself relegated to the realm of esoteric Olympic sport, with only a few of you upjumped apes actually caring to watch it and fewer still dedicating themselves to the craft.</p><p>No more!</p><p>We invite you to skewer your enemies from afar. Use naught but your vision and a superior throwing arm to put an end to threats before they can close on your party.</p><table><tbody><tr><th>Prerequisites</th><td>Javelin skill level 3 or higher</td></tr><tr><th>Bonus box</th><td>Earth hobby box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 strength</li><li>+4 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 javelin skill</li><li>+3 aiming skill</li><li>+2 perception skill</li></ul><p><strong>Benefits</strong></p><ul><li>double range of sight <em>(minor)</em></li><li>+1 to advancement checks for Javelin skill <em>(minor)</em></li><li>may use str instead of dex for Javelin skill <em>(moderate)</em></li><li>on critical hit with javelin apply either staggered or bleed to target <em>(moderate)</em></li><li>+5ft step <em>(major)</em></li><li>Javelin can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>take additional d4 damage from melee attacks <em>(1 pt)</em></li><li>disadvantage on advancement rolls for melee skills <em>(1 pt)</em></li><li>disadvantage on attack rolls if you have any movement impairment debuff <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/peltast">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Ranger
+  prerequisites: Javelin skill level 3 or higher
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1517
+    category: classes
+    slug: peltast
+    url: https://pointmongo.com/browse/classes/peltast
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7674679Z'
+    needsRestat: false
+    missingFields: []

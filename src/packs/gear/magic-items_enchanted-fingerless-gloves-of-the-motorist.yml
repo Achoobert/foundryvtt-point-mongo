@@ -1,0 +1,20 @@
+_id: AU7FQ0585gCjCD6s
+_key: '!items!AU7FQ0585gCjCD6s'
+name: Enchanted Fingerless Gloves of the Motorist
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>Classic fingerless biker gloves that protect your palms and leave your fingers free.</em></p><p>Commonly worn by bikers world wide, these fingerless leather gloves protect your palms while leaving your fingers free.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/magic-items/enchanted-fingerless-gloves-of-the-motorist">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1511
+    category: magic-items
+    slug: enchanted-fingerless-gloves-of-the-motorist
+    url: https://pointmongo.com/browse/magic-items/enchanted-fingerless-gloves-of-the-motorist
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7449213Z'
+    needsRestat: false
+    missingFields:
+      - effects

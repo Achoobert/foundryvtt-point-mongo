@@ -1,0 +1,19 @@
+_id: Vj11ktKATh17p7gS
+_key: '!items!Vj11ktKATh17p7gS'
+name: New Balances of Fatherly Advice
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Well-worn dad sneakers that make you tougher and turn your helping hand into a double-strength assist, recharged by a dad joke.</em></p><p>"Ya know slick, I think ya really tried your darnedest in there and I just want ya to know we''re so tootin-proud of ya!"</p><p>These off-white sneakers bear the mild wear of a hundred trips to the Crispy Cream, two dozen car washes, and that one time he tried a pickup game of basketball and pulled his hamstring. Now you can be the most stylish DILF in the dungeon with these puppies on your puppies.</p><p>While equipped these grant +1 DR additionally when the wearer takes the Intervene Action to assist another crawler''s action they may expend the charge from this item. The number of bonus dice the assist gives is doubled and the assisted crawler gains +1 temp HB.</p><p>Limitation: This item only has 1 charge, and to refill it the wearer must tell a "Dad Joke"</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Shoes</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Charges</th><td>1 per dad joke</td></tr><tr><th>Limitations</th><td>This item only has 1 charge, and to refill it the wearer must tell a "Dad Joke"</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 DR</li><li>When taking the Intervene Action use 1 charge to provide +1 temporary HB and double the dice benefit to the target.</li></ul><hr><p><em>Source: Community submission — Rugburn. From <a href="https://pointmongo.com/browse/magic-items/new-balances-of-fatherly-advice">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1510
+    category: magic-items
+    slug: new-balances-of-fatherly-advice
+    url: https://pointmongo.com/browse/magic-items/new-balances-of-fatherly-advice
+    source: Community submission — Rugburn
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7435743Z'
+    needsRestat: false
+    missingFields: []

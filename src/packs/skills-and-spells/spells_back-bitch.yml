@@ -1,0 +1,42 @@
+_id: esdVQOpU3ylVEcTQ
+_key: '!items!esdVQOpU3ylVEcTQ'
+name: Back Bitch
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A pulse of force that slams into a target and, with practice, shoves them back.</em></p><p>You conjure a concentrated pulse of force to push a target.</p><p>Deals 1d4 + Int Force damage</p><table><tbody><tr><th>Base damage</th><td>1d4 + Int</td></tr></tbody></table><hr><p><em>Source: Community submission — Dewey. From <a href="https://pointmongo.com/browse/spells/back-bitch">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 4
+  range: 20ft
+  duration: ''
+  cooldown: ''
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: 1d4
+    stat: int
+    damageType: force
+  upgrades:
+    - id: 0Lsy7m9VZFEkzqBC
+      rankThreshold: 5
+      description: <p>+1d4 base damage</p>
+    - id: 0qzSFm8bvk7ALfMD
+      rankThreshold: 10
+      description: <p>+1d4 base damage and pushes the target 10 feet.</p>
+    - id: SCXqIe8E69vGPefC
+      rankThreshold: 15
+      description: <p>+1d4 base damage and pushes the target 15 feet. Targets that collide with an obstacle take 1 Rank damage die and gain the Staggered debuff.</p>
+flags:
+  point-mongo:
+    id: 1523
+    category: spells
+    slug: back-bitch
+    url: https://pointmongo.com/browse/spells/back-bitch
+    source: Community submission — Dewey
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7988288Z'
+    needsRestat: false
+    missingFields: []

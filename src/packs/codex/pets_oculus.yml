@@ -9,7 +9,7 @@ pages:
     type: text
     text:
       format: 1
-      content: '<p><em>A tiger-bodied Gazeclaw predator with a floating eyeball head that can overwhelm foes with visions of their own death.</em></p><p><strong>Species:</strong> Gazeclaw</p><p>A tiger-bodied predator with a giant floating eyeball for a head, black-striped fur mixed with armored chitin, and no visible mouth — its ribcage unfolds into a circular feeding maw instead. Moves almost silently, slightly out of sync with reality. Its massive eye can detect hidden creatures and briefly overwhelm enemies with terrifying visions of possible deaths, slowing reactions and causing fear. Tamed, it behaves like an oversized cosmic housecat — watching over sleeping allies, purring during combat, and bringing wounded enemies home as gifts, with a low purr that unsettles anyone nearby.</p><hr><p><em>Source: Community submission — Brenden Harden (Crawler #12193). From <a href="https://pointmongo.com/browse/pets/oculus">Point Mongo</a>.</em></p>'
+      content: '<p><strong>Missing:</strong> Size, Bonded role</p><p><em>A tiger-bodied Gazeclaw predator with a floating eyeball head that can overwhelm foes with visions of their own death.</em></p><p><strong>Species:</strong> Gazeclaw</p><p>A tiger-bodied predator with a giant floating eyeball for a head, black-striped fur mixed with armored chitin, and no visible mouth — its ribcage unfolds into a circular feeding maw instead. Moves almost silently, slightly out of sync with reality. Its massive eye can detect hidden creatures and briefly overwhelm enemies with terrifying visions of possible deaths, slowing reactions and causing fear. Tamed, it behaves like an oversized cosmic housecat — watching over sleeping allies, purring during combat, and bringing wounded enemies home as gifts, with a low purr that unsettles anyone nearby.</p><hr><p><em>Source: Community submission — Brenden Harden (Crawler #12193). From <a href="https://pointmongo.com/browse/pets/oculus">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 302
@@ -20,6 +20,8 @@ flags:
     tags:
       - dcc-ccs
       - pets
-    updatedAt: '2026-09-02T04:50:41.7387151Z'
+    updatedAt: '2026-12-07T01:20:58.295988Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Size
+      - Bonded role

@@ -1,0 +1,42 @@
+_id: lqgu0ox8EBr5LLV8
+_key: '!items!lqgu0ox8EBr5LLV8'
+name: Air Walk
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A conjured platform of force that lets you stand on thin air until it takes a couple of hits.</em></p><p>Create a temporary platform of magical force beneath your feet that you can stand on in Mid-air.</p><p>The platform dissipates after being struck twice by an attack or spell.</p><hr><p><em>Source: Community submission — Dewey. From <a href="https://pointmongo.com/browse/spells/air-walk">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 4
+  range: Self
+  duration: 1 Round
+  cooldown: ''
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: IWRTYB3hTt5EWlZA
+      rankThreshold: 5
+      description: <p>Duration increases to 2 rounds.</p>
+    - id: AY8eaRUFc8BNZbAI
+      rankThreshold: 10
+      description: <p>You can create platforms for willing targets within 5 feet.</p>
+    - id: dnhgOTO9BPckPJQw
+      rankThreshold: 15
+      description: <p>Platforms last 5 rounds and can be moved with an Action within 15ft.</p>
+flags:
+  point-mongo:
+    id: 1522
+    category: spells
+    slug: air-walk
+    url: https://pointmongo.com/browse/spells/air-walk
+    source: Community submission — Dewey
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7979486Z'
+    needsRestat: false
+    missingFields: []

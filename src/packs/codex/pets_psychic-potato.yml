@@ -10,7 +10,9 @@ pages:
     src: https://pointmongo.com/img/entries/pets-psychic-potato.jpg
     text:
       format: 1
-      content: '<p><img src="https://pointmongo.com/img/entries/pets-psychic-potato.jpg"></p><p><em>A potted potato plant that tanks hits and answers every one with a psychic blast, wherever the attacker is.</em></p><p>It’s a potato plant. In a pot. It’s psychic. I don’t understand what part of that confuses you.</p><p>Size: Infant - Tiny, Adult - Small</p><p>Bonded Role: Tank</p><p>DR = F</p><p>Catcher Skill</p><p>Level 15 Benefits:</p><p>Brain Blast: When it takes damage, it responds with a piercing psychic blast. Whatever damages it regardless of distance or line of sight is attacked. If successful, the target takes Fd10 psychic damage. If the target is within 30ft of the potato, it also gains the terrified debuff.</p><p>Fear Spell</p><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/psychic-potato">Point Mongo</a>.</em></p>'
+      content: |-
+        <p><img src="https://pointmongo.com/img/entries/pets-psychic-potato.jpg"></p><p><em>A potted potato plant that tanks hits and answers every one with a psychic blast, wherever the attacker is.</em></p><p>It’s a potato plant. In a pot. It’s psychic. I don’t understand what part of that confuses you.</p><p>Size: Infant - Tiny, Adult - Small</p><p>Bonded Role: Tank</p><p>DR = F</p><p>Catcher Skill</p><p>Level 15 Benefits:</p><p>Brain Blast: When it takes damage, it responds with a piercing psychic blast. Whatever damages it regardless of distance or line of sight is attacked. If successful, the target takes Fd10 psychic damage. If the target is within 30ft of the potato, it also gains the terrified debuff.</p><p>Fear Spell</p><table><tbody><tr><th>infantSize</th><td>1</td></tr><tr><th>adultSize</th><td>2</td></tr><tr><th>role</th><td>Tank</td></tr><tr><th>abilities</th><td>["Catcher (Rank = Floor)"]</td></tr><tr><th>level15</th><td>Brain Blast: When it takes damage, it responds with a piercing psychic blast. Whatever damages it regardless of distance or line of sight is attacked. If successful, the target takes Fd10 psychic damage. If the target is within 30ft of the potato, it also gains the terrified debuff.
+        Fear Spell</td></tr></tbody></table><hr><p><em>Source: Community submission — Drossithrax. From <a href="https://pointmongo.com/browse/pets/psychic-potato">Point Mongo</a>.</em></p>
 flags:
   point-mongo:
     id: 1278
@@ -19,6 +21,6 @@ flags:
     url: https://pointmongo.com/browse/pets/psychic-potato
     source: Community submission — Drossithrax
     tags: []
-    updatedAt: '2026-11-21T22:50:09.5298576Z'
+    updatedAt: '2026-12-07T01:20:58.2999467Z'
     needsRestat: false
     missingFields: []

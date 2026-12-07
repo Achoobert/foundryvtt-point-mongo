@@ -1,0 +1,23 @@
+_id: CcJmJhyaI5ewarIH
+_key: '!items!CcJmJhyaI5ewarIH'
+name: Technomancer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A garage-built genius who reads schematics like spell scrolls and builds tougher machines than anyone else.</em></p><p>Technomancers are the nerds who spent more time in a garage than in a basement. They won their school science fair with a small hovercraft, or a robot, or an automatic circumcisor, or some other bullshit. They understand technology like it''s magic. They can read a schematic like a spell scroll and conjure forth inventions that would''ve made your Leonardo Da Vinci say, "Shit, that''s almost as cool something I would have made."</p><p>They might not be the life of a party, but who needs parties when you can make your own friends?</p><table><tbody><tr><th>Prerequisites</th><td>Level 5 in engineering or Gear head skill</td></tr><tr><th>Crafting table</th><td>Tier 1 engineering table</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 dexterity</li><li>+6 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Engineering skill</li><li>+3 Gear head skill</li><li>+2 Repair skill</li><li>+2 clockwork triplicate spell</li></ul><p><strong>Benefits</strong></p><ul><li>double INT mod on repair checks <em>(minor)</em></li><li>advantage to intelligence based checks and spells when the target is a synthetic creature (robot, golem, etc) <em>(minor)</em></li><li>vehicles or automatons you craft have 1 additional health bar for every 5 ranks in the pertinent crafting skill you have. <em>(major)</em></li><li>Engineering OR Gear Head can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>deal 50% less damage with all weapons unless they are hammers or have moving parts (like a handgun, crossbow, chainsaw, flail) <em>(2 pt)</em></li><li>+3 mana cost for all healing spells <em>(2 pt)</em></li><li>disadvantage on charisma-based checks unless they are dealing with their engineering interests <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/technomancer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Arcanist
+  prerequisites: Level 5 in engineering or Gear head skill
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1520
+    category: classes
+    slug: technomancer
+    url: https://pointmongo.com/browse/classes/technomancer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7730449Z'
+    needsRestat: false
+    missingFields: []

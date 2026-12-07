@@ -1,0 +1,24 @@
+_id: LZrS5uzKTF65Cy8g
+_key: '!items!LZrS5uzKTF65Cy8g'
+name: Divine Seeker
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A deity''s relic hunter: part historian, part grave robber, doing the church''s legwork so the priests get the glory.</em></p><p>When people think of the devotees of the gods, they usually think of stuffy old dudes wearing robes, smoking pipes, playing grab ass and telling racist jokes in Club Vanquisher. Or they think of armored holy warriors carrying out crusades for their god.  Neither of these are off the mark.</p><p>While the divine seekers keep company with these sorts, they are a breed apart. These priests represent a more subtle branch of the questing arm of the church. Part historian, part grave robber, the Seekers are tasked by their gods to locate and obtain divine relics, sniff out the dens of their enemies agents, and deliver information and artifacts back to the church so the priests and paladins can get all the glory.</p><p>Must choose a deity upon selection.</p><p><strong>Stat bonuses</strong></p><ul><li>+4 dexterity</li><li>+4 intelligence</li><li>-2 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 investigation skill</li><li>+2 detect trap skill</li><li>+2 lockpicking skill</li><li>+2 religion skill</li><li>+2 perception skill</li></ul><p><strong>Benefits</strong></p><ul><li>club vanquisher membership. <em>(minor)</em></li><li>Divine guidance - once per day you may double your stat mod for a class skill check relevant to a quest you are performing for your deity, your church, or Club Vanquisher <em>(minor)</em></li><li>resistance to a damage type associated with your deity (ie fire for Emberus, necrotic for Nekhebit) <em>(moderate)</em></li><li>once per floor, on successful completion of a quest for your deity you may roll to advance one of your class skills <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage on all skill checks if you lose favor with your god until such a time as you regain their favor <em>(2 pt)</em></li><li>disadvantage on charisma based checks with followers of an opposed deity <em>(1 pt)</em></li><li>vulnerability to a damage type opposed to/not associated with your deity (IE ice for Emberus, necrotic for Apito) <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/divine-seeker">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Cleric
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1519
+    category: classes
+    slug: divine-seeker
+    url: https://pointmongo.com/browse/classes/divine-seeker
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7693657Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: eBcS57hAF2fVebZz
+_key: '!items!eBcS57hAF2fVebZz'
+name: Enchanted Nude Leggs Pantyhose
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Snag-proof pantyhose from the iconic plastic egg that root you firmly in place when you need it.</em></p><p>She''s got legs and she knows how to use them! Stored in a silver plastic egg that supplies endless entertainment to 3 year olds, these Leggs pantyhose are truly anti-snag, the color of your natural skin tone, and shimmer slightly in direct light.</p><table><tbody><tr><th>Slot</th><td>Legs</td></tr><tr><th>Type</th><td>Underwear</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>Duration</th><td>90 sec</td></tr><tr><th>Cooldown</th><td>30 hr</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Provides the Rooted In Place Buff once every 30 hours for  90 seconds</li></ul><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/magic-items/enchanted-nude-leggs-pantyhose">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1513
+    category: magic-items
+    slug: enchanted-nude-leggs-pantyhose
+    url: https://pointmongo.com/browse/magic-items/enchanted-nude-leggs-pantyhose
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7467235Z'
+    needsRestat: false
+    missingFields: []

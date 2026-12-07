@@ -1,0 +1,19 @@
+_id: KGCHHnTeyAo9k7Eu
+_key: '!items!KGCHHnTeyAo9k7Eu'
+name: Zip-Up Boots
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Absurdly comfortable sneaker-boot hybrids that soak exhaustion and put a spring in your step, if you can get them on.</em></p><p>These boots look like the offspring of high end athletic sneakers and a pair of knee high patent leather dress boots. These boots have a long zipper that runs from near the ankle, turning along the outside of the boot. They are extremely comfortable, but an absolute bitch and a half to put on and take off. When wearing them, your feet gain the Pampered buff for a number of hours equal to 1/4 of your level, rounded up. Additionally, once per day, you may cast the Twinkle-Toes spell on yourself.</p><p>Pampered - This buff allows you to soak 1 level of exhaustion. This benefit does not stack. Once a level of exhaustion has been soaked by the Pampered condition, the buff ends.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>The boots are difficult to put on and take off. Unlike most footwear, these boots may not be added or removed using the crawler''s inventory. Instead, the boots must be manually donned or doffed. Additionally, this takes time. It takes two rounds in combat to don or doff these boots.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 DR</li><li>Pampered Condition</li><li>Once Per Day use of Twinkle Toes spell</li></ul><hr><p><em>Source: Community submission — Greg Holkan. From <a href="https://pointmongo.com/browse/magic-items/zip-up-boots">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1515
+    category: magic-items
+    slug: zip-up-boots
+    url: https://pointmongo.com/browse/magic-items/zip-up-boots
+    source: Community submission — Greg Holkan
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.7485102Z'
+    needsRestat: false
+    missingFields: []

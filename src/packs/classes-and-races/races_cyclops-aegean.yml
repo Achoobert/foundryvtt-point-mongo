@@ -1,0 +1,23 @@
+_id: izUdONlY5Xietrz7
+_key: '!items!izUdONlY5Xietrz7'
+name: Cyclops (Aegean)
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The Greek-myth cyclops: an 8-to-10-foot, one-eyed brute built for throwing, smashing and holding the line, if not for book learning.</em></p><p>Did you know the idea of cyclopses, at least in the human tradition, came from you idiots looking at elephant skulls and being too dumb to connect that bone structure with a known creature?</p><p>There are a lot of different cyclops varieties stomping around in the dungeon. Most are stupid, sluggish, and prone to over-drinking. All have that one stupid eye. The Aegean variant pulls from the characteristics of cyclopses found in your Greek mythology. They basically look like you crossed an orc and a human, gave it the one big eye in the middle of its face, then pumped it with growth hormone until it''s about 8 to 10 feet tall. Which is, coincidentally, exactly what we''ve done here.</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+3 constitution</li><li>-2 intelligence</li><li>-2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Throwing Skill</li><li>+2 to one bludgeoning weapon skill</li><li>+2 Survival skill</li><li>+2 Iron Stomach skill</li><li>+2 intimidate skill</li></ul><p><strong>Benefits</strong></p><ul><li>darkvision <em>(minor)</em></li><li>once per day, at the end of a scene, you may perform an investigation or perception check at advantage and double your INT modifier for the roll. <em>(minor)</em></li><li>You can use zone of control skill with any melee weapon. <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage on saves against blindness effects <em>(1 pt)</em></li><li>-2 to all Hide in Shadows and Stealth checks <em>(1 pt)</em></li><li>slow learner - disadvantage to advancement checks for spells <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/cyclops-aegean">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1509
+    category: races
+    slug: cyclops-aegean
+    url: https://pointmongo.com/browse/races/cyclops-aegean
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-07T04:37:48.6150344Z'
+    needsRestat: false
+    missingFields: []
