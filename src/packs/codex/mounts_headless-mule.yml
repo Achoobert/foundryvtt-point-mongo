@@ -10,7 +10,7 @@ pages:
     src: https://pointmongo.com/img/entries/mounts-headless-mule.png
     text:
       format: 1
-      content: '<p><img src="https://pointmongo.com/img/entries/mounts-headless-mule.png"></p><p><em>A fire-necked mule that kicks, gallops and casts Fear, yours for 35,000 gold.</em></p><p>This odd creature has the body of a mule and fire shooting out of its neck. Legend tell of its speed, strong kicks and, despite the absence of a head, a terrifying neigh that can be heard from a distance.</p><p>Size: Large (5)</p><p>If purchased, it costs 35.000 gold.</p><p>- They have a Regular Trample attack</p><p>- They can cast Fear as a natural spell [Rank=F] with a 5 hour cooldown</p><hr><p><em>Source: Community submission — Gabe M. From <a href="https://pointmongo.com/browse/mounts/headless-mule">Point Mongo</a>.</em></p>'
+      content: '<p><img src="https://pointmongo.com/img/entries/mounts-headless-mule.png"></p><p><strong>Missing:</strong> Move</p><p><em>A fire-necked mule that kicks, gallops and casts Fear, yours for 35,000 gold.</em></p><p>This odd creature has the body of a mule and fire shooting out of its neck. Legend tell of its speed, strong kicks and, despite the absence of a head, a terrifying neigh that can be heard from a distance.</p><p>Size: Large (5)</p><p>If purchased, it costs 35.000 gold.</p><p>- They have a Regular Trample attack</p><p>- They can cast Fear as a natural spell [Rank=F] with a 5 hour cooldown</p><table><tbody><tr><th>size</th><td>5</td></tr><tr><th>price</th><td>35000</td></tr><tr><th>trample</th><td>true</td></tr><tr><th>abilities</th><td>["They can cast Fear as a natural spell [Rank=F] with a 5 hour cooldown"]</td></tr><tr><th>upgrades</th><td>["Trample"]</td></tr></tbody></table><hr><p><em>Source: Community submission — Gabe M. From <a href="https://pointmongo.com/browse/mounts/headless-mule">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 771
@@ -19,6 +19,7 @@ flags:
     url: https://pointmongo.com/browse/mounts/headless-mule
     source: Community submission — Gabe M
     tags: []
-    updatedAt: '2026-11-11T20:08:41.6749376Z'
+    updatedAt: '2026-12-08T03:54:26.970135Z'
     needsRestat: false
-    missingFields: []
+    missingFields:
+      - Move
