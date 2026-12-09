@@ -1,0 +1,19 @@
+_id: 82r1KoBQmEJ3iz5v
+_key: '!items!82r1KoBQmEJ3iz5v'
+name: Enchanted Gloves of Sagacious Protection
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Long, supple black leather gloves that sharpen your mind and toughen your hide.</em></p><p>These long, supple black leather gloves are a Gold tier enchanted item.  When equipped, they bestow the following benefits: +1 Damage Resistance, + 4 Intelligence.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Intelligence</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gloves-of-sagacious-protection">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1543
+    category: magic-items
+    slug: enchanted-gloves-of-sagacious-protection
+    url: https://pointmongo.com/browse/magic-items/enchanted-gloves-of-sagacious-protection
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8406254Z'
+    needsRestat: false
+    missingFields: []

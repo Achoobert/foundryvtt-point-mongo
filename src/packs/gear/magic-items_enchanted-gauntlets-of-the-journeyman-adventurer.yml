@@ -1,0 +1,19 @@
+_id: sKkk1C80Ol7iIhdf
+_key: '!items!sKkk1C80Ol7iIhdf'
+name: Enchanted Gauntlets of the Journeyman Adventurer
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Blue-enameled steel gauntlets that give a low-level crawler a solid foundation to build on.</em></p><p>These finely wrought steel gauntlets are finished in blue enamel.  They are a Gold Tier enchanted item.  When equipped they bestow the following benefits: +3 Strength, +3 Constitution.  These gauntlets actually offer decent stat buffs to low level Crawlers, creating a solid foundation to craft a build around.  Now that you have them in your possession, try not to die immediately.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Constitution</li><li>+3 Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gauntlets-of-the-journeyman-adventurer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1547
+    category: magic-items
+    slug: enchanted-gauntlets-of-the-journeyman-adventurer
+    url: https://pointmongo.com/browse/magic-items/enchanted-gauntlets-of-the-journeyman-adventurer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8443643Z'
+    needsRestat: false
+    missingFields: []

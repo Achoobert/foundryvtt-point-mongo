@@ -1,0 +1,23 @@
+_id: 1PEDDCS3MNgz3omb
+_key: '!items!1PEDDCS3MNgz3omb'
+name: Hulking Hurler
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>Living artillery for big crawlers: throw boulders, hammers, the kitchen sink and the occasional enemy.</em></p><p>We''ve been over this.  Throwing shit has always been a viable combat strategy. So why overthink it?</p><p>These guys sure don''t. Think of them as living artillery. Give them a boulder and a target and they''ll punish them on approach. And they''ll probably throw the target back at their pals to boot.</p><p>Throw a rock. Throw a hammer. Throw the kitchen sink. The dungeon is your oyster.</p><table><tbody><tr><th>Prerequisites</th><td>Must be large size or bigger</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+8 strength</li><li>+5 constitution</li><li>-3 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Throwing Skill</li><li>+3 Barrage skill</li><li>+3 Improvised weapon skill</li></ul><p><strong>Benefits</strong></p><ul><li>Throw anything - rules for your throwing skill apply to weight and range governed by your improvised weapon skill. This also applies to living creatures thrown as well as the targets they hit. <em>(moderate)</em></li><li>Throwing skill can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>intelligence capped at 10 <em>(3 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/hulking-hurler">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: Must be large size or bigger
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1549
+    category: classes
+    slug: hulking-hurler
+    url: https://pointmongo.com/browse/classes/hulking-hurler
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9456852Z'
+    needsRestat: false
+    missingFields: []

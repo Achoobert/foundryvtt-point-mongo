@@ -1,0 +1,19 @@
+_id: ssQMXXY5IYrI6iAs
+_key: '!items!ssQMXXY5IYrI6iAs'
+name: Gauntlets of the Hydra
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Silver gauntlets made from a red hydra''s tail, for quick and deadly strikes.</em></p><p>Strike like a Hydra they say, quick and deadly..do they really!! These gauntlets are crafted from the tail of a red Hydra. Do not let him see you wearing them!!!</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Dexterity</li></ul><hr><p><em>Source: Community submission — volcoth. From <a href="https://pointmongo.com/browse/magic-items/gauntlets-of-the-hydra">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1537
+    category: magic-items
+    slug: gauntlets-of-the-hydra
+    url: https://pointmongo.com/browse/magic-items/gauntlets-of-the-hydra
+    source: Community submission — volcoth
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8353403Z'
+    needsRestat: false
+    missingFields: []

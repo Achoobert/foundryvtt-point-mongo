@@ -1,0 +1,20 @@
+_id: ep26ejB60U4bt9Nx
+_key: '!items!ep26ejB60U4bt9Nx'
+name: Troll’s Second Wind Potion
+type: item
+img: icons/svg/item-bag.svg
+folder: 7UV7PbEPSkb0XNJr
+system:
+  description: '<p><strong>Missing:</strong> item type</p><p><em>A troll-inspired brew that heals you every round and clears your injuries if you can last ten minutes.</em></p><p>A regenerative potion effect based on trolls'' rapid-healing abilities.</p><table><tbody><tr><th>Tier</th><td>Gold</td></tr><tr><th>Duration</th><td>10 minutes</td></tr><tr><th>Charges</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>The Crawler heals 1 Health Bar slot at the start of each round (or every 10 seconds outside of combat).</li><li>After 5 minutes, any Minor Injury Debuff the crawler suffers from ends.</li><li>After 10 minutes, any Major Injury Debuff the crawler suffers from ends.</li></ul><hr><p><em>Source: Community submission — Paul Robinson. From <a href="https://pointmongo.com/browse/potions/troll-s-second-wind-potion">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1551
+    category: potions
+    slug: troll-s-second-wind-potion
+    url: https://pointmongo.com/browse/potions/troll-s-second-wind-potion
+    source: Community submission — Paul Robinson
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9569779Z'
+    needsRestat: false
+    missingFields:
+      - item type

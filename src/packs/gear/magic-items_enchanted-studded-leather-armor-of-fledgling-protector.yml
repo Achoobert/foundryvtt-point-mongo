@@ -1,0 +1,19 @@
+_id: iymxFErV0yp4X6FZ
+_key: '!items!iymxFErV0yp4X6FZ'
+name: Enchanted Studded Leather Armor of Fledgling Protector
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Dark brown studded leather armor for the up-and-coming party protector.</em></p><p>This enhanced suit of studded leather armor is a Gold Tier enchanted item. Crafted from durable materials, it is a rich dark brown oiled colour, with small nickel plated studs.  As armor, it inherently grants +1 Damage Resistance.  When equipped it also bestows the following benefits:  +2 Tactics Skill, +1 Catcher Skill.</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Studded Leather Armor</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Tactics Skill</li><li>+1 Catcher Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-studded-leather-armor-of-fledgling-protector">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1544
+    category: magic-items
+    slug: enchanted-studded-leather-armor-of-fledgling-protector
+    url: https://pointmongo.com/browse/magic-items/enchanted-studded-leather-armor-of-fledgling-protector
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8415263Z'
+    needsRestat: false
+    missingFields: []

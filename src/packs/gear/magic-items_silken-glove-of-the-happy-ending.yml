@@ -1,0 +1,19 @@
+_id: iVnDzeqalWT7mozd
+_key: '!items!iVnDzeqalWT7mozd'
+name: Silken Glove of the Happy Ending
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A silky white healing glove that leaves its wearer feeling a little dirty after lending a helping hand.</em></p><p>This silky, white glove slides easily onto your hand, leaving a warm feeling. The way it caresses the skin...</p><p>Sheesh, you perv. It''s a healing item. Put your dick away.</p><p>. . . Unless. No!</p><p>These gloves were developed long ago by a seamster to the priesthood of Apito. Only a few of her devotees accepted the gloves and they were subsequently donated to the church of Pawna where most sit unused. Mainly because they leave the user feeling a little dirty after they lend a helping hand.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Glove</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Gain Intimate Touches spell lvl 5</li><li>+5 charisma</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/silken-glove-of-the-happy-ending">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1532
+    category: magic-items
+    slug: silken-glove-of-the-happy-ending
+    url: https://pointmongo.com/browse/magic-items/silken-glove-of-the-happy-ending
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8306001Z'
+    needsRestat: false
+    missingFields: []

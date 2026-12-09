@@ -1,0 +1,19 @@
+_id: C3tvGsDwv34sbL6B
+_key: '!items!C3tvGsDwv34sbL6B'
+name: Heartbreaker Gauntlet
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A gnarled wooden gauntlet that grows stronger against one enemy, until you can reach in and pull out their heart.</em></p><p>A gauntlet made of ancient, gnarled grey wood and embedded with quarter sized black stones across the knuckles. Dark green vines wrap around the wrist and through the fingers. The wearer can feel a faint pulse in the gloves that grows stronger as they deal damage to the same enemy. Faint chanting can also be heard by wearers who keep it on long term.</p><p>This thing belongs in a museum! Just look at it! It''s like slapping your enemies with a bunch of tree roots! Gives a new definition to tree hugging. When you think your enemy has had enough just try and reach in their chest, you, and them, may be in for a surprise! Also, what does Kah-Leigh-Mah mean anyway?</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlet</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Limitations</th><td>Drawback - All attacks must be directed at the same enemy. If you hit another enemy, the effect cannot be used.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Strength</li><li>+2 to Pugilism</li><li>Heart to Heart (Usable when enemy reaches health threshold based on rank) on critical, reach in to enemies chest and pull out their beating heart. Instakill!</li><li>At ranks 1-4 effect used when enemy is at 5%</li><li>Ranks 5 - 9 - 10%</li><li>Ranks 10 - 14 - 15%</li><li>Ranks 15 - 20 - 20%</li></ul><hr><p><em>Source: Community submission — TheWanderer76. From <a href="https://pointmongo.com/browse/magic-items/heartbreaker-gauntlet">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1535
+    category: magic-items
+    slug: heartbreaker-gauntlet
+    url: https://pointmongo.com/browse/magic-items/heartbreaker-gauntlet
+    source: Community submission — TheWanderer76
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8333873Z'
+    needsRestat: false
+    missingFields: []

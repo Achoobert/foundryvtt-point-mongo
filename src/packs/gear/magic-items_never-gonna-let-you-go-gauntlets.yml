@@ -1,0 +1,19 @@
+_id: h3eWpLZM8h25WHXH
+_key: '!items!h3eWpLZM8h25WHXH'
+name: Never gonna let you go gauntlets
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Clingy gauntlets that lock onto your weapon so nobody can disarm you, and neither can you.</em></p><p>This gauntlet locks around the weapon you assign them to and will not drop that weapon. like a clingy ex you have to physically remove the gauntlet and then remove the weapon before you can change to another weapon.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>cannot be disarmed or even let go of the current picked up weapon without removing the gauntlet.</li><li>+1 to unarmed combat</li><li>+1 to sword skills</li></ul><hr><p><em>Source: Community submission — volcoth. From <a href="https://pointmongo.com/browse/magic-items/never-gonna-let-you-go-gauntlets">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1536
+    category: magic-items
+    slug: never-gonna-let-you-go-gauntlets
+    url: https://pointmongo.com/browse/magic-items/never-gonna-let-you-go-gauntlets
+    source: Community submission — volcoth
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8344Z'
+    needsRestat: false
+    missingFields: []

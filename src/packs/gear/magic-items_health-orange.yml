@@ -1,0 +1,21 @@
+_id: Hr66Q5o6oehnybCO
+_key: '!items!Hr66Q5o6oehnybCO'
+name: Health Orange
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> slot, item type</p><p><em>An orange. It refills your health. That''s it.</em></p><p>This is an orange. It refills your health. That’s it. Nothing more. Fuck you.</p><table><tbody><tr><th>Limitations</th><td>1 per crawler when given in a saferoom.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Fully refills Health</li></ul><hr><p><em>Source: Community submission — BlessedPsycho, Crawler #26,933. From <a href="https://pointmongo.com/browse/magic-items/health-orange">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1533
+    category: magic-items
+    slug: health-orange
+    url: https://pointmongo.com/browse/magic-items/health-orange
+    source: 'Community submission — BlessedPsycho, Crawler #26,933'
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8315286Z'
+    needsRestat: false
+    missingFields:
+      - slot
+      - item type

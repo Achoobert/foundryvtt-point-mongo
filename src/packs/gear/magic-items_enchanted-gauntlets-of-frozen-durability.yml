@@ -1,0 +1,19 @@
+_id: tib9SUIGnqATha6T
+_key: '!items!tib9SUIGnqATha6T'
+name: Enchanted Gauntlets of Frozen Durability
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Fur-lined steel gauntlets made for frigid northern climates.</em></p><p>These fur lined steel gauntlets were designed to augment crawlers in frigid Northern climates.  They are a Gold Tier enchanted item.  When equipped, they bestow the following benefits: Resistance to Ice Damage, +4 Constitution.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Constitution</li><li>Resistance to Ice damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gauntlets-of-frozen-durability">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1541
+    category: magic-items
+    slug: enchanted-gauntlets-of-frozen-durability
+    url: https://pointmongo.com/browse/magic-items/enchanted-gauntlets-of-frozen-durability
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8388948Z'
+    needsRestat: false
+    missingFields: []

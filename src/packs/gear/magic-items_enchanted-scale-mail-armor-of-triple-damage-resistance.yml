@@ -1,0 +1,20 @@
+_id: XnBTNv7BogCeOlzC
+_key: '!items!XnBTNv7BogCeOlzC'
+name: Enchanted Scale Mail Armor of Triple Damage Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>Dark green enameled scale mail that does one thing well: soak damage.</em></p><p>This dark green enameled set of scale mail armor is a Gold Tier enchanted item.  When equipped, it bestows the following benefits: +3 Damage Resistance.  (2 DR perks + 1 standard armor DR)</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Scale Mail Armor</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>3</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-scale-mail-armor-of-triple-damage-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1545
+    category: magic-items
+    slug: enchanted-scale-mail-armor-of-triple-damage-resistance
+    url: https://pointmongo.com/browse/magic-items/enchanted-scale-mail-armor-of-triple-damage-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8425138Z'
+    needsRestat: false
+    missingFields:
+      - effects

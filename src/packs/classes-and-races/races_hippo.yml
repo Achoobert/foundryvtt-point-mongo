@@ -1,0 +1,23 @@
+_id: pMaoOm9pLxXREXes
+_key: '!items!pMaoOm9pLxXREXes'
+name: Hippo
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A race of graceful, horse-headed bipeds with flowing manes, fast and strong but a little klutzy.</em></p><p>Hippo is greek for "horse", idiot.</p><p>This is a race of bipeds with the head and legs of a horse and the torso of a humanoid. They are graceful and strong, and they are stunning with their flowing manes and tails. They excel at speed and strength, but are actually kind of klutzy. These lovable idiots make a great addition to most parties and excel as fast moving attackers and mobile support classes.</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+3 constitution</li><li>+2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 running skill</li><li>+2 jumping skill</li><li>+2 good first impression skill</li></ul><p><strong>Benefits</strong></p><ul><li>once per day you may roll 1 charisma skill check at advantage with double your charisma modifier <em>(minor)</em></li><li>+5ft move <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>balancing skill checks are rolled at -2 <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/hippo">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1556
+    category: races
+    slug: hippo
+    url: https://pointmongo.com/browse/races/hippo
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9776915Z'
+    needsRestat: false
+    missingFields: []

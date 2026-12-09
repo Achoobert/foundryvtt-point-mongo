@@ -1,0 +1,41 @@
+_id: 7KIhQP3oFXk9bXAM
+_key: '!items!7KIhQP3oFXk9bXAM'
+name: Pied Piper
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Entrance an enemy with your performance so they shuffle toward you, barely able to land a hit.</em></p><p>Target an enemy to keep them entranced for as long as you channel with any sort of performance. Your performance check is opposed by target''s intelligence. Functionally the target is taunted and moves towards you at 50% of their move and their attacks against you are at disadvantage. Being attacked, being &gt;30 ft from target, or ending channel ends this effect.</p><p>Channeling the ability requires you to spend one action each turn to maintain the effect by singing or playing an instrument. Any actions that would disrupt your performance can end the effect. So if you are singing you must make another performance check at disadvantage to call a play verbally. If you are playing a two handed instrument and you wish to make an attack with a one-handed weapon you would also check with disadvantage to maintain the effect. You cannot attack with a two handed weapon while playing a two-handed instrument without losing the effect.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/pied-piper">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 30 ft
+  cooldown: ''
+  limitations: Bard skill. Must spend an action singing or playing an instrument each turn to maintain.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: yGakI4sEpV8KcCyh
+      rankThreshold: 5
+      description: <p>Target's attacks on you deal d6 less damage.</p>
+    - id: AYzSjvut0jUdKECk
+      rankThreshold: 10
+      description: <p>You may roll another performance check against target's intelligence to maintain effect if they are attacked. -1 to your roll for each health bar they lose.</p>
+    - id: lldtKngGrcdkN7FW
+      rankThreshold: 15
+      description: <p>You may target an additional [cha mod] targets. On great success or better targets will not attack you.</p>
+flags:
+  point-mongo:
+    id: 1553
+    category: skills
+    slug: pied-piper
+    url: https://pointmongo.com/browse/skills/pied-piper
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9636645Z'
+    needsRestat: false
+    missingFields: []

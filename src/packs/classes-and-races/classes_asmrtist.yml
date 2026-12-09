@@ -1,0 +1,23 @@
+_id: vBtZinZ8GAQ6f9am
+_key: '!items!vBtZinZ8GAQ6f9am'
+name: ASMRtist
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Bard class for the whisper-and-tingles crowd, complete with a patron and a social media board.</em></p><p>The last two decades has seen a cottage industry build on the internet centered on giving weird, lonely girls and boys tingles and a parasocial connection. Its practitioners scraped together a meager living with little more than a Webcam, a ring light, and some specialized recording equipment. Were they talented? No. Were they offering anything of value to society? Probably not. But they did create a subjective sense of frisson and generated ad revenue for the hosting services.</p><p>Now you can too! Or, if somehow you did this in your past life, you can be rewarded for your weird hobby. Complete with your very own patron.</p><p><strong>Stat bonuses</strong></p><ul><li>+2 dexterity</li><li>+2 intelligence</li><li>+4 charisma</li><li>-4 strength</li><li>-2 con</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 tingle spell</li><li>+2 Good first impression skill</li><li>+3 perform skill</li></ul><p><strong>Benefits</strong></p><ul><li>Patron benefit <em>(moderate)</em></li><li>free social media board for your personal space <em>(major)</em></li><li>Tingle spell can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>-1 to all melee weapon skills <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/asmrtist">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1550
+    category: classes
+    slug: asmrtist
+    url: https://pointmongo.com/browse/classes/asmrtist
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9466346Z'
+    needsRestat: false
+    missingFields: []

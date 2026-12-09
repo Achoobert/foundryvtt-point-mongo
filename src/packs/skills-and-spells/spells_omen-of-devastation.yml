@@ -1,0 +1,43 @@
+_id: U0CEhJzRqHkILKvo
+_key: '!items!U0CEhJzRqHkILKvo'
+name: Omen of Devastation
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A five-minute ritual that dooms every enemy in a wide area to take extra damage from everything.</em></p><p>You spend 5 minutes casting this spell. On completion of casting, you predict devastation over a 50 ft radius, with all enemies in the area being Doomed. While Doomed enemies take 1d6 additional damage from all sources.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/omen-of-devastation">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 50
+  range: 100 ft
+  duration: ''
+  cooldown: 6 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Cleric
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 6yv5wa0JTqkrbxYk
+      rankThreshold: 5
+      description: <p>Doomed enemies take 1d8 additional damage from all sources.</p>
+    - id: q5eeFJHp2b3aRrLe
+      rankThreshold: 10
+      description: <p>Doomed enemies now attack at disadvantage.</p>
+    - id: njKEVWpl6MhCw44x
+      rankThreshold: 15
+      description: <p>Doomed enemies now take 2d8 additional damage from all sources, have their move reduced by 10ft, and receive a random additional debuff (from Table 11 in the CRB)</p>
+flags:
+  point-mongo:
+    id: 1554
+    category: spells
+    slug: omen-of-devastation
+    url: https://pointmongo.com/browse/spells/omen-of-devastation
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9727734Z'
+    needsRestat: false
+    missingFields: []

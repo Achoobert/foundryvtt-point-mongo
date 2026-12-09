@@ -1,0 +1,23 @@
+_id: pDh4WCXOLTalM3te
+_key: '!journal!pDh4WCXOLTalM3te'
+name: Everwar Trenches
+folder: VHmu31aNxbf2nxSa
+pages:
+  - _id: RIBT4aS5ieIsbEaz
+    _key: '!journal.pages!pDh4WCXOLTalM3te.RIBT4aS5ieIsbEaz'
+    name: Everwar Trenches
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A floor recreating the galaxy''s longest-running war: trenches, bunkers, shelled-out towns and a struggle that never ends.</em></p><p>Wars have been raging across the galaxy for millennia and you have just stepped into the longest running. Congratulations! Welcome to the Trenches! This painstaking, and painful, replica of the Everwar Trenches are here to test your metal soldier! Weaving trench networks, underground bunkers, shelled out towns and a twisting scar of half alive, half dead trees hide a constant, and futile, struggle that the Crawlers have to entered. Suggested for floor three or four.</p><hr><p><em>Source: Community submission — TheWanderer76. From <a href="https://pointmongo.com/browse/floors/everwar-trenches">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1555
+    category: floors
+    slug: everwar-trenches
+    url: https://pointmongo.com/browse/floors/everwar-trenches
+    source: Community submission — TheWanderer76
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9752863Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,24 @@
+_id: tg4FxHzmLFNNrqSO
+_key: '!items!tg4FxHzmLFNNrqSO'
+name: Psychic Spy
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A spy who skips the legwork, throwing their mind across the floor to watch, read and outwit their targets.</em></p><p>Spying is tedious work. You have to develop contacts and assets, develop skills of subterfuge, be charming, have an affinity for martinis, and serve queen and country. Psychic spies take all the hard work out of spying. The voyeurs of the espionage world, they can do all of the tough work with their brains. Sure, throwing your psyche through the aether to catch a peek of a clandestine meeting might leave you vulnerable. But it wouldn''t be spying if there wasn''t at least a little danger.</p><table><tbody><tr><th>Prerequisites</th><td>Remote Viewing spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 dexterity</li><li>+5 intelligence</li><li>-2 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Remote Viewing spell</li><li>+2 investigation skill</li><li>+2 detect lies skill</li><li>+2 Find Crawler skill</li><li>+2 perception skill</li></ul><p><strong>Benefits</strong></p><ul><li>+1 to advancement checks for psychic skills/spells <em>(moderate)</em></li><li>targets you have Remote Viewed have disadvantage on skill checks against you for 30 hours <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>+3 mana cost to non-psychic spells <em>(2 pt)</em></li><li>vulnerability to psychic damage <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/psychic-spy">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - Rogue
+  prerequisites: Remote Viewing spell
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1548
+    category: classes
+    slug: psychic-spy
+    url: https://pointmongo.com/browse/classes/psychic-spy
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9445228Z'
+    needsRestat: false
+    missingFields: []

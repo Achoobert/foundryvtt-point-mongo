@@ -1,0 +1,19 @@
+_id: 8MHhCe1IBNJfHKIw
+_key: '!items!8MHhCe1IBNJfHKIw'
+name: Cool Gloves for Cool Weather
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Black silicone oven mitts stylish enough for bikers and punks that shrug off both fire and frost.</em></p><p>(Actual item: HOMEMAXS 1 Pair of Oven Mitt Heat Resistant Lower Than 800℃ Silicone Protective BBQ Grilling Gloves (Black) )</p><p>Whoever said oven mitts couldn''t be stylish? These kitchen gloves look so cool that they blend in with biker and punk styles seamlessly. No one will even know you''re wearing a kitchen appliance! Though they''re made for holding fire without noticing, they can also be used in a blizzard to protect your fingies.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Limitations</th><td>Can wear bands at the same time, but not rings.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Charisma.</li><li>Resistance to Cold Damage.</li><li>Resistance to Fire Damage.</li></ul><hr><p><em>Source: Community submission — Viirin. From <a href="https://pointmongo.com/browse/magic-items/cool-gloves-for-cool-weather">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1534
+    category: magic-items
+    slug: cool-gloves-for-cool-weather
+    url: https://pointmongo.com/browse/magic-items/cool-gloves-for-cool-weather
+    source: Community submission — Viirin
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.8324512Z'
+    needsRestat: false
+    missingFields: []

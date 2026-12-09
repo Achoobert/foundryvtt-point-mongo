@@ -1,0 +1,41 @@
+_id: UPwamSeGfwuSAang
+_key: '!items!UPwamSeGfwuSAang'
+name: Lament
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>A bard''s channeled dirge that saps enemy morale and damage while steeling allies against fear.</em></p><p>Perform a Lament using your voice or instrument. On successful Performance check you afflict enemies to disadvantage to saves against fear effects and -d4 damage on their attacks. It can prolong the effect of Fear and Doomed debuffs on enemies on great success or better on your performance check. Allies gain advantage to saves against fear and a +1 morale bonus to all combat rolls except evasion which suffers a d4 penalty.</p><p>Channeling the ability requires you to spend one action each turn to maintain the effect by singing or playing an instrument. Any actions that would disrupt your performance can end the effect. So if you are singing you must make another performance check at disadvantage to call a play verbally. If you are playing a two handed instrument and you wish to make an attack with a one-handed weapon you would also check with disadvantage to maintain the effect. You cannot attack with a two handed weapon while playing a two-handed instrument without losing the effect.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/lament">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 30 ft
+  cooldown: 6 hours
+  limitations: Bard skill.  Channeled - must spend an action each round to maintain
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 1bnACM3lW33Het9j
+      rankThreshold: 5
+      description: <p>Can break enemy enraged states Or involuntary Enraged states on allies on an opposed Cha check. All Terrified debuffs do not clear except with taking damage.</p>
+    - id: Xt44RU6kY1cvo4oh
+      rankThreshold: 10
+      description: <p>Allies now only suffer a flat -1 to Evade. Enemies deal d4+Cha less damage.</p>
+    - id: 0QdizFMYc6V73YsP
+      rankThreshold: 15
+      description: <p>Applies Doomed to enemies. Allies no longer suffer penalty to Evade and are immune to Terrified.</p>
+flags:
+  point-mongo:
+    id: 1552
+    category: skills
+    slug: lament
+    url: https://pointmongo.com/browse/skills/lament
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-09T02:44:19.9618163Z'
+    needsRestat: false
+    missingFields: []
