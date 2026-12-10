@@ -1,0 +1,41 @@
+_id: S5MedW0thi5OP47R
+_key: '!items!S5MedW0thi5OP47R'
+name: Long Rifle
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>The skill for two-handed bolt-action rifles: big, slow-to-reload shots from a long way off.</em></p><p>This skill governs damage with two-handed bolt action rifles. Attacking with enemies within 10 ft of you incurs disadvantage to your attack roll. These rifles require one action to reload unless otherwise specified. They cannot be fired without appropriate ammunition.</p><table><tbody><tr><th>Category</th><td>Ranged Attack</td></tr><tr><th>Base damage</th><td>1d12</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/long-rifle">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: ranged
+  isPassive: false
+  range: 100 ft
+  cooldown: ''
+  limitations: ''
+  aiFavor: 0
+  baseDamage:
+    dice: 1d12
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: frsYHWRoZto18eK6
+      rankThreshold: 5
+      description: <p>Reload no longer requires an action. +d8 base damage.</p>
+    - id: 8PlEdOTvqhPijGfb
+      rankThreshold: 10
+      description: <p>Damage becomes armor piercing. No longer take disadvantage for nearby enemies.</p>
+    - id: wQcN52TkEIfjj3hy
+      rankThreshold: 15
+      description: <p>Base damage is now 3d12. Critical hits deal an additional d12 on top of critical hit damage.</p>
+flags:
+  point-mongo:
+    id: 1580
+    category: skills
+    slug: long-rifle
+    url: https://pointmongo.com/browse/skills/long-rifle
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.6378156Z'
+    needsRestat: false
+    missingFields: []

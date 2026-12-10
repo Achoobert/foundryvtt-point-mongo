@@ -1,0 +1,19 @@
+_id: rjHVwz8EbrLS12OQ
+_key: '!items!rjHVwz8EbrLS12OQ'
+name: Gauntlets of Piercing Prevention
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Purple-enameled steel gauntlets that make you immune to piercing damage.</em></p><p>These purple enameled steel gauntlets are a silver tier enchanted item.  When equipped, they bestow the following benefit: +1 Damage Resistance, Immunity to Piercing Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to Piercing damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gauntlets-of-piercing-prevention">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1578
+    category: magic-items
+    slug: gauntlets-of-piercing-prevention
+    url: https://pointmongo.com/browse/magic-items/gauntlets-of-piercing-prevention
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.523619Z'
+    needsRestat: false
+    missingFields: []

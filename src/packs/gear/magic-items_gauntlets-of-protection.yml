@@ -1,0 +1,20 @@
+_id: I6hXoNzErr8ptOt7
+_key: '!items!I6hXoNzErr8ptOt7'
+name: Gauntlets of Protection
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>Plain steel gauntlets that soak damage.</em></p><p>These steel gauntlets are a silver tier enchanted item.  When equipped they bestow the following benefit: +2 Damage Resistance.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gauntlets-of-protection">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1579
+    category: magic-items
+    slug: gauntlets-of-protection
+    url: https://pointmongo.com/browse/magic-items/gauntlets-of-protection
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5246296Z'
+    needsRestat: false
+    missingFields:
+      - effects

@@ -1,0 +1,23 @@
+_id: QcyOTZNmSIsieawW
+_key: '!journal!QcyOTZNmSIsieawW'
+name: Tinker Town
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: rGjVWoX43a0Kcroe
+    _key: '!journal.pages!QcyOTZNmSIsieawW.rGjVWoX43a0Kcroe'
+    name: Tinker Town
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you craft your first mundane item using Engineering.</em></p><p>Craft a mundane item using Engineering.</p><p>Congratulations! You''ve made something with your own two hands! You must be some kind of Nikola Tesla, or one of Santa''s Elves. The next time you make something, make it bigger, make it better, make sure! .. It doesn''t blow up in your face.</p><p>Reward: A bronze crafters box.</p><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/achievements/tinker-town">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1582
+    category: achievements
+    slug: tinker-town
+    url: https://pointmongo.com/browse/achievements/tinker-town
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.6444167Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: SJPUT4BhchlMNsaw
+_key: '!items!SJPUT4BhchlMNsaw'
+name: Mi-go
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Lovecraft''s fungal, prawn-like brain collectors: smart, a little psychic, able to fly, and still weird as fuck.</em></p><p>HP Lovecraft got a lot of things wrong about the world and the universe. He was a huge xenophobe and racist. He sucked at naming his pets. Club Vanquisher would have loved him. These guys, though, he mostly got right.</p><p>A race of highly advanced, arthropod-like fungi that inhabits worlds outside of Syndicate space, the mi-go recognize no government as far as we can tell. They tend to show up on worlds with sapient creatures, form hidden enclaves, and perform weird experiments. They collect brains in technologically advanced jars and transport them through space to gods know where.</p><p>Speaking of space transportation: they move through space by unknown means. Might be wormholes. Might be they slowly drift. We''ve never found any of their spacecraft.</p><p>Anyhow, they''re weird looking. Their body is kind of prawn-like. Segmented shells. Lots of small, useless limb-like things, but two segmented legs and arms. Their heads are bulbous, squishy things that are dotted with phosphorescent nodes, which is how we think they communicate.</p><p>The ones in dungeon are equipped with Syndicate standard for ease. They''re smart. They possess minor psychic abilities,  and they''re still weird as fuck.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 dexterity</li><li>+5 intelligence</li><li>-2 strength</li><li>-1 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 Basic Science skill</li><li>+2 Lore skill</li><li>+1 mental probe spell</li></ul><p><strong>Benefits</strong></p><ul><li>darkvision <em>(minor)</em></li><li>can fly up to [con] feet every 2 hours <em>(moderate)</em></li><li>can exist without breathing <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>vulnerability to fire damage <em>(2 pt)</em></li><li>disadvantage on all charisma skill checks when they are visible to their target <em>(1 pt)</em></li><li>may not worship deities that are not eldritch entities <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/mi-go">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1585
+    category: races
+    slug: mi-go
+    url: https://pointmongo.com/browse/races/mi-go
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.6658235Z'
+    needsRestat: false
+    missingFields: []

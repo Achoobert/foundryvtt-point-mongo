@@ -1,0 +1,19 @@
+_id: Nzg4UBSyiSOCJmmH
+_key: '!items!Nzg4UBSyiSOCJmmH'
+name: Gloves of the Rat Hooligan
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Plain brown gloves woven from the hair of first-floor Rat Hooligans, oddly good for healing others.</em></p><p>These plain looking brown gloves may seem normal to the naked eye, but if you take a close look at the material they are made out of you''ll know the truth. Each fiber of these gloves are ethically sourced from multiple Rat Hooligans. We let them roam the first floor of the Dungeon hunting down unsuspecting crawlers and letting them have the time of their lives. That is until they are brutally murdered by the very crawlers they were trying to kill. The corpse is then stripped of all its hair and weaved together into these very gloves!</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Heal Others Spell</li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-the-rat-hooligan">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1558
+    category: magic-items
+    slug: gloves-of-the-rat-hooligan
+    url: https://pointmongo.com/browse/magic-items/gloves-of-the-rat-hooligan
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5037636Z'
+    needsRestat: false
+    missingFields: []

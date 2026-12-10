@@ -1,0 +1,19 @@
+_id: 6DFpZykyWLyjvvyp
+_key: '!items!6DFpZykyWLyjvvyp'
+name: The Bad Touch
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A silky maroon glove that charms a target by night and sets them ablaze with a touch, any time at all in a bar or club.</em></p><p>A dainty, silky, maroon glove..so hot! We see you out there, living it up, turning heads, being the life of the party, bringing the heat! No, literally, it''s sweltering annnndddddd you just burned that guy''s face off! Go you, you saucy, little minx! You draw people in and burn them like a stripper on Saturday night. You''ve got the Bad Touch!</p><p>When wearing The Bad Touch choose a  hostile target within eyeshot of you who  must make a charisma check. Failure causes charmed. When you touch a charmed creature you set them on fire. The charmed effect can only occur at night, between the hours of 18:00 and 03:59 and any charmed effect ends at 04:00 or once you have touched them. Unless you''re in a bar or club, then this effect can be used 24/7 baybeeeee! Lordy, I can feel the temperature rising!</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Damage type</th><td>Fire</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Cooldown</th><td>One target at a time</td></tr><tr><th>Charges</th><td>Used between 20:00 and 02:00 hours</td></tr><tr><th>Limitations</th><td>Can only be used on one target at a time between the hours of 18:00 and 03:59.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Charm Target</li><li>Touching charmed target causes Ignition</li><li>Ignore limitations if in bar or club</li></ul><hr><p><em>Source: Community submission — TheWanderer76. From <a href="https://pointmongo.com/browse/magic-items/the-bad-touch">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1557
+    category: magic-items
+    slug: the-bad-touch
+    url: https://pointmongo.com/browse/magic-items/the-bad-touch
+    source: Community submission — TheWanderer76
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.4369272Z'
+    needsRestat: false
+    missingFields: []

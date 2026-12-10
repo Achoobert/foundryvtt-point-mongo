@@ -1,0 +1,19 @@
+_id: FKQZ10Rs2ZUDO4jj
+_key: '!items!FKQZ10Rs2ZUDO4jj'
+name: Enchanted Gloves of the Slashing Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Tan leather gloves that blunt blades.</em></p><p>These tan leather gloves are a platinum tier enchanted item.  When equipped, they bestow the following benefits: +2 Damage Resistance, Resistance to Slashing Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Slashing damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gloves-of-the-slashing-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1567
+    category: magic-items
+    slug: enchanted-gloves-of-the-slashing-resistance
+    url: https://pointmongo.com/browse/magic-items/enchanted-gloves-of-the-slashing-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.513155Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: C26VABD1pR9y0rcU
+_key: '!items!C26VABD1pR9y0rcU'
+name: Gloves of Fire Immunity
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Sturdy brown leather gloves that make you immune to ordinary and magical fire, but not Sheol fire.</em></p><p>These sturdy brown leather gloves are a silver tier enchanted item.  When equipped they bestow the following benefit:  Immunity to Fire Damage.  This benefit applies only to standard and magical fire.  Not Sheol fire.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to Fire damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-fire-immunity">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1571
+    category: magic-items
+    slug: gloves-of-fire-immunity
+    url: https://pointmongo.com/browse/magic-items/gloves-of-fire-immunity
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5169477Z'
+    needsRestat: false
+    missingFields: []

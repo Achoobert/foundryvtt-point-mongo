@@ -1,0 +1,23 @@
+_id: KIjgDSQiHmnwAY34
+_key: '!journal!KIjgDSQiHmnwAY34'
+name: Buzzed (Debuff)
+folder: th0EqN4kb6te4jni
+pages:
+  - _id: ezCVP4AbDSJvE1WL
+    _key: '!journal.pages!KIjgDSQiHmnwAY34.ezCVP4AbDSJvE1WL'
+    name: Buzzed (Debuff)
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A stacking debuff from having a drink: -1 to all rolls, and one step closer to Shit Faced.</em></p><p>You''ve had a drink, and you''re starting to feel gooooooood. This Debuff stacks.</p><p>Effect: You suffer a -1 penalty to all rolls. Consuming more than 4 drinks in a 1-hour period will lead to the Shit Faced Debuff.</p><p>Duration: 30 minutes.</p><hr><p><em>Source: Community submission — BlessedPsycho, Crawler #26,933. From <a href="https://pointmongo.com/browse/buffs-debuffs/buzzed-debuff">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1584
+    category: buffs-debuffs
+    slug: buzzed-debuff
+    url: https://pointmongo.com/browse/buffs-debuffs/buzzed-debuff
+    source: 'Community submission — BlessedPsycho, Crawler #26,933'
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.663274Z'
+    needsRestat: false
+    missingFields: []

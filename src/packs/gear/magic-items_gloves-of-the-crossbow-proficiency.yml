@@ -1,0 +1,19 @@
+_id: mxfc8vL1q8P7eYxV
+_key: '!items!mxfc8vL1q8P7eYxV'
+name: Gloves of the Crossbow Proficiency
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Sleek black leather gloves for a steadier crossbow.</em></p><p>These sleek, supple black leather gloves are a silver tier enchanted item.  When equipped they bestow the following benefit: +1 Crossbow Skill.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Crossbow Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-the-crossbow-proficiency">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1570
+    category: magic-items
+    slug: gloves-of-the-crossbow-proficiency
+    url: https://pointmongo.com/browse/magic-items/gloves-of-the-crossbow-proficiency
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5160063Z'
+    needsRestat: false
+    missingFields: []

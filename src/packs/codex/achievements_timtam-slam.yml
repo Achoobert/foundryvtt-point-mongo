@@ -1,0 +1,23 @@
+_id: S3zmkKk8qSblJURC
+_key: '!journal!S3zmkKk8qSblJURC'
+name: TimTam Slam!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: AgZdtPVXOKO2rXLs
+    _key: '!journal.pages!S3zmkKk8qSblJURC.AgZdtPVXOKO2rXLs'
+    name: TimTam Slam!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you kill a mob with a piece of candy.</em></p><p>You killed a mob using a piece of candy. Alright, what''s wrong with you weirdos? We give you swords, knives, axes, magic spells, feet... And you choose candy? Seriously? Next you''ll go full Frenchman on us and shank someone to death with a sharp bit of Camembert. Reward: You''ve received a platinum weapons box</p><hr><p><em>Source: Community submission — Crab Callowayfarer. From <a href="https://pointmongo.com/browse/achievements/timtam-slam">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1583
+    category: achievements
+    slug: timtam-slam
+    url: https://pointmongo.com/browse/achievements/timtam-slam
+    source: Community submission — Crab Callowayfarer
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.6453347Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,20 @@
+_id: fYmfrwtVFpTLb8lk
+_key: '!items!fYmfrwtVFpTLb8lk'
+name: Enchanted Gloves of Defense
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>Reinforced black leather gloves that do one thing well: soak damage.</em></p><p>These reinforced black leather gloves are a Platinum Tier enchanted item.  When equipped they bestow the following benefits: +3 Damage Resistance.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>3</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gloves-of-defense">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1563
+    category: magic-items
+    slug: enchanted-gloves-of-defense
+    url: https://pointmongo.com/browse/magic-items/enchanted-gloves-of-defense
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5093341Z'
+    needsRestat: false
+    missingFields:
+      - effects

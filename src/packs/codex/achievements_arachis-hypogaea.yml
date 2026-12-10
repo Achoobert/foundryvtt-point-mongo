@@ -1,0 +1,23 @@
+_id: f4IrWsv96mtkada7
+_key: '!journal!f4IrWsv96mtkada7'
+name: Arachis Hypogaea!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: SdPYzOGXj4erQMnS
+    _key: '!journal.pages!f4IrWsv96mtkada7.SdPYzOGXj4erQMnS'
+    name: Arachis Hypogaea!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you plant, harvest and eat a peanut, somehow, within a single floor.</em></p><p>The ghost of Jimmy Carter smiles upon you, crawler. you planted, harvested, and then ruthlessly devoured a peanut. How? It takes about four to five months to grow a peanut plant. we gave you like, a week to fuck around on this floor. reward: you''ve received a gold gardener''s box.</p><hr><p><em>Source: Community submission — Crab Callowayfarer. From <a href="https://pointmongo.com/browse/achievements/arachis-hypogaea">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1581
+    category: achievements
+    slug: arachis-hypogaea
+    url: https://pointmongo.com/browse/achievements/arachis-hypogaea
+    source: Community submission — Crab Callowayfarer
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.643378Z'
+    needsRestat: false
+    missingFields: []

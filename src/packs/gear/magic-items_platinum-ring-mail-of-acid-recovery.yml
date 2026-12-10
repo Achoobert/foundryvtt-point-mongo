@@ -1,0 +1,19 @@
+_id: h4HZ25GudGSMwhMb
+_key: '!items!h4HZ25GudGSMwhMb'
+name: Platinum Ring Mail of Acid Recovery
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Burnished platinum ring mail that shrugs off acid and can refill your health once every few hours.</em></p><p>This shining set of burnished platinum ring mail is also a Platinum tier enchanted item.  When equipped it bestows the following benefits:  +1 Damage Resistance (Standard Armor bonus), Resistance to Acid Damage, +3 Regeneration Skill, Recovery Buff - refills full health, once every 5 hours.</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Ring Mail</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Acid damage</li><li>Recovery Buff</li><li>+3 Regeneration Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/platinum-ring-mail-of-acid-recovery">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1565
+    category: magic-items
+    slug: platinum-ring-mail-of-acid-recovery
+    url: https://pointmongo.com/browse/magic-items/platinum-ring-mail-of-acid-recovery
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5112599Z'
+    needsRestat: false
+    missingFields: []

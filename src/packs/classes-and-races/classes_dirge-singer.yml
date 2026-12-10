@@ -1,0 +1,23 @@
+_id: TheAVfJy8lZ6tV8N
+_key: '!items!TheAVfJy8lZ6tV8N'
+name: Dirge-singer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Bard who sings the dead to rest, keeps the dying alive and calms the undead.</em></p><p>Death is truly the only guarantee in this world. It''s a gods-damned axiom in this dungeon. After the battles are fought and lost or won, after the victory parades and epic ballads, the nameless dead are forgotten.</p><p>It is the Dirge-singers who guide these lost souls to rest. It is the Dirge-singers who attend the funerary rites of the poor and the downtrodden and lament their passing in song, who are invited to the funerals of the wealthy and compose grand elegies. Their songs move both the living and the dead, easing the transition to whatever waits for us on the other side.</p><p>Perhaps, too, when their time comes, someone will grant them the same kindness.</p><p><strong>Stat bonuses</strong></p><ul><li>+3 constitution</li><li>+5 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 performance skill (singing)</li><li>+3 Lament Skill</li><li>+2 Curse Song skill</li></ul><p><strong>Benefits</strong></p><ul><li>resist fear effects <em>(moderate)</em></li><li>Stabilizing song - Dying crawlers within 30 ft have their countdown frozen each round you sing. Their countdown still progresses if they take damage. <em>(major)</em></li><li>Soothe the Dead benefit - while you are singing spells to raise the dead are required to check against your charisma. If it is a crawler they roll Int vs [10+floor+your CHA mod]. If it is a mob/npc you roll an opposed Cha check of [10+F+their INT mod] and they have advantage if their level is more than your CHA mod higher than your level. <em>(major)</em></li><li>Soothe the Undead benefit - while singing you may roll an opposed charisma check against undead mobs/NPCs. On success they will not attack you. On great success they lay down and stop fighting until you stop singing OR they are touched/attacked. <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>vulnerability to death - each round you are Dying your countdown to death progresses an additional point. <em>(1 pt)</em></li><li>take 1 less health bar of healing from all sources <em>(2 pt)</em></li><li>+3 mana cost to all healing spells <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/dirge-singer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1586
+    category: classes
+    slug: dirge-singer
+    url: https://pointmongo.com/browse/classes/dirge-singer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.6690927Z'
+    needsRestat: false
+    missingFields: []

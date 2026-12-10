@@ -1,0 +1,19 @@
+_id: sqo601pg9Ji4PldI
+_key: '!items!sqo601pg9Ji4PldI'
+name: Gloves of the Electrical Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Suede gloves that keep electricity from hitting as hard.</em></p><p>These suede leather gloves are a silver tier enchanted item.  When equipped they bestow the following benefit:  Resistance to Electrical Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Electric damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-the-electrical-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1573
+    category: magic-items
+    slug: gloves-of-the-electrical-resistance
+    url: https://pointmongo.com/browse/magic-items/gloves-of-the-electrical-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-10T06:52:37.5189611Z'
+    needsRestat: false
+    missingFields: []
