@@ -1,0 +1,92 @@
+_id: Z1BKdK3XjLmmPqJg
+_key: '!actors!Z1BKdK3XjLmmPqJg'
+name: Hemogoblin
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Blood-crazed, dripping red goblins bred by Hemomancers, pack hunters that go into a frenzy the moment anyone starts bleeding.</em></p><p>Like Goblins weren''t bad enough. Hemogoblins are goblins magically altered, often at the hands of a Hemomancer. These hideous little bastards are red and drippy, making them easy to track. They lust for blood and often serve as the equivalent of a guard dog for their Hemomancer masters.</p><p>Sometimes an unfortunate Shamanka manages to tap into a blood rite and create whole tribes of these bloodthirsty bastards. While less organized without a master, these wild hemogoblins are no less dangerous.</p><p>They''re pack hunters. Just so you know. So if you just see one . . . Look again.</p><table><tbody><tr><th>Floor</th><td>4</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/mobs/hemogoblin">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 13
+  size: Petite (3)
+  creatureType: Goblin
+  move: '30'
+  hbSlotsOverride: null
+  hb:
+    value: 10
+    max: 10
+  dr: 4
+  stats:
+    str:
+      value: 11
+    dex:
+      value: 17
+    con:
+      value: 20
+    int:
+      value: 3
+    cha:
+      value: 3
+items:
+  - _id: XpEwtpfx0YaQvIiv
+    _key: '!actors.items!Z1BKdK3XjLmmPqJg.XpEwtpfx0YaQvIiv'
+    name: Gnaw
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 3d4+2
+      damageType: piercing
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Third consecutive gnaw on a crawler applies Bleed</p>
+  - _id: 0PtGFaPswBRQ9kv3
+    _key: '!actors.items!Z1BKdK3XjLmmPqJg.0PtGFaPswBRQ9kv3'
+    name: Dig In
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 3d8+4
+      damageType: piercing
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Can only be used on targets with Bleeding or Blood Trail</p>
+  - _id: 7QJVc4F8ROHdWNgb
+    _key: '!actors.items!Z1BKdK3XjLmmPqJg.7QJVc4F8ROHdWNgb'
+    name: Blood Frenzy
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: Self
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Becomes Enraged when afflicted with Bleeding or Blood Trail. Choose to activate once per combat when someone else is bleeding.</p>
+prototypeToken:
+  name: Hemogoblin
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1588
+    category: mobs
+    slug: hemogoblin
+    url: https://pointmongo.com/browse/mobs/hemogoblin
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4135956Z'
+    needsRestat: false
+    missingFields: []

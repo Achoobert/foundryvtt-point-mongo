@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>A Transmutation bounty spell that heals and pays out gold to whoever kills a marked target.</em></p><p>Mark a single Crawler, Mob, Elite, or Boss and place a blood price on their head. This creates a floating bounty sigil above their head. Anyone who kills the marked target will heal for 30% of their max health.</p><p>Only one bounty sigil can be created by Blood Price at a time.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>None.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/blood-price">Point Mongo</a>.</em></p>'
+  description: '<p><em>A Transmutation bounty spell that heals and pays out gold to whoever kills a marked target.</em></p><p>Mark a single Crawler, Mob, Elite, or Boss and place a blood price on their head. This creates a floating bounty sigil above their head. Anyone who kills the marked target will heal for 30% of their max health.</p><p>Only one bounty sigil can be created by Blood Price at a time.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>None.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/blood-price">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 10
   range: 30 Feet
@@ -40,6 +40,6 @@ flags:
       - dcc-ccs
       - spells
       - transmutation
-    updatedAt: '2026-11-26T02:21:28.8889267Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.0069438Z'
+    needsRestat: false
     missingFields: []

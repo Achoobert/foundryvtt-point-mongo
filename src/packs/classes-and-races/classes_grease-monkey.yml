@@ -5,10 +5,11 @@ type: class
 img: icons/svg/combat.svg
 folder: vdVnXkhQ0bcs7QUZ
 system:
-  description: '<p><strong>Missing:</strong> stat bonuses, benefits, Build Point costs</p><p><em>Mechanic-based Utility Combatant proficient with wrenches and thrown tools.</em></p><dl class="stat-block"><dt>Type</dt><dd>Utility Combatant</dd><dt>Stat Bonus</dt><dd>Con +1, Int +2</dd></dl><p>Mechanic based Combatant class. Gain +2 to Mechanical Perception based Skill checks. Proficient with wrenches and other environmental tool-associated weapons. +1 to attack rolls with thrown tools.</p><p><em>"If you can dodge a wrench, I have 3 more where that came from."</em></p><hr><p><em>Source: Community submission — DeaDPaN79 (Crawler #1945). From <a href="https://pointmongo.com/browse/classes/grease-monkey">Point Mongo</a>.</em></p>'
-  classTypes: []
+  description: '<p><em>Mechanic-based Utility Combatant proficient with wrenches and thrown tools.</em></p><p>Utility Combatant: So, you dabbled with cars and engines before the collapse?  This class is your opportunity to put your money where your mouth is, and really explore the limits of what is possible with an engine here in the World Dungeon.  Grease Monkeys, don''t just understand how engines work, they can tell you everything there is to know about a specific vehicle, and then start making custom improvements to increase their performance.</p><p>They gain access to a slew of vehicle related crafting skills: Engineering, Fabricate, Gear Head, Repair, and Salvage.</p><p>As an added bonus both Gear Head and Engineering are able to be raised to Level 20 with this Class.</p><p>They also gain levels in Driving, and Chopper Pilot.</p><p>For good measure, they also gain a level in Dodge, because as the old saying goes:</p><p>"If you can dodge a wrench, you might just survive this place."</p><table><tbody><tr><th>Crafting table</th><td>Tier 1 Engineering Table</td></tr><tr><th>Bonus box</th><td>Silver Earth Box</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Intelligence</li><li>+4 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Chopper Pilot Skill</li><li>+1 Driving Skill</li><li>+1 Engineering Skill</li><li>+1 Fabricate Skill</li><li>+1 Gear Head Skill</li><li>+1 Repair Skill</li><li>+1 Salvage Skill</li><li>+1 Dodge Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Allow Gear Head Skill to be raised to Rank 20 <em>(minor)</em></li><li>Allow Engineering Skill to be raised to Rank 20 <em>(minor)</em></li><li>Advantage on all skills related to gear head, crafting, repair, salvage (vehicles) in a non-combat situation. <em>(extreme)</em></li></ul><hr><p><em>Source: Community submission — DeaDPaN79 (Crawler #1945). From <a href="https://pointmongo.com/browse/classes/grease-monkey">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Utility
   prerequisites: ''
-  isEarthBased: false
+  isEarthBased: true
 flags:
   point-mongo:
     id: 7
@@ -19,9 +20,6 @@ flags:
     tags:
       - floor-class
       - utility
-    updatedAt: '2026-08-31T17:12:29.6091439Z'
+    updatedAt: '2026-12-11T01:54:35.2853427Z'
     needsRestat: false
-    missingFields:
-      - stat bonuses
-      - benefits
-      - Build Point costs
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: MsqRVgaeAtMB6caR
+_key: '!items!MsqRVgaeAtMB6caR'
+name: Legendary Gloves of the Hotshot Fire-jumper
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Long woodsman''s gloves for the axe-swinging firefighter, immune to fire and ice.</em></p><p>These long dark leather woodsman''s gloves are a Legendary tier enchanted item.  When equipped, they bestow the following benefits:</p><p>+5 Axe Skill, +5 Perception Skill, Immunity to Fire damage, Immunity to Ice Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Axe Skill</li><li>Immunity to Fire damage</li><li>Immunity to Ice damage</li><li>+5 Perception Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-hotshot-fire-jumper">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1592
+    category: magic-items
+    slug: legendary-gloves-of-the-hotshot-fire-jumper
+    url: https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-hotshot-fire-jumper
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4269739Z'
+    needsRestat: false
+    missingFields: []

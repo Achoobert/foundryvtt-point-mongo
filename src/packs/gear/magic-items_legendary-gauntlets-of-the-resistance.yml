@@ -1,0 +1,19 @@
+_id: MHhKaTMVce4OOXC3
+_key: '!items!MHhKaTMVce4OOXC3'
+name: Legendary Gauntlets of the Resistance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Black enameled steel gauntlets that shrug off force and psychic damage.</em></p><p>These black enameled steel gauntlets are a Legendary tier magical item.  When equipped they bestow the following benefits: +2 Damage Resistance, Resistance to Force damage, Resistance to Psychic damage, +10% Constitution.  The protections and stat buffs offered by these gauntlets is also Legendary.  Now get out there and try not to die.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Psychic damage</li><li>Resistance to Force damage</li><li>+10% Constitution</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-gauntlets-of-the-resistance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1591
+    category: magic-items
+    slug: legendary-gauntlets-of-the-resistance
+    url: https://pointmongo.com/browse/magic-items/legendary-gauntlets-of-the-resistance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4260403Z'
+    needsRestat: false
+    missingFields: []

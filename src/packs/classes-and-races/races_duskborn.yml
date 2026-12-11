@@ -1,0 +1,23 @@
+_id: ncfkgWP7koIo1QYy
+_key: '!items!ncfkgWP7koIo1QYy'
+name: Duskborn
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Grey, lifeless-looking folk born in lands steeped in death, and notoriously hard to kill.</em></p><p>The Duskborn are weird. They''re alive, but they sure don''t look it. Their skin is grey and blotchy and their eyes lack the luster of life. It''s kind of like if The Dream elves fucked a ghoul. That''s not how these guys are made though.</p><p>Rather, they come to be when death suffuses a land, really permeates it to its core. After generations of life in such an environment, the natives start giving birth to these guys instead. They''re notoriously hard to kill, owing to their close association with death. They''re often looked down upon by priests and clerics. Whole crusades have been performed to eradicate these guys from their lands, but it really only seems to make things worse.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 constitution</li><li>-2 dexterity</li><li>-2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 soul collector spell</li></ul><p><strong>Benefits</strong></p><ul><li>cockroach skill +1 <em>(extreme)</em></li><li>immunity to poison <em>(extreme)</em></li><li>immunity to disease <em>(extreme)</em></li><li>at end of floor, you may roll to advance your cockroach skill even if it is level 5. Roll at disadvantage. <em>(extreme)</em></li><li>necrotic damage resistance <em>(moderate)</em></li><li>once per day you may roll an unopposed constitution check to stabilize yourself while dying. <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>vulnerability to holy damage <em>(1 pt)</em></li><li>cannot have access to club vanquisher <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/duskborn">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1594
+    category: races
+    slug: duskborn
+    url: https://pointmongo.com/browse/races/duskborn
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4423879Z'
+    needsRestat: false
+    missingFields: []

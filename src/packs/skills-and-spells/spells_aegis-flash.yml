@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>An Abjuration spell that flashes light off an equipped shield to disorient enemies, scaling into a full protective shieldwall.</em></p><p>This Spell is an Interrupt.</p><p>You raise your shield and release a flash of Holy light. Enemies attacking you are affected by this, dealing half (rounded down) damage on any successful attacks they do on their attack.</p><table><tbody><tr><th>Base damage</th><td>None</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>You must have a Shield equipped to use this.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/aegis-flash">Point Mongo</a>.</em></p>'
+  description: '<p><em>An Abjuration spell that flashes light off an equipped shield to disorient enemies, scaling into a full protective shieldwall.</em></p><p>This Spell is an Interrupt.</p><p>You raise your shield and release a flash of Holy light. Enemies attacking you are affected by this, dealing half (rounded down) damage on any successful attacks they do on their attack.</p><table><tbody><tr><th>Base damage</th><td>None</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>You must have a Shield equipped to use this.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/aegis-flash">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 12
   range: 30 Feet
@@ -41,6 +41,6 @@ flags:
       - dcc-ccs
       - spells
       - abjuration
-    updatedAt: '2026-11-26T02:21:28.8871611Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.0031841Z'
+    needsRestat: false
     missingFields: []

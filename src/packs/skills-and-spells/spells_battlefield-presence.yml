@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>A free utility aura granting allies bonus damage and eventually fear immunity and passive healing.</em></p><p>You activate an Aura of Battlefield Presence, becoming someone who stands out in combat and inspires your allies. Allies within 30ft of you while this is active will deal +1d4 bonus damage to enemies they attack, and you become more likely to be targeted by your enemies.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>You may only activate this Aura once per combat.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/battlefield-presence">Point Mongo</a>.</em></p>'
+  description: '<p><em>A free utility aura granting allies bonus damage and eventually fear immunity and passive healing.</em></p><p>You activate an Aura of Battlefield Presence, becoming someone who stands out in combat and inspires your allies. Allies within 30ft of you while this is active will deal +1d4 bonus damage to enemies they attack, and you become more likely to be targeted by your enemies.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>You may only activate this Aura once per combat.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/battlefield-presence">Point Mongo</a>.</em></p>'
   governingStat: cha
   manaCost: 0
   range: 30 Foot Radius (Once active)
@@ -39,6 +39,6 @@ flags:
     tags:
       - dcc-ccs
       - spells
-    updatedAt: '2026-11-26T02:21:28.8877752Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.005535Z'
+    needsRestat: false
     missingFields: []

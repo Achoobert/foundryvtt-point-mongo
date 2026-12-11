@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>A free utility aura that damages attackers with nature magic and eventually roots or poisons them.</em></p><p>You don a magical Crown of Holly on your head, creating a 30ft aura of protection for you. When you take damage from an enemy within that aura, the Crown of Holly lashes out with nature magic, dealing damage in return to them.</p><p>Damage done by this aura is Armor-Piercing.</p><table><tbody><tr><th>Limitations</th><td>You may only activate this Aura once per combat.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/crown-of-holly">Point Mongo</a>.</em></p>'
+  description: '<p><em>A free utility aura that damages attackers with nature magic and eventually roots or poisons them.</em></p><p>You don a magical Crown of Holly on your head, creating a 30ft aura of protection for you. When you take damage from an enemy within that aura, the Crown of Holly lashes out with nature magic, dealing damage in return to them.</p><p>Damage done by this aura is Armor-Piercing.</p><table><tbody><tr><th>Limitations</th><td>You may only activate this Aura once per combat.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/crown-of-holly">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 7
   range: 30ft (After activation)
@@ -39,6 +39,6 @@ flags:
     tags:
       - dcc-ccs
       - spells
-    updatedAt: '2026-11-26T02:21:28.890881Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.0086724Z'
+    needsRestat: false
     missingFields: []

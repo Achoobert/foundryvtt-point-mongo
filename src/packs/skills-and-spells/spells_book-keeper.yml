@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>A passive Divination skill for converting duplicate spell scrolls into a permanently learned Spellbook.</em></p><p>You are able to combine together 3 of the same Scrolls into a Spellbook, which lets you learn the spell permanently. This Skill does not require a crafting table.</p><p>Mark this Skill for rank-up when you successfully make a Spellbook with it.</p><table><tbody><tr><th>Base damage</th><td>None</td></tr><tr><th>Limitations</th><td>You need 3 of the same Scroll (less as you rank up) to be able to use this skill.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/book-keeper">Point Mongo</a>.</em></p>'
+  description: '<p><em>A passive Divination skill for converting duplicate spell scrolls into a permanently learned Spellbook.</em></p><p>You are able to combine together 3 of the same Scrolls into a Spellbook, which lets you learn the spell permanently. This Skill does not require a crafting table.</p><p>Mark this Skill for rank-up when you successfully make a Spellbook with it.</p><table><tbody><tr><th>Base damage</th><td>None</td></tr><tr><th>Limitations</th><td>You need 3 of the same Scroll (less as you rank up) to be able to use this skill.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/book-keeper">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 0
   range: Self
@@ -40,6 +40,6 @@ flags:
       - dcc-ccs
       - spells
       - divination
-    updatedAt: '2026-11-26T02:21:28.8975421Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.0073601Z'
+    needsRestat: false
     missingFields: []

@@ -1,0 +1,19 @@
+_id: VxqKFJY0DKZ4jorG
+_key: '!items!VxqKFJY0DKZ4jorG'
+name: Hulk Hands
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>The giant foam SMASH fists of 2003, now Celestial, raging and very hard to tie your shoes in.</em></p><p>When it comes to alliterative body part-themed superhero consumer products, there is one that rises above the rest. One that’s left the greatest cultural imprint. One that’s had its warning label most frequently ignored!</p><p>Two oversized, clenched fists cast in foam, into which the user inserts their hands, and from which various SMASH-ing sounds and grunts emit. Designed and manufactured in anticipation of Ang Lee’s movie Hulk, the toy was released in early 2003 and quickly became a sensation with kids, Bruce Banner buffs, and sticky Tyler Durden college dudes who held underground thunder dome fight nights to let off some steam (allegedly).</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>Cannot perform intricate finger motor function while wearing these.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+25% Strength</li><li>+20% Constitution</li><li>+5 Unarmed Combat</li><li>Rage Benefit</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/hulk-hands">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1589
+    category: magic-items
+    slug: hulk-hands
+    url: https://pointmongo.com/browse/magic-items/hulk-hands
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4242091Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,42 @@
+_id: YNkfEIY28UrkUdzZ
+_key: '!items!YNkfEIY28UrkUdzZ'
+name: Umbral Shell
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A veil of shadow that soaks damage and helps you hide, but holy damage tears through it.</em></p><p>Cloak yourself in a veil of shadow that protects you from damage. The veil has [int mod] health bars with each bar absorbing 1/2[int mod] damage. While the veil is active you have advantage on stealth and hide in shadows rolls.</p><p>This shield takes double damage from holy sources.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/umbral-shell">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 16
+  range: Self
+  duration: 1 minute
+  cooldown: 1 hour
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: rIcNOJETPYwqo2NK
+      rankThreshold: 5
+      description: <p>Duration is 2 minutes or until the shield is destroyed.</p>
+    - id: lYJuJFkNl5fbB7Sr
+      rankThreshold: 10
+      description: <p>Each shield bar now absorbs [int mod] damage so long as the spell is cast in darkness.</p>
+    - id: i2ESFFQXLOsHMwn7
+      rankThreshold: 15
+      description: <p>Duration is 5 minutes or until shield is broken. Shield bars now absorb [int mod] damage. Enemies attack you at disadvantage unless you are in bright light.</p>
+flags:
+  point-mongo:
+    id: 1593
+    category: spells
+    slug: umbral-shell
+    url: https://pointmongo.com/browse/spells/umbral-shell
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-11T01:54:35.4400464Z'
+    needsRestat: false
+    missingFields: []

@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>An Abjuration weapon buff dealing bonus radiant damage, escalating to armor-piercing marks and guaranteed hits.</em></p><p>You imbue a weapon of yours with an enchantment that irradiates Holy magic. Your damage dealt with this enchantment adds +1d6 Holy damage to it as bonus damage.</p><table><tbody><tr><th>Base damage</th><td>1d6</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>Can only be cast on a weapon that deals Piercing damage.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/radiant-tip">Point Mongo</a>.</em></p>'
+  description: '<p><em>An Abjuration weapon buff dealing bonus radiant damage, escalating to armor-piercing marks and guaranteed hits.</em></p><p>You imbue a weapon of yours with an enchantment that irradiates Holy magic. Your damage dealt with this enchantment adds +1d6 Holy damage to it as bonus damage.</p><table><tbody><tr><th>Base damage</th><td>1d6</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>Can only be cast on a weapon that deals Piercing damage.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/radiant-tip">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 10
   range: Self
@@ -41,6 +41,6 @@ flags:
       - dcc-ccs
       - spells
       - abjuration
-    updatedAt: '2026-11-26T02:21:28.8949892Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.0140828Z'
+    needsRestat: false
     missingFields: []

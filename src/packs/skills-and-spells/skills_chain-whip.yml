@@ -5,8 +5,8 @@ type: skill
 img: icons/svg/book.svg
 folder: RdHeMykKiwaJidGt
 system:
-  description: '<p><strong>Missing:</strong> governing stat, base damage</p><p><em>Fight with a length of metal chain, slowing, reaching further and eventually entangling your foes.</em></p><p>This skill governs the use of a metal chain as a weapon.</p><p>Attacks with a chain whip deal 1d6 + str OR dex bludgeoning damage.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/chain-whip">Point Mongo</a>.</em></p>'
-  governingStat: ''
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>Fight with a length of metal chain, slowing, reaching further and eventually entangling your foes.</em></p><p>This skill governs the use of a metal chain as a weapon.</p><p>Attacks with a chain whip deal 1d6 + str OR dex bludgeoning damage.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/chain-whip">Point Mongo</a>.</em></p>'
+  governingStat: str
   category: attack
   attackType: melee
   isPassive: false
@@ -36,8 +36,7 @@ flags:
     url: https://pointmongo.com/browse/skills/chain-whip
     source: Community submission — Blankgood
     tags: []
-    updatedAt: '2026-11-24T01:10:12.0964483Z'
+    updatedAt: '2026-12-11T01:54:35.421248Z'
     needsRestat: false
     missingFields:
-      - governing stat
       - base damage

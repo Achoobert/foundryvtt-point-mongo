@@ -5,7 +5,7 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Needs restat:</strong> numbers predate the published rules and may be misleading.</p><p><em>An Evocation strike that stuns and eventually turns a boss''s own minions against it.</em></p><p>You imbue your next non-spell attack with a clever spell. If used against a Crawler, Mob, Elite, or Boss that has minions, all of their minions gain the Shocked debuff for 1 Round.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>This can only apply to Attack Skills.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/cut-the-payroll">Point Mongo</a>.</em></p>'
+  description: '<p><em>An Evocation strike that stuns and eventually turns a boss''s own minions against it.</em></p><p>You imbue your next non-spell attack with a clever spell. If used against a Crawler, Mob, Elite, or Boss that has minions, all of their minions gain the Shocked debuff for 1 Round.</p><table><tbody><tr><th>Base damage</th><td>n/a</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>This can only apply to Attack Skills.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/cut-the-payroll">Point Mongo</a>.</em></p>'
   governingStat: ''
   manaCost: 5
   range: Self
@@ -40,6 +40,6 @@ flags:
       - dcc-ccs
       - spells
       - evocation
-    updatedAt: '2026-11-26T02:21:28.8914056Z'
-    needsRestat: true
+    updatedAt: '2026-12-11T02:37:22.009091Z'
+    needsRestat: false
     missingFields: []
