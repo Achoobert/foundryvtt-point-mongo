@@ -1,0 +1,44 @@
+_id: mQLgHSiHGKHYVCMU
+_key: '!items!mQLgHSiHGKHYVCMU'
+name: Shadow Stalker
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> governing stat, base damage</p><p><em>Turn an enemy''s own shadow against them, tripping them up and, at higher Ranks, fighting them.</em></p><p>Cast on an enemy''s shadow to cause it to rebel against its owner. The shadow grapples with its owners feet and legs. The target''s move/step is reduced by 5ft for duration and they take disadvantage on their next attack, evade, or skill.</p><table><tbody><tr><th>Limitations</th><td>Can only be cast on visible shadows belonging to a crawler, mob, or npc</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/shadow-stalker">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 10
+  range: 30 ft
+  duration: 30 seconds
+  cooldown: 5 minutes
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: xkeUa3ly7ufUqhvz
+      rankThreshold: 5
+      description: <p>On major success or better the target is tripped up by their shadow and gets the Take Down debuff.</p>
+    - id: qCVzbcEyUT4erodm
+      rankThreshold: 10
+      description: <p>The shadow animates after the initial round and attacks its owner. Shadow's level is 2x[rank] as are its stats. It has one attack for 1d6+3 necrotic damage. Duration is 60 seconds..</p>
+    - id: IyniAou6VKbqgvks
+      rankThreshold: 15
+      description: <p>The animated shadow is half the level of its owner and has half of their stats. It can attack with all the same attacks and skills as its owner, but has no spells. Duration is 90 seconds.</p>
+flags:
+  point-mongo:
+    id: 1607
+    category: spells
+    slug: shadow-stalker
+    url: https://pointmongo.com/browse/spells/shadow-stalker
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.3230279Z'
+    needsRestat: false
+    missingFields:
+      - governing stat
+      - base damage

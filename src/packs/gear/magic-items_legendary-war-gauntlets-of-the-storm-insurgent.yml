@@ -1,0 +1,19 @@
+_id: WNvBT7H6AFfhySVQ
+_key: '!items!WNvBT7H6AFfhySVQ'
+name: Legendary War Gauntlets of the Storm Insurgent
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Blue steel war gauntlets for the brawler who can''t be bludgeoned or lied to.</em></p><p>These blue enameled steel war gauntlets are a Legendary tier enchanted item.  When equipped they bestow the following benefits: +1 Damage Resistance, +5 Unarmed Combat Skill, +5 Detect Lies Skill, Immunity to Bludgeoning Damage, Resistance to Electrical Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gauntlets</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Unarmed Combat Skill</li><li>Immunity to Bludgeoning damage</li><li>Resistance to Electric damage</li><li>+5 Detect Lies Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-war-gauntlets-of-the-storm-insurgent">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1603
+    category: magic-items
+    slug: legendary-war-gauntlets-of-the-storm-insurgent
+    url: https://pointmongo.com/browse/magic-items/legendary-war-gauntlets-of-the-storm-insurgent
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.2998293Z'
+    needsRestat: false
+    missingFields: []

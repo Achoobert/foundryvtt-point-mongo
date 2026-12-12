@@ -1,0 +1,19 @@
+_id: WNNwRnT6xp3owEq7
+_key: '!items!WNNwRnT6xp3owEq7'
+name: Legendary Gloves of the Skulking Sleuth
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Long black leather gloves for the investigator who prefers to stay in the shadows.</em></p><p>These long black leather gloves are a Legendary tier enchanted item.  When equipped they bestow the following benefits: +5 Hide in Shadows Skill, +5 Investigation Skill, Resistance to Necrotic damage, Resistance to Electrical damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Legendary</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Hide in Shadows Skill</li><li>Resistance to Electric damage</li><li>Resistance to Necrotic damage</li><li>+5 Investigation Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-skulking-sleuth">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1599
+    category: magic-items
+    slug: legendary-gloves-of-the-skulking-sleuth
+    url: https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-skulking-sleuth
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.2962295Z'
+    needsRestat: false
+    missingFields: []

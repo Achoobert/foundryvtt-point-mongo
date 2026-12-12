@@ -1,0 +1,23 @@
+_id: t5nGwAGmNY5gKqmH
+_key: '!items!t5nGwAGmNY5gKqmH'
+name: Unngoy
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Small, cowardly cannon fodder who turn into explosive-lobbing maniacs once a bigger ally is in the fight.</em></p><p>Ah, yes. The Unngoy, a cowardly, hunchbacked cretin (the insult, not the race) that has been used as cannon fodder by a number of Syndicate armies. On their own they''re pretty damned useless. They suck at aiming. They break at the first sign of superior forces. But together, or backed by more powerful creatures (like orcs), they turn into maniacs who are as likely to pistol whip you as they are to lob an explosive at you. Hell, sometimes battles have been decided on one of these twerps slipping through the enemy lines to suicide bomb a crucial position.</p><p>Hell of a sales pitch. Honestly, not sure why you''d pick this race unless you''re looking to cushion skills you already have with contemporary weapons.</p><table><tbody><tr><th>Size</th><td>Petite (3)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+1 constitution</li><li>+3 dexterity</li><li>+1 charisma</li><li>-2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 handgun skill</li><li>+2 handle explosives skill</li><li>+1 hide in shadows skill</li><li>+1 stealth skill</li><li>+1 throwing skill</li></ul><p><strong>Benefits</strong></p><ul><li>add your dex modifier a second time to ranged attacks if the target has been hit by an ally that is medium or larger this round. <em>(moderate)</em></li><li>one combat per day you may gain +1 to all attack rolls if you have at least 3 allies fighting with you and one is medium size or larger. <em>(major)</em></li><li>once per combat roll evade with advantage if you have at least 3 allies with you, one of whom is medium or larger <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage on checks against fear effects <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/unngoy">Point Mongo</a>.</em></p>'
+  size: Petite (3)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1595
+    category: races
+    slug: unngoy
+    url: https://pointmongo.com/browse/races/unngoy
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.1601253Z'
+    needsRestat: false
+    missingFields: []

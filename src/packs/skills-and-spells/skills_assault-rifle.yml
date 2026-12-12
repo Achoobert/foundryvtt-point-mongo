@@ -1,0 +1,41 @@
+_id: Sqq01EvHed2dekYs
+_key: '!items!Sqq01EvHed2dekYs'
+name: Assault Rifle
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>The skill for automatic weapons, mostly held to single shots by the dungeon, with bursts on a critical hit.</em></p><p>This skill governs attacks with automatic weapons. Unfortunately, the dungeon suppresses full automatic fire except for in very specific circumstances.</p><p>Your attacks with these weapons deal 1d6+2 damage.</p><p>You must have appropriate ammunition to fire weapons using this skill.</p><p>Spend one action to reload on major fail or worse.</p><table><tbody><tr><th>Category</th><td>Ranged Attack</td></tr><tr><th>Base damage</th><td>1d6+2</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/assault-rifle">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: ranged
+  isPassive: false
+  range: 50 ft
+  cooldown: ''
+  limitations: ''
+  aiFavor: 0
+  baseDamage:
+    dice: 1d6+2
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: kSSgJlgGisEa5Q0N
+      rankThreshold: 5
+      description: <p>On critical hit fire a three shot burst. [3d6+6]</p>
+    - id: R9tDGCkpYo491qOV
+      rankThreshold: 10
+      description: <p>Attack damage is now 1d6 + dex.</p>
+    - id: yNJNPOuUabQoIeE0
+      rankThreshold: 15
+      description: <p>Damage is now 2d6 + dex. Crit damage is 6d6+dex. You no longer have to reload.</p>
+flags:
+  point-mongo:
+    id: 1597
+    category: skills
+    slug: assault-rifle
+    url: https://pointmongo.com/browse/skills/assault-rifle
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.2933042Z'
+    needsRestat: false
+    missingFields: []

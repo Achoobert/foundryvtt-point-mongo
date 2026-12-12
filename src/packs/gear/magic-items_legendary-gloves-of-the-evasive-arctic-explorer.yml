@@ -1,0 +1,19 @@
+_id: 6kvxNlN1vIoyuLPt
+_key: '!items!6kvxNlN1vIoyuLPt'
+name: Legendary Gloves of the Evasive Arctic Explorer
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Heavy fur-lined gloves made for surviving the frozen bubbles of the fifth floor.</em></p><p>These heavy fur lined leather gloves are a Legendary tier enchanted item.  When equipped, they bestow the following benefits: +1 Damage Resistance, +5 Jumping Skill, +10% Dexterity, Resistance to Ice Damage.  Originally created to help Crawlers survive bubble #999 on the 5th floor, these gloves have now found their way into your possession.  Is there an arctic trek in your future? Only time will tell...if you are able to survive that long.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Dexterity</li><li>+5 Jumping Skill</li><li>Resistance to Ice damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-evasive-arctic-explorer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1602
+    category: magic-items
+    slug: legendary-gloves-of-the-evasive-arctic-explorer
+    url: https://pointmongo.com/browse/magic-items/legendary-gloves-of-the-evasive-arctic-explorer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.2989216Z'
+    needsRestat: false
+    missingFields: []

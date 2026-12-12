@@ -1,0 +1,19 @@
+_id: iWjMMG8zwZBAm2NK
+_key: '!items!iWjMMG8zwZBAm2NK'
+name: Gauntlet of Rottingham's Regret
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A mismatched pair: a dainty dress glove and a gravy-stained pig iron gauntlet for answering any slap with a crushing backhand.</em></p><p>You have received a mismatched pair of gear! While your right-handed gauntlet is a dainty embroidered calfskin dress glove, the left hand is an absurdly heavy, cold-forged pig iron gauntlet, horribly stained with gravy.</p><p>Chivalry may be dead, but if some pompous, overprivileged aristocrat rat slaps you across the cheek with a delicate little leather glove to demand satisfaction, it''s adorable. You know what''s even more satisfying than a formal sword fight at dawn? Picking up a four-pound slab of armor and backhanding him so hard he wakes up in a different tax bracket.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>Wearing these gloves causes an uncontrollable urge to sing and dance in synchronized formation whenever you enter a wooded biome. Roll constitution check to fight the urge.  If you fail perform a dance to "Men in tights"</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 strength</li><li>+2 charisma</li><li>Passive ability- "I ACCEPT!" Whenever an enemy hits you with a melee attack, slap, or taunt that deals less than 5% of your max health, your next unarmed strike with your left hand automatically crits, ignoring 50% of the target''s armor, and applies a 3-second stunned debuff.</li></ul><hr><p><em>Source: Community submission — Seladriana. From <a href="https://pointmongo.com/browse/magic-items/gauntlet-of-rottingham-s-regret">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1606
+    category: magic-items
+    slug: gauntlet-of-rottingham-s-regret
+    url: https://pointmongo.com/browse/magic-items/gauntlet-of-rottingham-s-regret
+    source: Community submission — Seladriana
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.3035053Z'
+    needsRestat: false
+    missingFields: []

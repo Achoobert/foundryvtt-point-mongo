@@ -1,0 +1,19 @@
+_id: IrqUkkqSQcrrk1L2
+_key: '!items!IrqUkkqSQcrrk1L2'
+name: Enchanted Gloves of the Down-and-Out High School Teacher
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Leather driving gloves for the desperate teacher trying to reach those inner city kids.</em></p><p>Having some trouble reaching those inner city kids? These leather driving gloves made by some poor, overworked immigrant are sure to make you look even MORE desperate to connect to anyone, including your ex-wife. These gloves are sure to help you quickly stop those student brawls and to impart to that poor pregnant teen the virtues of abstinence, you hypocrite. You might hear the occasional rubric outline and be compelled to assign reading homework, but at the end of the day, LEARNING truly is the greatest gift of all isn''t it? (Pff as if.)</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Streetwise Skill</li><li>+5 Dexterity</li></ul><hr><p><em>Source: Community submission — Ikashi. From <a href="https://pointmongo.com/browse/magic-items/enchanted-gloves-of-the-down-and-out-high-school-teacher">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1604
+    category: magic-items
+    slug: enchanted-gloves-of-the-down-and-out-high-school-teacher
+    url: https://pointmongo.com/browse/magic-items/enchanted-gloves-of-the-down-and-out-high-school-teacher
+    source: Community submission — Ikashi
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.3007275Z'
+    needsRestat: false
+    missingFields: []

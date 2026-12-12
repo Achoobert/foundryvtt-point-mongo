@@ -1,0 +1,79 @@
+_id: PCrLL95XPGHXxZZX
+_key: '!actors!PCrLL95XPGHXxZZX'
+name: Fiendish Fowl
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><strong>Missing:</strong> Size, Move, Floor (sets DR)</p><p><em>Adorable chickens descended from a Sheol Cock''s brief visit, whose eggs explode.</em></p><p>These birds are the offspring of chickens that survived a hellish 30 seconds with a Sheol Cock. It is rare that the poultry of Sheol leave their damned realm, but when they do . . . Boy are they busy.</p><p>Anyhow, these little guys are adorable and are sometimes raised as a food source for the mobs on the early floors. You might want to stay clear of their eggs. Consider yourself warned.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/mobs/fiendish-fowl">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 1
+  size: ''
+  creatureType: Poultry
+  move: ''
+  hbSlotsOverride: null
+  hb:
+    value: 1
+    max: 1
+  dr: 0
+  stats:
+    str:
+      value: 2
+    dex:
+      value: 3
+    con:
+      value: 3
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: QG9qjOQBMPcAclMs
+    _key: '!actors.items!PCrLL95XPGHXxZZX.QG9qjOQBMPcAclMs'
+    name: Peck
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d4 +1
+      damageType: piercing
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: TdMqfULozoHBbJcS
+    _key: '!actors.items!PCrLL95XPGHXxZZX.TdMqfULozoHBbJcS'
+    name: Sunny Side Oops
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6 +2
+      damageType: fire
+      range: 10 ft radius
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Lays an egg that explodes next round. On major fail for evade, crawlers are burned.  If egg is smashed it deals no damage. If put in inventory it is subject to crawler's handle explosives skill.</p>
+prototypeToken:
+  name: Fiendish Fowl
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1596
+    category: mobs
+    slug: fiendish-fowl
+    url: https://pointmongo.com/browse/mobs/fiendish-fowl
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-12T00:57:43.2878605Z'
+    needsRestat: false
+    missingFields:
+      - Size
+      - Move
+      - Floor (sets DR)
