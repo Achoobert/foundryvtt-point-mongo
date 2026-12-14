@@ -1,0 +1,23 @@
+_id: wCRjaQ9u0RIW9ES1
+_key: '!items!wCRjaQ9u0RIW9ES1'
+name: Giant Slayer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A small, quick, clever Fighter built to bring down the biggest mobs in the dungeon.</em></p><p>Human lore is rife with tales of giant slayers. David, Jack, Heracles. These guys are found throughout galactic mythology too. The kua-tin have Darva, who slew the Leviatan. The scree have literally every hero story from their history.</p><p>Most giant slayers have a few things in common. They''re small. They''re quick. They''re clever. They kill the big bastards faster than anyone thought was possible.</p><p>We''ve packaged these traits into this class to make you annoying at worst and deadly at best to bigger, badder mobs while reducing your effectiveness against things smaller than yourself.</p><p><strong>Stat bonuses</strong></p><ul><li>+2 strength</li><li>+4 dexterity</li><li>+2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 to any one weapon skill</li><li>+3 climbing skill</li></ul><p><strong>Benefits</strong></p><ul><li>+1 cockroach skill <em>(extreme)</em></li><li>+1 light on your feet skill <em>(extreme)</em></li><li>attacks against creatures deal +1 damage per size class larger than medium <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>attacks against enemies your size or smaller deal d4 less damage <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/giant-slayer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1619
+    category: classes
+    slug: giant-slayer
+    url: https://pointmongo.com/browse/classes/giant-slayer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.5165684Z'
+    needsRestat: false
+    missingFields: []

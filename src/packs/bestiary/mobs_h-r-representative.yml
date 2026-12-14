@@ -1,0 +1,92 @@
+_id: inlVRxAgE8vFgz8o
+_key: '!actors!inlVRxAgE8vFgz8o'
+name: H.R Representative
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Human Remains reps who claim to be on your side right up until they sell you out.</em></p><p>Human Remains Representatives are the ally of the everyman working the graveyard shift. Standing for their rights and best interest ... or that''s what they''d want you to think before they take you out back and sell you out for 5 minutes of extra lunch break. These half brained (literally) assholes are just the worst. Untrustworthy suck ups the lot of them.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/mobs/h-r-representative">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 3
+  size: Medium (4)
+  creatureType: Undead
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 3
+    max: 3
+  dr: 1
+  stats:
+    str:
+      value: 2
+    dex:
+      value: 6
+    con:
+      value: 6
+    int:
+      value: 10
+    cha:
+      value: 2
+items:
+  - _id: 4S07N7mAn9Qj25us
+    _key: '!actors.items!inlVRxAgE8vFgz8o.4S07N7mAn9Qj25us'
+    name: Formal Complaint
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d8+4
+      damageType: psychic
+      range: 60 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: MsYrkQ7mznjMpMVo
+    _key: '!actors.items!inlVRxAgE8vFgz8o.MsYrkQ7mznjMpMVo'
+    name: Disciplinary Notice
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 60 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Inflicts Disadvantage on the target's next attack.</p>
+  - _id: YKVozjaLM6cq5m10
+    _key: '!actors.items!inlVRxAgE8vFgz8o.YKVozjaLM6cq5m10'
+    name: Employee Benefits
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 10 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Heals a Nearby ally by 2 Health Slots</p>
+prototypeToken:
+  name: H.R Representative
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1635
+    category: mobs
+    slug: h-r-representative
+    url: https://pointmongo.com/browse/mobs/h-r-representative
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9850764Z'
+    needsRestat: false
+    missingFields: []

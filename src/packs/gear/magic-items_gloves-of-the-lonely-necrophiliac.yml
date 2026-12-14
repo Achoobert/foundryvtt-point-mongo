@@ -1,0 +1,20 @@
+_id: A3Sdw3RgxJ0xEwnS
+_key: '!items!A3Sdw3RgxJ0xEwnS'
+name: Gloves of the Lonely Necrophiliac
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>A box of thin latex gloves that let you touch ghosts and other ethereal creatures.</em></p><p>Many people find morticians to be more than a little creepy. Can’t say as I blame them truth be told.  Anyone who chooses a life surrounded by corpses has to be a little fucked in the head right?</p><p>This box of latex gloves will allow you to touch and feel ethereal creatures with your hands.  These gloves are very thin and can tear easily but a new pair may be drawn from the box once per hour. So next time that ghostly librarian jumps out to grab you you just go ahead and grab her right back.  Just watch where you put your hands, pervert.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><hr><p><em>Source: Community submission — Kedler. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-the-lonely-necrophiliac">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1627
+    category: magic-items
+    slug: gloves-of-the-lonely-necrophiliac
+    url: https://pointmongo.com/browse/magic-items/gloves-of-the-lonely-necrophiliac
+    source: Community submission — Kedler
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.8413601Z'
+    needsRestat: false
+    missingFields:
+      - effects

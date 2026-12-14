@@ -1,0 +1,19 @@
+_id: uh44TgKSjsSnmX0Y
+_key: '!items!uh44TgKSjsSnmX0Y'
+name: Gloves of Hobgoblin Strength
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Dark brown leather gloves with a little extra muscle, and no Charisma penalty.</em></p><p>These dark brown leather gloves are a silver tier enchanted item.  When equipped they bestow the following benefit: +2 Strength.  While not as popular as items that bestow ogre, or giant strength, these gloves are still valuable gear for low level  Crawlers.  Just be happy it doesn''t come with a Charisma penalty.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-hobgoblin-strength">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1623
+    category: magic-items
+    slug: gloves-of-hobgoblin-strength
+    url: https://pointmongo.com/browse/magic-items/gloves-of-hobgoblin-strength
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.8372145Z'
+    needsRestat: false
+    missingFields: []

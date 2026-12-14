@@ -1,0 +1,19 @@
+_id: MMSVvkL5Rtrh6xE6
+_key: '!items!MMSVvkL5Rtrh6xE6'
+name: The Mystical Gloves of Gloving
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Glowing gloves for sleight of hand and gloving, which make you very easy to spot in the dark.</em></p><p>Ever start doomscrolling and suddenly see a bunch of losers with glowing gloves? Well, lucky you! You now have a pair of those losers'' gloves. This pair of gloves provides excellent bonuses to Sleight of Hand and immediately grants you proficiency in the gloving skill. Other than that, these gloves are pretty stupid.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>These gloves make you much more visible in the dark, so all the Sleight of Hand and Dexterity you just gained are now pretty useless.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+ 3 Dexterity</li><li>+ 3 Sleight of Hand Skill</li><li>+ 3 Gloving Skill</li></ul><hr><p><em>Source: Community submission — Quinn C. From <a href="https://pointmongo.com/browse/magic-items/the-mystical-gloves-of-gloving">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1612
+    category: magic-items
+    slug: the-mystical-gloves-of-gloving
+    url: https://pointmongo.com/browse/magic-items/the-mystical-gloves-of-gloving
+    source: Community submission — Quinn C
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.4023332Z'
+    needsRestat: false
+    missingFields: []

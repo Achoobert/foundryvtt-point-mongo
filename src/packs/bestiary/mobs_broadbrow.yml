@@ -1,0 +1,92 @@
+_id: CvxpWgYaeEBn4YCY
+_key: '!actors!CvxpWgYaeEBn4YCY'
+name: Broadbrow
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Massively mean moose monks with antler shields and steel-tough knuckles.</em></p><p>You''ve found a Broadbrow! These massively mean moose monks make meetings miserable! That''s as far as I''m stretching the alliteration. It won''t matter anyway, their great antler shields and steel-tough knuckles will ensure a quick end to any battle they find themselves in.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/mobs/broadbrow">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 4
+  size: Large (5)
+  creatureType: Beastfolk
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 4
+    max: 4
+  dr: 1
+  stats:
+    str:
+      value: 8
+    dex:
+      value: 2
+    con:
+      value: 6
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: 33k0RPwNmFWcQbO5
+    _key: '!actors.items!CvxpWgYaeEBn4YCY.33k0RPwNmFWcQbO5'
+    name: Unarmed (Fist, Hoof, or Antler)
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: 0IvW24TDlQT7UHHx
+    _key: '!actors.items!CvxpWgYaeEBn4YCY.0IvW24TDlQT7UHHx'
+    name: Power Attack (Fist or Antler)
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 4d6
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>One time per day</p>
+  - _id: JDLpazqL5CFnFZY7
+    _key: '!actors.items!CvxpWgYaeEBn4YCY.JDLpazqL5CFnFZY7'
+    name: Begone!
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d4
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Launches an enemy 20ft in chosen direction</p>
+prototypeToken:
+  name: Broadbrow
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1636
+    category: mobs
+    slug: broadbrow
+    url: https://pointmongo.com/browse/mobs/broadbrow
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9860552Z'
+    needsRestat: false
+    missingFields: []

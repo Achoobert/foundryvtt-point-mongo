@@ -1,0 +1,93 @@
+_id: 4y3fMPnp61eIKtW0
+_key: '!actors!4y3fMPnp61eIKtW0'
+name: Siltback Stilljaw
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><strong>Missing:</strong> stat scores</p><p><em>Crocodilian ambushers who grab a meal and dive out of reach.</em></p><p>These crocodilian-folk ambush predators prefer to snag a meal, dive underwater, and swim away. Not much to them, really. At a feast, they argue over whose catch was biggest and whose sauce needed help. Big Opinions. Small Bravery. Not Creative. Don''t tell them I said so though.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/mobs/siltback-stilljaw">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 2
+  size: Medium (4)
+  creatureType: Beastfolk
+  move: '15'
+  hbSlotsOverride: null
+  hb:
+    value: 2
+    max: 2
+  dr: 1
+  stats:
+    str:
+      value: 5
+    dex:
+      value: 3
+    con:
+      value: 2
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: 0OundvYHVagO5p2v
+    _key: '!actors.items!4y3fMPnp61eIKtW0.0OundvYHVagO5p2v'
+    name: Bite
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>on a failed evade, grappled.</p>
+  - _id: urqoYbDpil1w8EDY
+    _key: '!actors.items!4y3fMPnp61eIKtW0.urqoYbDpil1w8EDY'
+    name: Tail Whip
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d4
+      damageType: bludgeoning
+      range: 10ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>on a failed evade, knocked prone</p>
+  - _id: ZtbklxLqrQu98Pm2
+    _key: '!actors.items!4y3fMPnp61eIKtW0.ZtbklxLqrQu98Pm2'
+    name: dive!
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>The Siltback hides under the water, giving itself cover. (Disadvantage to hit)</p>
+prototypeToken:
+  name: Siltback Stilljaw
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1638
+    category: mobs
+    slug: siltback-stilljaw
+    url: https://pointmongo.com/browse/mobs/siltback-stilljaw
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9879582Z'
+    needsRestat: false
+    missingFields:
+      - stat scores

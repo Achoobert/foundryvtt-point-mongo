@@ -1,0 +1,23 @@
+_id: NGevMXMehIFP3MbL
+_key: '!journal!NGevMXMehIFP3MbL'
+name: KyoChon
+folder: adVwT3zSO8jf77K5
+pages:
+  - _id: WtGL7DhyAIDErKnR
+    _key: '!journal.pages!NGevMXMehIFP3MbL.WtGL7DhyAIDErKnR'
+    name: KyoChon
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A cobblestone-walled Korean fried chicken joint with a Bopca who knows his way around a fryer.</em></p><p>A glass windowed door opens to a cobblestone walled restaurant, with polished stone floors, and Edison lighting throughout. The electronic menu behind the counter displays various fried chicken recipes with the descriptions written in Hangul. The Bopca behind the counter is well versed in making fried foods.</p><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/saferooms/kyochon">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1617
+    category: saferooms
+    slug: kyochon
+    url: https://pointmongo.com/browse/saferooms/kyochon
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.5031883Z'
+    needsRestat: false
+    missingFields: []

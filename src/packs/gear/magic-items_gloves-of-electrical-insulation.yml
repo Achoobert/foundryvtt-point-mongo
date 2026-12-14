@@ -1,0 +1,19 @@
+_id: rldKddSHLFCrN2Oi
+_key: '!items!rldKddSHLFCrN2Oi'
+name: Gloves of Electrical Insulation
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Rubber-gripped leather gloves that resist electricity and open tricky pickle jars.</em></p><p>The palms and fingers of these sturdy leather gloves are coated in an insulating rubber that provides a degree of grip for opening tricky pickle jars.  They are also a silver tier enchanted item.  When equipped they bestow the following benefits: Resistance to Electrical Damage.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Electric damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/gloves-of-electrical-insulation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1626
+    category: magic-items
+    slug: gloves-of-electrical-insulation
+    url: https://pointmongo.com/browse/magic-items/gloves-of-electrical-insulation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.8404492Z'
+    needsRestat: false
+    missingFields: []

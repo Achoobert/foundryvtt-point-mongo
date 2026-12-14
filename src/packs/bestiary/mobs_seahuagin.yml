@@ -1,0 +1,76 @@
+_id: rdvL2s6rIjxCSzOk
+_key: '!actors!rdvL2s6rIjxCSzOk'
+name: Seahuagin
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Trident-wielding debt collectors of the Brine Exchange, who collect in blood.</em></p><p>The Seahuagin are the Brine Exchange''s resident collectors of unpaid debts, though their preferred currency is considerably redder than gold. Armed with rusted tridents, they stalk the flooded corridors and salt-crusted marketplaces, patiently waiting for an opportunity to strike.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Breeze. From <a href="https://pointmongo.com/browse/mobs/seahuagin">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 2
+  size: Medium (4)
+  creatureType: Humanoid
+  move: '10'
+  hbSlotsOverride: null
+  hb:
+    value: 2
+    max: 2
+  dr: 1
+  stats:
+    str:
+      value: 4
+    dex:
+      value: 5
+    con:
+      value: 5
+    int:
+      value: 4
+    cha:
+      value: 2
+items:
+  - _id: LN1eqWslRXf32D1p
+    _key: '!actors.items!rdvL2s6rIjxCSzOk.LN1eqWslRXf32D1p'
+    name: Trident
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d4+2
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: nxa2ZFgRLj7jY9xu
+    _key: '!actors.items!rdvL2s6rIjxCSzOk.nxa2ZFgRLj7jY9xu'
+    name: Claw
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6+2
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Only available when a crawler has recently lost a HB slot.</p>
+prototypeToken:
+  name: Seahuagin
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1640
+    category: mobs
+    slug: seahuagin
+    url: https://pointmongo.com/browse/mobs/seahuagin
+    source: Community submission — Breeze
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9898332Z'
+    needsRestat: false
+    missingFields: []

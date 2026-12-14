@@ -1,0 +1,19 @@
+_id: UC0AWgGFfi9ncxOe
+_key: '!items!UC0AWgGFfi9ncxOe'
+name: Enchanted Opera Gloves of the Diva
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Satin elbow-length opera gloves that once belonged to a diva, for belting out your signature aria.</em></p><p>These delicate satin elbow length gloves, the epitome of feminine elegance, are often found adorning the arms of both guests of the Opera as well as the famed divas of the stage as well. Belonging to a member of the latter group, with these gloves you too will have the confidence and ability to belt with the greatest of sopranos when you perform your signature aria.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 to Charisma</li><li>+4 to Performance</li></ul><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/magic-items/enchanted-opera-gloves-of-the-diva">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1622
+    category: magic-items
+    slug: enchanted-opera-gloves-of-the-diva
+    url: https://pointmongo.com/browse/magic-items/enchanted-opera-gloves-of-the-diva
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.7772814Z'
+    needsRestat: false
+    missingFields: []

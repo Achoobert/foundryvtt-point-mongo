@@ -1,0 +1,20 @@
+_id: 6RWDRZDgvaA9r7u7
+_key: '!items!6RWDRZDgvaA9r7u7'
+name: Brick of face smashing
+type: item
+img: icons/svg/item-bag.svg
+folder: 2rUAyf2kN16SXzIH
+system:
+  description: '<p><strong>Missing:</strong> slot</p><p><em>A foul-smelling Chicago alley brick that returns when thrown and smashes faces on a good hit.</em></p><p>Originally this brick found in a dark garbage filled alley in Chicago next to the corpse of a homeless man. All the hate, fear, and desperation of the poor bastard whose face got smashed in absorbed into the brick. Also a good amount of other fluids found in the alley including piss, oil, malt liquor, and semen. There is a smell involved.</p><p>This weapon can be used in melee or thrown up to 20 ft.</p><p>The brick will return to your hand after it is thrown.</p><p>This weapon does 1d6 + STR bludgeoning damage</p><p>This weapon does 3d6 +STR bludgeoning damage to an opponent’s face on a major success.</p><p>On a critical make a Con-opposed check to knock the victim unconscious. Target will suffer permanent memory loss if they wake up at all.</p><table><tbody><tr><th>Type</th><td>Brick</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Weapon skill</th><td>Street fighting</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>This weapon can be used in melee or thrown up to 20 ft.</li><li>The brick will return to your hand after it is thrown.</li><li>This weapon does 1d6 + STR bludgeoning damage</li><li>This weapon does 3d6 +STR bludgeoning damage to an opponent’s face on a major success.</li><li>On a critical make a Con-opposed check to knock the victim unconscious. Target will suffer permanent memory loss if they wake up at all</li></ul><hr><p><em>Source: Community submission — Kedler. From <a href="https://pointmongo.com/browse/magical-weapons/brick-of-face-smashing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1632
+    category: magical-weapons
+    slug: brick-of-face-smashing
+    url: https://pointmongo.com/browse/magical-weapons/brick-of-face-smashing
+    source: Community submission — Kedler
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9570593Z'
+    needsRestat: false
+    missingFields:
+      - slot

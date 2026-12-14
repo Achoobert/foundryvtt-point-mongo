@@ -1,0 +1,19 @@
+_id: yY1PhDZs83MP78cM
+_key: '!items!yY1PhDZs83MP78cM'
+name: Murder Mitten of Plausible Deniability
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A single, slightly-too-small black glove for lying your way out of trouble, and onto the ratings.</em></p><p>A single black leather glove, steeped in the lingering stink of fame, violence, and televised bullshit. It’s stylish, suspicious, and somehow always just a little too small when anyone tries to prove a point with it.</p><p>Turns out, the ability to convincingly bullshit your way out of the consequences of your own actions is a highly marketable skill in televised entertainment.</p><p>Accountability is bad for ratings anyway.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>If you willingly confess to something you actually did, the item becomes mundane until the next Floor.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Deception</li><li>+1 Popularity when you successfully lie your way out of blame, suspicion, or consequences.</li></ul><hr><p><em>Source: Community submission — Hossmobile. From <a href="https://pointmongo.com/browse/magic-items/murder-mitten-of-plausible-deniability">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1615
+    category: magic-items
+    slug: murder-mitten-of-plausible-deniability
+    url: https://pointmongo.com/browse/magic-items/murder-mitten-of-plausible-deniability
+    source: Community submission — Hossmobile
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.4050383Z'
+    needsRestat: false
+    missingFields: []

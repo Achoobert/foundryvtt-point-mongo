@@ -1,0 +1,23 @@
+_id: AnFwR84WvxMgxg9w
+_key: '!journal!AnFwR84WvxMgxg9w'
+name: Minnie the Moocher!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: sRaatokeOHKaAUW7
+    _key: '!journal.pages!AnFwR84WvxMgxg9w.sRaatokeOHKaAUW7'
+    name: Minnie the Moocher!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you enter the dungeon under the influence of a drug.</em></p><p>You entered the dungeon while under the effects of a drug! I bet that won''t affect your lifespan at all... Reward: you receive platinum addicts box (and you''ll need it, too.)</p><hr><p><em>Source: Community submission — Crab Callowayfarer. From <a href="https://pointmongo.com/browse/achievements/minnie-the-moocher">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1644
+    category: achievements
+    slug: minnie-the-moocher
+    url: https://pointmongo.com/browse/achievements/minnie-the-moocher
+    source: Community submission — Crab Callowayfarer
+    tags: []
+    updatedAt: '2026-12-14T14:56:06.0221018Z'
+    needsRestat: false
+    missingFields: []

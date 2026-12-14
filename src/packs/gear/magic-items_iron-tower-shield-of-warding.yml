@@ -1,0 +1,19 @@
+_id: SYtMGnUBAYeOHTVb
+_key: '!items!SYtMGnUBAYeOHTVb'
+name: Iron Tower Shield of Warding
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An iron-banded tower shield that can double your Damage Resistance three times a day.</em></p><p>This iron banded tower shield is a silver tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, Iron Skin Buff  -  Doubles the user''s Damage Resistance: useable 3x per day.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Tower Shield</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Iron Skin Buff</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/iron-tower-shield-of-warding">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1624
+    category: magic-items
+    slug: iron-tower-shield-of-warding
+    url: https://pointmongo.com/browse/magic-items/iron-tower-shield-of-warding
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.8385105Z'
+    needsRestat: false
+    missingFields: []

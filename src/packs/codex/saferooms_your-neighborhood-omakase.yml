@@ -1,0 +1,23 @@
+_id: oNEWLw1Ze3Y9btva
+_key: '!journal!oNEWLw1Ze3Y9btva'
+name: Your Neighborhood Omakase
+folder: adVwT3zSO8jf77K5
+pages:
+  - _id: VCqo0pu0jyIbcQFB
+    _key: '!journal.pages!oNEWLw1Ze3Y9btva.VCqo0pu0jyIbcQFB'
+    name: Your Neighborhood Omakase
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A plain house hiding a basement sushi bar where a Bopca serves an 11-course meal.</em></p><p>Plain looking house style entrance with a sign out front. When you enter the house you are greeted with a small foyer with narrow stairs down. Once at the bottom there is a room with a large circular bar with a Bopca cooking an 11 course meal.</p><p>There is an attached room that functions much like a living room where you can watch the daily update.</p><p>Upstairs there are small individual rooms crawlers can access for sleeping, and of course showers.</p><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/saferooms/your-neighborhood-omakase">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1616
+    category: saferooms
+    slug: your-neighborhood-omakase
+    url: https://pointmongo.com/browse/saferooms/your-neighborhood-omakase
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.5023096Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,93 @@
+_id: AjQg5Gu3WlrA9tcq
+_key: '!actors!AjQg5Gu3WlrA9tcq'
+name: The Necromanager
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><strong>Missing:</strong> Move</p><p><em>A skeletal executive necromancer who binds his employees'' souls to their contracts and resurrects his salarymen.</em></p><p>A towering skeletal executive dressed in an immaculate black three-piece suit with a crimson tie, golden cufflinks and glowing green eyes. A powerful necromancer, he has discovered the ultimate solution to employee turnover: legally binding his employees'' souls to their employment contracts!</p><p>He''s that kind of Boss that will tell you that you need to increase your productivity while he putts a golf ball on one of those shitty little office golf things.</p><table><tbody><tr><th>Floor</th><td>1</td></tr><tr><th>Elite</th><td>Yes (acts once per crawler)</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/bosses/the-necromanager">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 8
+  size: Large (5)
+  creatureType: Undead
+  move: ''
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 8
+    dex:
+      value: 10
+    con:
+      value: 10
+    int:
+      value: 13
+    cha:
+      value: 6
+items:
+  - _id: ofibioK15Ly5bHqH
+    _key: '!actors.items!AjQg5Gu3WlrA9tcq.ofibioK15Ly5bHqH'
+    name: You're Fired!
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d6+4
+      damageType: fire
+      range: 60 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: O31mojPKkeOXt0w4
+    _key: '!actors.items!AjQg5Gu3WlrA9tcq.O31mojPKkeOXt0w4'
+    name: Staff Restructuring
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 40 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Resurrects a defeated Skeletal Salaryman</p>
+  - _id: X0tXLX2Ek86Uu0T5
+    _key: '!actors.items!AjQg5Gu3WlrA9tcq.X0tXLX2Ek86Uu0T5'
+    name: Mass Cuts
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 2d10
+      damageType: slashing
+      range: 15 ft radius
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: The Necromanager
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1641
+    category: bosses
+    slug: the-necromanager
+    url: https://pointmongo.com/browse/bosses/the-necromanager
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-14T14:56:06.0087609Z'
+    needsRestat: false
+    missingFields:
+      - Move

@@ -1,0 +1,24 @@
+_id: QJ1APazRp1imjsfr
+_key: '!items!QJ1APazRp1imjsfr'
+name: Gungeon Crawler
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A gun-slinging class from the most explosive season of Dungeon Crawler World, cursed to keep the bullets flying.</em></p><p>In 2016 some intrepid game developers released a top-down bullet hell. This game played on the ridiculous notion that somewhere in the galaxy exists a dungeon holding a gun that could be used to kill one''s past. In this dungeon everything, literally everything, was gun and bullet themed.</p><p>What they didn''t know is that was the whole storyline of one of the most popular seasons of Dungeon Crawler World. Everyone was a gun-slinging psychopath. All the enemies were bullets or bullet-adjacent mobs firing guns. It was 10 floors of explosions and flying lead, and ratings have rarely been so good.</p><p>The Gungeon Crawler hails back to that season so you can send your enemies to Bullet Hell in a hail of lead.</p><table><tbody><tr><th>Prerequisites</th><td>Level 5 in one firearms based weapon skill</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+7 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+4 dodge skill</li><li>+3 Action Movie Reload skill</li></ul><p><strong>Benefits</strong></p><ul><li>+1 to all firearms based weapon skills <em>(extreme)</em></li><li>Handguns, Shotguns, Long Rifles, Assault Rifles, Handle Explosives, and Action Movie Reload can all be raised to level 20 <em>(extreme)</em></li><li>+1 to advancement checks for the above skills <em>(major)</em></li><li>Dodge can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>melee weapons deal d6 less damage <em>(1 pt)</em></li><li>Curse of Bullet Hell - each combat you do not use a firearm or explosive costs you 1 popularity. Each popularity lost this way costs you-1 to Evade until your next long rest. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/gungeon-crawler">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Rogue
+  prerequisites: Level 5 in one firearms based weapon skill
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1620
+    category: classes
+    slug: gungeon-crawler
+    url: https://pointmongo.com/browse/classes/gungeon-crawler
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.517457Z'
+    needsRestat: false
+    missingFields: []

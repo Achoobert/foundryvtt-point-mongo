@@ -1,0 +1,23 @@
+_id: DyQWFV7b4Sqdkcuu
+_key: '!journal!DyQWFV7b4Sqdkcuu'
+name: Azathoth
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: Fb2yju2fNdJJElmw
+    _key: '!journal.pages!DyQWFV7b4Sqdkcuu.Fb2yju2fNdJJElmw'
+    name: Azathoth
+    type: text
+    text:
+      format: 1
+      content: '<p><em>The Blind Idiot God, the primordial eldritch horror out to devour every other god and take the Ascendancy.</em></p><p>"That shocking final peril which gibbers unmentionably outside the ordered universe, where no dreams reach. That last, amorphous blight of nethermost confusion that blasphemes at the center of infinity."</p><p>Azathoth is the primordial eldritch horror, from which all others spawn. Some say it sits in the center of the universe consuming all. Some say it hungers from the depths of The Nothing. Either way, it has turned its singular focus on the Ascendancy as its unmentionable progeny have become participants. Its motives are transparent enough: devour the other gods and be the one god, be all the gods. Thus it will take the throne of the Halls of Ascendancy and turn its ravening hunger to the bowels of Sheol, where it will consume the legions therein. Finally, when all has been subsumed, it will turn its hunger upon Scolopendra.</p><table><tbody><tr><th>title</th><td>The Blind Idiot God, The Daemon Sultan</td></tr><tr><th>temple</th><td>The Hungering Void</td></tr><tr><th>highCleric</th><td>The Messenger</td></tr><tr><th>offering</th><td>The remains of a meal</td></tr><tr><th>rival</th><td>---</td></tr><tr><th>sponsor</th><td>---</td></tr><tr><th>skills</th><td>["Omen of Devastation spell","Iron Stomach skill"]</td></tr><tr><th>stat</th><td>Constitution</td></tr><tr><th>symbol</th><td>A wide open mouth ringed in jagged teeth with a swirling vortex in the center</td></tr><tr><th>acolyte</th><td>["Once per day gain a bite attack at 1d6 +str +F damage","Double CON modifier for health bars for one attack once per day"]</td></tr><tr><th>devotee</th><td>["Immunity to the Swallowed debuff. You can still take damage from being consumed, but no other negative effects.","Double CON modifier for health bars for one combat once per day"]</td></tr><tr><th>zealot</th><td>["Rank 10 in Omen of Devastation spell. If already rank 10, then gain +2","Double CON modifier for health bars for 4 hours once per day.","Once per day gain a bite attack that deals [CON mod]d6 +str damage and applies Woozy and Blood Trail to target."]</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/deities/azathoth">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1643
+    category: deities
+    slug: azathoth
+    url: https://pointmongo.com/browse/deities/azathoth
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-14T14:56:06.0196618Z'
+    needsRestat: false
+    missingFields: []

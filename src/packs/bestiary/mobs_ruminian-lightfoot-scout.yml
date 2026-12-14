@@ -1,0 +1,92 @@
+_id: 8cQcCn0ohnogxx1g
+_key: '!actors!8cQcCn0ohnogxx1g'
+name: Ruminian Lightfoot Scout
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Quick deer-folk scouts with bows who call for reinforcements.</em></p><p>Ruminian Lightfoot Scouts patrol the territory of the Ruminian Settlements. You really made me say it. It''s in the name! These Deer-folk move quickly and can call for help. Their Bows and arrows aren''t really special, but they can be nasty in large numbers. Don''t let them call for reinforcements or you''ll be overwhelmed!</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/mobs/ruminian-lightfoot-scout">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 1
+  size: Medium (4)
+  creatureType: Beastfolk
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 1
+    max: 1
+  dr: 1
+  stats:
+    str:
+      value: 1
+    dex:
+      value: 3
+    con:
+      value: 1
+    int:
+      value: 2
+    cha:
+      value: 1
+items:
+  - _id: 3TrV6P5CPcYQO6rX
+    _key: '!actors.items!8cQcCn0ohnogxx1g.3TrV6P5CPcYQO6rX'
+    name: bow
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6
+      damageType: piercing
+      range: 30ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: Fx2ByyPzTzQkpbZj
+    _key: '!actors.items!8cQcCn0ohnogxx1g.Fx2ByyPzTzQkpbZj'
+    name: Call to Arms
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 100ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Calls allies in range to help or flee</p>
+  - _id: u2pZT6btdfhjMVLt
+    _key: '!actors.items!8cQcCn0ohnogxx1g.u2pZT6btdfhjMVLt'
+    name: knife
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d4
+      damageType: slashing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: Ruminian Lightfoot Scout
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1637
+    category: mobs
+    slug: ruminian-lightfoot-scout
+    url: https://pointmongo.com/browse/mobs/ruminian-lightfoot-scout
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9870285Z'
+    needsRestat: false
+    missingFields: []

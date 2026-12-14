@@ -1,0 +1,23 @@
+_id: fTTqEuPo7dTec7gy
+_key: '!journal!fTTqEuPo7dTec7gy'
+name: Rope Snare
+folder: i4V5JDum8ZGrgq0L
+pages:
+  - _id: pH04bdm6FUtryf34
+    _key: '!journal.pages!fTTqEuPo7dTec7gy.pH04bdm6FUtryf34'
+    name: Rope Snare
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A rope snare that hoists its victim into the air.</em></p><p>Hoists creature up in the air, dangling by a rope.</p><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/traps/rope-snare">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1646
+    category: traps
+    slug: rope-snare
+    url: https://pointmongo.com/browse/traps/rope-snare
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:06.0272172Z'
+    needsRestat: false
+    missingFields: []

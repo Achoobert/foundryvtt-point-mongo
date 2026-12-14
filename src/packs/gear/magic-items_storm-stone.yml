@@ -1,0 +1,21 @@
+_id: j1jVPkCJVSRmZZjK
+_key: '!items!j1jVPkCJVSRmZZjK'
+name: Storm stone
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> slot, item type</p><p><em>A crystal pyramid holding a living thunderstorm that casts a random storm spell for free.</em></p><p>This palm sized crystal pyramid has a living thunderstorm trapped within.  Swirling clouds and flashes of lightning can be seen through its translucent sides.  Origins unknown.</p><p>Roll a D4 to cast a spell at no mana cost.  This living storm gains ranks in these spells just as a crawler would and this progression should be tracked separately from the crawler’s progress in these spells.</p><p>1. Nothing, gem can not be used again for 1 hour</p><p>2. Confusing fog</p><p>3. Shock treatment</p><p>4. Lightning Bolt, gem can not be used again for 1 hour</p><table><tbody><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Roll a D4 to cast a spell at no mana cost.  This living storm gains ranks in these spells just as a crawler would and this progression should be tracked separately from the crawler’s progress in these spells.</li><li>1. Nothing, gem can not be used again for 1 hour</li><li>2. Confusing fog</li><li>3. Shock treatment</li><li>4. Lightning Bolt, gem can not be used again for 1 hour</li></ul><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/magic-items/storm-stone">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1629
+    category: magic-items
+    slug: storm-stone
+    url: https://pointmongo.com/browse/magic-items/storm-stone
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.8432151Z'
+    needsRestat: false
+    missingFields:
+      - slot
+      - item type

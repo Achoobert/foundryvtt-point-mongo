@@ -1,0 +1,19 @@
+_id: eDG1as8OZvtnGrzl
+_key: '!items!eDG1as8OZvtnGrzl'
+name: The Gamer Gauntlet
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A cracked, overhyped plastic gaming glove that can pause a living creature, or shock you instead.</em></p><p>A bulky gray plastic gauntlet covered in cracked sensors, dead LEDs, cheap wiring, and the broken dreams of a million overhyped nerds. It looks idiotic. It feels idiotic. It is, according to the AI, extremely cool.</p><p>This overpriced piece of plastic couldn''t reliably control a cartoon plumber. We''ve given it the ability to control living creatures. Rest assured, we''ve made absolutely no improvements to the underlying technology.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Cooldown</th><td>30 Minutes</td></tr><tr><th>Limitations</th><td>- The glove only functions if worn alone. If you equip matching gloves on both hands, all magical effects are lost. - If you willingly confess to something you actually did, the item becomes mundane until the next Floor.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Dexterity</li><li>+4 Aiming</li><li>Pause Button: As an Action, point the glove at a non-Boss creature within 30 feet and roll 1d6.</li><li>1: Controller Disconnected! You gain the Shocked Debuff.</li><li>2–5: Input Lag! The target gains the Shocked Debuff.</li><li>6: Game Paused! The target gains the Paralyzed Debuff.</li></ul><hr><p><em>Source: Community submission — Hossmobile. From <a href="https://pointmongo.com/browse/magic-items/the-gamer-gauntlet">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1614
+    category: magic-items
+    slug: the-gamer-gauntlet
+    url: https://pointmongo.com/browse/magic-items/the-gamer-gauntlet
+    source: Community submission — Hossmobile
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.4041314Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,22 @@
+_id: vHEaZhdjQ4TLMxk8
+_key: '!items!vHEaZhdjQ4TLMxk8'
+name: Coin of Greed
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> slot, item type, effects</p><p><em>Scrooge McDuck''s lucky coin, which sends nearby mobs into a greedy frenzy to possess it.</em></p><p>Scrooge McDuck’s favorite gold coin</p><p>Uncle Scrooge’s lucky coin can literally put dollar signs in the eyes of those who behold it.  Make an Int-opposed check on all non-Boss mobs that see the coin and is within 20 ft. Affected creatures will fight anyone for a chance to possess the coin. You will have to kill them to get it back though.</p><hr><p><em>Source: Community submission — Kedler. From <a href="https://pointmongo.com/browse/magic-items/coin-of-greed">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1628
+    category: magic-items
+    slug: coin-of-greed
+    url: https://pointmongo.com/browse/magic-items/coin-of-greed
+    source: Community submission — Kedler
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.842277Z'
+    needsRestat: false
+    missingFields:
+      - slot
+      - item type
+      - effects

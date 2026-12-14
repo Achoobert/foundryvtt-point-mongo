@@ -1,0 +1,92 @@
+_id: HFZcyyMMFZpNhzWp
+_key: '!actors!HFZcyyMMFZpNhzWp'
+name: Least Sheol Cock
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A heavily diluted descendant of the Sheol Cock that still spits fire and crows loud enough to hurt.</em></p><p>When the Sheol Cock procreates with poultry from other layers of the dungeon the hens become Fiendish Fowl. The male offspring, after a dilution or two of their bloodline, become Lesser Sheol Cocks. These are less dangerous than their forebears but still enough to kill a crawler outright.</p><p>The Least Sheol Cock has a heavily diluted bloodline. No longer the fearsome creatures born of hellfire, they are still dangerous if left unchecked. Usually they are found on farms for Fiendish Fowl on the tutorial floors, where they propagate more offspring. They are rarely seen without a flock of hens with them.</p><p>GM notes:</p><p>[Immune to fire damage]</p><p>[May fly 30 ft once per combat]</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/mobs/least-sheol-cock">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 3
+  size: Small (2)
+  creatureType: Poultry
+  move: '30'
+  hbSlotsOverride: null
+  hb:
+    value: 3
+    max: 3
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 4
+    con:
+      value: 3
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: P31iCXUVt3ml33Jo
+    _key: '!actors.items!HFZcyyMMFZpNhzWp.P31iCXUVt3ml33Jo'
+    name: Peck
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d4 +2
+      damageType: piercing
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: t0cHMPX1fP14K56n
+    _key: '!actors.items!HFZcyyMMFZpNhzWp.t0cHMPX1fP14K56n'
+    name: Burning Bawk
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6+3
+      damageType: fire
+      range: 15 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Fires a line of flame from its mouth damaging the first creature hit. On major fail on their evade checks they are Burned</p>
+  - _id: l06bXgkpJjg8MijF
+    _key: '!actors.items!HFZcyyMMFZpNhzWp.l06bXgkpJjg8MijF'
+    name: Cock-a-doodle Don't
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d4 +3
+      damageType: ''
+      range: 10 ft radius
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Sonic damage. Crows into the air, damaging all things within 10 ft.</p>
+prototypeToken:
+  name: Least Sheol Cock
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1621
+    category: mobs
+    slug: least-sheol-cock
+    url: https://pointmongo.com/browse/mobs/least-sheol-cock
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.5198285Z'
+    needsRestat: false
+    missingFields: []

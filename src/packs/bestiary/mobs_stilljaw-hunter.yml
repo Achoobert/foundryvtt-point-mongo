@@ -1,0 +1,92 @@
+_id: dWncvsJoEXkJ0q37
+_key: '!actors!dWncvsJoEXkJ0q37'
+name: Stilljaw Hunter
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>Crocodile-folk who sling whatever they can find with their tails, mostly bottles.</em></p><p>The hunter classification of Stilljaws. These fine leathery folk don''t muck about in the... er... muck.. like their silt-covered brethren. Nay Nay! Instead, they employ slings attached to their tails and launch nearby projectiles! Whatever they can find, really. Stones, Bottles, Logs, Bottles, Bones, Bottles... you get it. I don''t need to explain this to you.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/mobs/stilljaw-hunter">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 3
+  size: Medium (4)
+  creatureType: ''
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 3
+    max: 3
+  dr: 1
+  stats:
+    str:
+      value: 4
+    dex:
+      value: 5
+    con:
+      value: 3
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: NOxRzfGl8cYTw8fs
+    _key: '!actors.items!dWncvsJoEXkJ0q37.NOxRzfGl8cYTw8fs'
+    name: Tail Sling
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6
+      damageType: bludgeoning
+      range: 30ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: GER0rJIjzmcL9Gup
+    _key: '!actors.items!dWncvsJoEXkJ0q37.GER0rJIjzmcL9Gup'
+    name: Bola
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 30ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On a failed evade, Ensnare target (Restrained)</p>
+  - _id: KPqHAigpZKi34ST1
+    _key: '!actors.items!dWncvsJoEXkJ0q37.KPqHAigpZKi34ST1'
+    name: Unarmed (claw or jaw)
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d4
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: Stilljaw Hunter
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1639
+    category: mobs
+    slug: stilljaw-hunter
+    url: https://pointmongo.com/browse/mobs/stilljaw-hunter
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:05.9889319Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: Xsm0k2Szl4GwWYdt
+_key: '!items!Xsm0k2Szl4GwWYdt'
+name: Yellow Cleaning Gloves
+type: item
+img: https://pointmongo.com/img/entries/magic-items-yellow-cleaning-gloves.jpg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>The classic canary-yellow cleaning gloves, now with acid resistance and a free Laundry Day spell.</em></p><p>These latex bad boys have been a classic for decades, and there''s a reason. You can''t improve perfection. That, plus that super hot cartoon mom from the 90s who wears these canary yellow mittens everywhere.</p><p><em>Photo: SHVETS production / Pexels</em></p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Cooldown</th><td>30 hours</td></tr><tr><th>Limitations</th><td>comes with a bottle of spray cleaner and a sponge.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Constitution</li><li>Resistance to Acid damage</li><li>You may cast Laundry day (Level 5) without using mana points.</li></ul><hr><p><em>Source: Community submission — Sweet Peter. From <a href="https://pointmongo.com/browse/magic-items/yellow-cleaning-gloves">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1608
+    category: magic-items
+    slug: yellow-cleaning-gloves
+    url: https://pointmongo.com/browse/magic-items/yellow-cleaning-gloves
+    source: Community submission — Sweet Peter
+    tags: []
+    updatedAt: '2026-12-13T19:43:49.3404194Z'
+    needsRestat: false
+    missingFields: []

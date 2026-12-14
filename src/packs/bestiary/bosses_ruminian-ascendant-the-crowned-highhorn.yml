@@ -1,0 +1,92 @@
+_id: quNqt4p9cfw6pASS
+_key: '!actors!quNqt4p9cfw6pASS'
+name: 'Ruminian Ascendant: The Crowned Highhorn'
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A deer-folk king with a crown, spiked antlers and poisonous nature magic.</em></p><p>This is what happens when a plant-eating cud-chewer gets ideas. Somehow they''ve managed to attain a measure of power, and now it''s your problem. Big boy fancies himself a king! Even has a crown and everything! You gonna sit there and take that? Watch out for his spiked antlers and nature magics or you''ll be both bleeding out and poisoned to death! Why choose one when you can have both? Goooood luuuuuck!!</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: the Point Mongo community. From <a href="https://pointmongo.com/browse/bosses/ruminian-ascendant-the-crowned-highhorn">Point Mongo</a>.</em></p>'
+  mobTier: borough
+  level: 4
+  size: Large (5)
+  creatureType: Beastfolk
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 16
+    max: 16
+  dr: 1
+  stats:
+    str:
+      value: 11
+    dex:
+      value: 7
+    con:
+      value: 8
+    int:
+      value: 9
+    cha:
+      value: 6
+items:
+  - _id: LU4nWfCtTiyPip7F
+    _key: '!actors.items!quNqt4p9cfw6pASS.LU4nWfCtTiyPip7F'
+    name: Crown Pound
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d6
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: XJk3oEqa0NsubJ5G
+    _key: '!actors.items!quNqt4p9cfw6pASS.XJk3oEqa0NsubJ5G'
+    name: Horny Thorny
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d4
+      damageType: piercing
+      range: 30ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>halves movement speed in the 20ft x 20ft area, creatures caught in the area take damage immediately and each turn they end in it.</p>
+  - _id: UNXnXiJMV0r234DQ
+    _key: '!actors.items!quNqt4p9cfw6pASS.UNXnXiJMV0r234DQ'
+    name: Poison Shot
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d6
+      damageType: poison
+      range: 15ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>on a Failed Evade, poisoned condition.</p>
+prototypeToken:
+  name: 'Ruminian Ascendant: The Crowned Highhorn'
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1642
+    category: bosses
+    slug: ruminian-ascendant-the-crowned-highhorn
+    url: https://pointmongo.com/browse/bosses/ruminian-ascendant-the-crowned-highhorn
+    source: ''
+    tags: []
+    updatedAt: '2026-12-14T14:56:06.009825Z'
+    needsRestat: false
+    missingFields: []
