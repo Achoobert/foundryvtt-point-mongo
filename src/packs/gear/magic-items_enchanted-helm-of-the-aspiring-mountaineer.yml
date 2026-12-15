@@ -1,0 +1,19 @@
+_id: SGNd7XlaXo9xMY0b
+_key: '!items!SGNd7XlaXo9xMY0b'
+name: Enchanted Helm of The Aspiring Mountaineer
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A fur-rimmed climbing helm, for a dungeon that only goes down.</em></p><p>This steel banded leather helm is rimmed with thick fur for padding and warmth.  It is a Gold tier enchanted item.  When equipped it bestows the following benefits: +2 Damage Resistance, +2 Climbing Skill.  With this helm resting firmly on noggin, you look prepared to depart base camp.  Too bad the goal of the World Dungeon is to descend 18 floors to find the exit...who knows, maybe you''ll find some peaks to summit on your way down.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Climbing Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-aspiring-mountaineer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1657
+    category: magic-items
+    slug: enchanted-helm-of-the-aspiring-mountaineer
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-aspiring-mountaineer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1811716Z'
+    needsRestat: false
+    missingFields: []

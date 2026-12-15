@@ -1,0 +1,19 @@
+_id: ILWD6K0PMq3cYKlg
+_key: '!items!ILWD6K0PMq3cYKlg'
+name: Enchanted Grippy Gloves of the Swole Sentinel
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Sweat-cured lifting gloves that send every thrown shuriken back to your palm like a dumbbell to the rack.</em></p><p>Cracked leather palms, a velcro strap that has been ripped open ten thousand times, and a smell you will never wash out. Whoever wore these before you never dropped a rep, and the gloves still refuse to let go of what you lift. Throw a Shuriken and it finds its way back to your palm like a dumbbell to the rack. When things get heavy, you''ll make it look like a warm-up set.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Cooldown</th><td>2 hours</td></tr><tr><th>Charges</th><td>3 uses per day</td></tr><tr><th>Limitations</th><td>Usable only by crawlers with Shuriken at Rank 5 or higher</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Dexterity</li><li>+3 Shuriken Skill</li><li>Shield Spell Rank 10</li><li>Thrown shuriken return to the gloves without needing to be physically retrieved</li></ul><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/magic-items/enchanted-grippy-gloves-of-the-swole-sentinel">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1651
+    category: magic-items
+    slug: enchanted-grippy-gloves-of-the-swole-sentinel
+    url: https://pointmongo.com/browse/magic-items/enchanted-grippy-gloves-of-the-swole-sentinel
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1740804Z'
+    needsRestat: false
+    missingFields: []

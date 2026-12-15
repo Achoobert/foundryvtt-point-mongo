@@ -1,0 +1,19 @@
+_id: 9edWB5clLw0vIvoD
+_key: '!items!9edWB5clLw0vIvoD'
+name: Helm of Undead Repellant
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A riveted helm with a free Turn Undead, for would-be Clerics or parties that don''t have one.</em></p><p>This riveted steel helm is a Silver tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance, Turn Undead Spell at Rank 1, with no mana cost on a two hour cooldown.  This helm is a ideal piece of equipment for either a low level crawler who wants to focus on a Cleric build, or a party of Crawlers that is lacking a Cleric, but finds themselves having to deal with hordes of undead in the World Dungeon.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Turn Undead Spell at Rank 1, no Mana cost, 2 hour cooldown</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-undead-repellant">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1668
+    category: magic-items
+    slug: helm-of-undead-repellant
+    url: https://pointmongo.com/browse/magic-items/helm-of-undead-repellant
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1917763Z'
+    needsRestat: false
+    missingFields: []

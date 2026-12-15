@@ -1,0 +1,19 @@
+_id: c1bWFlGCYlfYUDFA
+_key: '!items!c1bWFlGCYlfYUDFA'
+name: Helm of Protective Shell
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A starter helm with a free Protective Shell every two hours, to help get you through the tutorial floors.</em></p><p>This steel banded helm is a Silver tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance, Protective Shell Spell at Rank 1, with no mana cost on a 2 hour cool down.  This magical helm is a very useful piece of gear for a low level Crawler, and while it certainly can not guarantee your safe passage to the next floor, it just might be able to give you a leg up on the tutorial floors of the World Dungeon.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Protective Shell Spell at Rank 1, no Mana cost, 2 hour cooldown</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-protective-shell">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1666
+    category: magic-items
+    slug: helm-of-protective-shell
+    url: https://pointmongo.com/browse/magic-items/helm-of-protective-shell
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1899794Z'
+    needsRestat: false
+    missingFields: []

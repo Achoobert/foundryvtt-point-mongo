@@ -1,0 +1,19 @@
+_id: qGkrk3OgTx9SRJ9g
+_key: '!items!qGkrk3OgTx9SRJ9g'
+name: Enchanted Leather Helmet of the Foot Soldier
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A big leather boot worn upside down on your head, so your headbutts use Foot Soldier.</em></p><p>At first glance this just looks like a large leather boot meant to be worn upside down on your head and secured about your chin with its laces. In reality, it is an ENCHANTED large leather boot meant to be worn upside down on your head and secured about your chin with its laces.</p><p>So you don''t just look stupid. You also get some cool benefits from looking stupid. Though everyone else is probably just gonna think you''re an idiot.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helmet</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Foot Soldier skill</li><li>Heads Count As Feet in (European) Football benefit - apply Foot Soldier instead of Noggin Knocker to attacks with your head.</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/enchanted-leather-helmet-of-the-foot-soldier">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1676
+    category: magic-items
+    slug: enchanted-leather-helmet-of-the-foot-soldier
+    url: https://pointmongo.com/browse/magic-items/enchanted-leather-helmet-of-the-foot-soldier
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1991029Z'
+    needsRestat: false
+    missingFields: []

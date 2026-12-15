@@ -1,0 +1,19 @@
+_id: 2ktlbr8yNP3SFDbZ
+_key: '!items!2ktlbr8yNP3SFDbZ'
+name: Enchanted Helm of Instant Improvement
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A shining helm whose percentage boosts to Intelligence, Dexterity and Strength grow as you do.</em></p><p>This shining steel helm is a Platinum Tier enchanted item.  When equipped it bestows the following benefits: +5% Intelligence, +5% Dexterity, +5% Strength.  The stat boosts associated with this item will only improve as a Crawler gains stat increases and levels up.  Better hope you stay alive long enough to put them to good use buttercup.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Intelligence</li><li>+5% Dexterity</li><li>+5% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-instant-improvement">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1685
+    category: magic-items
+    slug: enchanted-helm-of-instant-improvement
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-instant-improvement
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.2073139Z'
+    needsRestat: false
+    missingFields: []

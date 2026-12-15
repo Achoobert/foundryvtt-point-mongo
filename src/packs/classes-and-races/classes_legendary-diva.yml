@@ -1,0 +1,23 @@
+_id: HJDmAFittMpl0XCs
+_key: '!items!HJDmAFittMpl0XCs'
+name: Legendary Diva
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>Donut''s level 6 Bard class: Charisma-powered health, a Standing Ovation for the party, and a proposed half-Mana rule for Bard spells.</em></p><p>Donut chose this class at level 6.  Since there are currently no rules for non-mana casting for bards that are performing/singing/whatever, I recommend the following.</p><p>Crawlers with the bard class may cast Spells with the Favored: Bard descriptor at half mana, rounding up.  On an Amazing Success or higher, the spell is cast for free.  Note that the crawler must have at least one mana to attempt to cast spells in this manner.  If the crawler does not have enough mana to cast the spell, their mana is set to 0 and the spell fails.</p><table><tbody><tr><th>Prerequisites</th><td>This class is only available to crawlers who have Rank 5+ in the Performance skill.</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Charisma</li><li>+2 Intelligence</li><li>-2 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Performance Skill</li><li>+2 Earworm Spell</li><li>+2 Hot Stuff Aura</li></ul><p><strong>Benefits</strong></p><ul><li>May swap CON Mod for CHA Mod for determining Health Bar <em>(major)</em></li><li>Standing Ovation.  Once per day for one scene, grant your party double their DEX Mod. <em>(major)</em></li><li>Resistance to Sonic Damage <em>(moderate)</em></li><li>25% discount at all stores <em>(minor)</em></li><li>Patron Benefit <em>(moderate)</em></li><li>Performance can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Legendary Divas may not use melee weapons other than daggers. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Lucky Larry. From <a href="https://pointmongo.com/browse/classes/legendary-diva">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+  prerequisites: This class is only available to crawlers who have Rank 5+ in the Performance skill.
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1648
+    category: classes
+    slug: legendary-diva
+    url: https://pointmongo.com/browse/classes/legendary-diva
+    source: Community submission — Lucky Larry
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.0703118Z'
+    needsRestat: false
+    missingFields: []

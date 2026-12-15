@@ -1,0 +1,19 @@
+_id: pBJUHL7HPr1hhvWc
+_key: '!items!pBJUHL7HPr1hhvWc'
+name: Enchanted Helm of Perceptive Durability
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A helm for crawlers who can''t mind their own business: sharper Perception and a sturdier Constitution.</em></p><p>This steel helm is a Platinum tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Resistance, +3 Perception Skill, +5% Constitution.  Providing heightened perception and a rugged Constitution bonus, this enchanted helm was crafted for the Crawler that doesn''t know how to mind their own business.  Maybe that''s you...maybe not.  Time will tell.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Constitution</li><li>+3 Perception Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-perceptive-durability">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1677
+    category: magic-items
+    slug: enchanted-helm-of-perceptive-durability
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-perceptive-durability
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1999949Z'
+    needsRestat: false
+    missingFields: []

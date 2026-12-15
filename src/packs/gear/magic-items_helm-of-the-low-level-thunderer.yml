@@ -1,0 +1,19 @@
+_id: DP6ID8VTlvozwXNX
+_key: '!items!DP6ID8VTlvozwXNX'
+name: Helm of the Low Level Thunderer
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A winged helm with a free Thunderlash, so you can at least look like a certain comic-book thunder god.</em></p><p>This steel helm is accented by a pair of steel wings that sprout from either side, resembling the battle armor of a certain Norse god who was renowned for his love of hammers.  It is a Silver tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, Thunderlash Spell at Rank 1 with no Mana cost, on a 2 hour cooldown.  While this helm offers only a portion of the abilities of that marvelous thunder god of comic book fame, it will certainly help a crawler look the part.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Thunderlash Spell at Rank 1, no Mana cost, 2 hour cooldown</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-the-low-level-thunderer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1675
+    category: magic-items
+    slug: helm-of-the-low-level-thunderer
+    url: https://pointmongo.com/browse/magic-items/helm-of-the-low-level-thunderer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1981772Z'
+    needsRestat: false
+    missingFields: []

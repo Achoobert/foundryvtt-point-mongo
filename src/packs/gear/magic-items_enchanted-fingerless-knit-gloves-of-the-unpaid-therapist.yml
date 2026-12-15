@@ -1,0 +1,19 @@
+_id: mx7y8Wq4ySQNOwB0
+_key: '!items!mx7y8Wq4ySQNOwB0'
+name: Enchanted Fingerless Knit Gloves of the Unpaid Therapist
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Damp, pilled knit gloves for a necromancer archer: cast a spell, and the next arrow flies with Advantage.</em></p><p>Knit from the frayed sleeves of every friend who ever asked, "Can I just vent for a sec?", these gloves are soft, a little pilled, and somehow, oddly, always slightly damp. The fingertips are missing so you can draw a bow and text back "That''s so valid!" between shots. Every soul you take feels like one more person who finally got heard. You never send an invoice. You just collect.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Damage type</th><td>Necrotic</td></tr><tr><th>Cooldown</th><td>2 hours</td></tr><tr><th>Limitations</th><td>Usable by necromancers only</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Intelligence</li><li>+4 Bow Skill</li><li>Soul Collector Spell Rank 10</li><li>After you cast a Spell, your next Bow Attack this turn has Advantage.</li></ul><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/magic-items/enchanted-fingerless-knit-gloves-of-the-unpaid-therapist">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1653
+    category: magic-items
+    slug: enchanted-fingerless-knit-gloves-of-the-unpaid-therapist
+    url: https://pointmongo.com/browse/magic-items/enchanted-fingerless-knit-gloves-of-the-unpaid-therapist
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1772509Z'
+    needsRestat: false
+    missingFields: []

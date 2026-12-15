@@ -1,0 +1,19 @@
+_id: LpDtg850OVPgBqAT
+_key: '!items!LpDtg850OVPgBqAT'
+name: Enchanted Helm of Enhanced Crossbow Proficiency
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A nose-guarded helm that makes you better with a crossbow, and better looking while you use it.</em></p><p>This steel helm features a noseguard that offers minimal actual added protection.  The helm is also a Platinum tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Reduction, + 4 Crossbow Skill, +5% Charisma, +5% Dexterity.  This helm will improve your ability with crossbows, and help you look good while you use them.  Not a bad combination for someone trying to catch the viewer''s attention.  Let''s see how that plays out for you.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Charisma</li><li>+4 Crossbow Skill</li><li>+5% Dexterity</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-enhanced-crossbow-proficiency">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1681
+    category: magic-items
+    slug: enchanted-helm-of-enhanced-crossbow-proficiency
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-enhanced-crossbow-proficiency
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.203681Z'
+    needsRestat: false
+    missingFields: []

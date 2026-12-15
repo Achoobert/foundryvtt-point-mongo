@@ -1,0 +1,43 @@
+_id: g4ttvrhCggNV9NOm
+_key: '!items!g4ttvrhCggNV9NOm'
+name: Blood Spike
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> governing stat</p><p><em>Tear out some of your own blood and hurl it as a spike, paying in Health instead of Mana.</em></p><p>Pull some of your blood from your body and hurl it at an enemy as a projectile. This spell costs 1 health bar to cast. On major failure or worse you are Woozy.</p><table><tbody><tr><th>Base damage</th><td>1d8 + con</td></tr><tr><th>AI favor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/blood-spike">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 0
+  range: 20 ft
+  duration: ''
+  cooldown: 1 minute
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: 1d8
+    stat: con
+    damageType: piercing
+  upgrades:
+    - id: MDibmsE4woSwkuMU
+      rankThreshold: 5
+      description: <p>Increase damage to 2d8 + Con</p>
+    - id: 1d1Y8o2ZlHk6XSPA
+      rankThreshold: 10
+      description: <p>Increase damage to 3d8+con. You may spend additional health bars to add 1 additional die per bar spent.</p>
+    - id: rE0sPHE4f1YVAapv
+      rankThreshold: 15
+      description: <p>Base damage is 4d8+con. No longer makes you Woozy. Critical hits grant target [con] stacks of Blood Trail.</p>
+flags:
+  point-mongo:
+    id: 1650
+    category: spells
+    slug: blood-spike
+    url: https://pointmongo.com/browse/spells/blood-spike
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.168799Z'
+    needsRestat: false
+    missingFields:
+      - governing stat

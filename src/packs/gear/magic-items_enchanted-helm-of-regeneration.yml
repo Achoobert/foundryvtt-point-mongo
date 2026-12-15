@@ -1,0 +1,19 @@
+_id: FtqFHRqxl2aY0YOQ
+_key: '!items!FtqFHRqxl2aY0YOQ'
+name: Enchanted Helm of Regeneration
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A banded helm that heals grievous injuries faster, though dead is still dead.</em></p><p>This leather banded steel helm is a Gold tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Resistance, + 2 Regeneration Skill.  With this item equipped, you will heal grievous injuries much faster than you could before the collapse.  But be warned, dead is dead.  This helm can''t help you if you shuffle off this mortal coil.  Just keep that in mind the next time to charge blindly into battle.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Regeneration Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-regeneration">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1663
+    category: magic-items
+    slug: enchanted-helm-of-regeneration
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-regeneration
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1870918Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: xhOswevAI0SaiqMs
+_key: '!items!xhOswevAI0SaiqMs'
+name: Enchanted Helm of the Belligerent Backwoodsman
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An open-faced helm for a woodsman who spent all that time alone working on comebacks: Taunt and Axe in one.</em></p><p>This steel open faced helm is a Gold Tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +3 Taunt Skill, +2 Axe Skill.  While woodsmen are typically solitary individuals, all that time in isolation gives them plenty of time to think up taunts and comebacks for their next social interactions.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Taunt Skill</li><li>+2 Axe Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-belligerent-backwoodsman">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1655
+    category: magic-items
+    slug: enchanted-helm-of-the-belligerent-backwoodsman
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-belligerent-backwoodsman
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1792835Z'
+    needsRestat: false
+    missingFields: []

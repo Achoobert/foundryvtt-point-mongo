@@ -1,0 +1,19 @@
+_id: bkdVBEShOjS56Gba
+_key: '!items!bkdVBEShOjS56Gba'
+name: Enchanted Helm of Nordic Negotiation
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A fur-lined helm left over from a Nordic Merchant class, good for haggling and for shrugging off the cold.</em></p><p>This fur-lined and trimmed steel helm is a Platinum tier enchanted item.  When equipped it bestows the following benefits: +2 Damage Resistance, +4 Negotiation Skill, Resistance to Ice Damage.  While this item was originally crafted for a Nordic Merchant class in a previous season, it seems to have found its way into your hands now.   You just never know when the skills it bestows will come in handy.  Likely best to just keep it equipped at all times, just in case.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Ice damage</li><li>+4 Negotiation Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-nordic-negotiation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1680
+    category: magic-items
+    slug: enchanted-helm-of-nordic-negotiation
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-nordic-negotiation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.2027429Z'
+    needsRestat: false
+    missingFields: []

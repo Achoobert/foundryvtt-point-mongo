@@ -1,0 +1,23 @@
+_id: 5Na44YQJTKGuf31I
+_key: '!items!5Na44YQJTKGuf31I'
+name: Quarterback
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class for every armchair QB: big throws, a scramble step out of melee, and a party to lead on 4th and long.</em></p><p>Chances are you weren''t all that attractive or athletic in high school. Chances are you didn''t get laid until your twenties at the earliest and even then it was disappointing,  at least for her. Chances are you''ve spent more time analyzing the prowess of grown men throwing balls like you could do a better job than you''ve ever spent on the gridiron.</p><p>Now it''s time to man up.</p><p>Quarterbacks held a tenuously mythical status in The Greatest Country on God''s Green Earth. Lauded for their victories. Hated for their failures. Idolized and forgotten in turn. But whether they were teenaged heartthrobs popping a cherry under the bleachers or middle aged men trying in vain to overcome time to eke out another multimillion dollar contract, they got the same treatment.</p><p>Our take is something similar.</p><p>Lead your party. Read the field of battle. Go for it on 4th and long. The Dungeon doesn''t remember the meek.</p><table><tbody><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+3 dexterity</li><li>+3 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 throwing skill</li><li>+3 leadership skill</li><li>+2 running skill</li></ul><p><strong>Benefits</strong></p><ul><li>scramble - once per combat when you successfully evade a melee attack you may move 10 ft <em>(moderate)</em></li><li>Hail Mary - [str mod] times per day you may double your throwing distance <em>(major)</em></li><li>Manager benefit <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>when you have a major or long-term injury you lose access to class benefits except your manager. <em>(1 pt)</em></li><li>you have to spend at least one hour a day training (grinding counts) or suffer -2 to all strength, dexterity,  and constitution checks until you meet this requirement <em>(1 pt)</em></li><li>you cannot level up noggin knocker or skullcracker skills <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/quarterback">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1647
+    category: classes
+    slug: quarterback
+    url: https://pointmongo.com/browse/classes/quarterback
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.0100963Z'
+    needsRestat: false
+    missingFields: []

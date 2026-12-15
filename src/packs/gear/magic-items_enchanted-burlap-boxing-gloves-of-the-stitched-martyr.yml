@@ -1,0 +1,19 @@
+_id: Mdv3obkNT8SbHN3T
+_key: '!items!Mdv3obkNT8SbHN3T'
+name: Enchanted Burlap Boxing Gloves of the Stitched Martyr
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Burlap boxing gloves stuffed with teddy-bear guts that glow with holy light, and land a double-damage TKO when you swing for it.</em></p><p>Two lumpy sacks of coarse burlap, sewn shut with red twine, and stuffed with the cotton guts of a hundred well-loved teddy bears. Built to take a hit, and you volunteered. Call on them and the stuffing glows, bursting holy light from your righteous knuckles. Just know, nobody remembers who took the most hits, only who landed the last one.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Gloves</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Cooldown</th><td>2 hours (Holy Aura)</td></tr><tr><th>Charges</th><td>3 charges per day</td></tr><tr><th>Limitations</th><td>Usable by paladins only</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Strength</li><li>+3 Unarmed Combat Skill</li><li>Holy Aura Spell Rank 10</li><li>TKO: Spend a charge, make one Hand-to-Hand Attack with Disadvantage. On a hit, it deals double damage.</li></ul><hr><p><em>Source: Community submission — TriHard518 (Crawler #725655). From <a href="https://pointmongo.com/browse/magic-items/enchanted-burlap-boxing-gloves-of-the-stitched-martyr">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1652
+    category: magic-items
+    slug: enchanted-burlap-boxing-gloves-of-the-stitched-martyr
+    url: https://pointmongo.com/browse/magic-items/enchanted-burlap-boxing-gloves-of-the-stitched-martyr
+    source: 'Community submission — TriHard518 (Crawler #725655)'
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1751939Z'
+    needsRestat: false
+    missingFields: []

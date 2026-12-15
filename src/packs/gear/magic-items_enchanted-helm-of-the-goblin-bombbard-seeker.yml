@@ -1,0 +1,19 @@
+_id: QaGWayRl1miDFTvb
+_key: '!items!QaGWayRl1miDFTvb'
+name: Enchanted Helm of the Goblin Bombbard Seeker
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A copper cooking pot worn as a helm, with a fraction of a Goblin Bomb Bard''s skills and all of its fashion sense.</em></p><p>This small copper cooking pot is intended to be worn as a helm.  It comes complete with a chin strap handle to keep it secure.  It is also a Platinum tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +4 Goblin Explosives Skill, +4 Find Crawler, Damage Resistance to Acid Damage.  This enchanted item conveys a fraction of the abilities of a Goblin Bomb Bard, while also attempting to bestow their keen fashion sense.  Just be ready for the odd looks when your fellow crawlers spot you wearing this "helm" out and about in the World Dungeon.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Goblin Explosives Skill</li><li>Resistance to Acid damage</li><li>+4 Find Crawler Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-goblin-bombbard-seeker">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1679
+    category: magic-items
+    slug: enchanted-helm-of-the-goblin-bombbard-seeker
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-goblin-bombbard-seeker
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.201803Z'
+    needsRestat: false
+    missingFields: []

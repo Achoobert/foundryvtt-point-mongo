@@ -1,0 +1,19 @@
+_id: G5Rw5lNIL4kq91Ug
+_key: '!items!G5Rw5lNIL4kq91Ug'
+name: Enchanted Helm of Shadow Skulking
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A dark leather helm for rogues, and for yellow-bellied cowards who need to hide from a threat.</em></p><p>This dark leather, steel reinforced helm is a Gold tier enchanted item.  When equipped it bestows the following benefits:  +2 Damage Resistance, +2 Hide in Shadows Skill.  Ideal for a rogue build, or anyone that needs to hide from a threat, this helm is the perfect piece of gear for a yellow-bellied coward like you.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Hide in Shadows Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-shadow-skulking">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1662
+    category: magic-items
+    slug: enchanted-helm-of-shadow-skulking
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-shadow-skulking
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1860954Z'
+    needsRestat: false
+    missingFields: []

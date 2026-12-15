@@ -1,0 +1,41 @@
+_id: Ylh9vUb7pdiUipef
+_key: '!items!Ylh9vUb7pdiUipef'
+name: Distraction
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Make a scene that pulls enemy attacks off an ally and onto you, if the ally can slip into the shadows in time.</em></p><p>Interrupt -</p><p>Create some kind of attention attracting scene to draw the focus of mobs within 60'' to yourself rather than an ally.</p><p>Make an Int-Opposed Skill</p><p>Check. On success, one ally of your choosing can make a hide-in-shadows attempt to avoid being targeted by attacks this round, those attacks shift to you.</p><p>(this is based on Taunt - it affects more attacks by default than taunt, but it also requires the protected ally succeed in a hide-in-shadows roll, in addition to the successful taunt roll, or it becomes a wasted action)</p><p>An additional ally can be affected with each level of success.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — Seacore. From <a href="https://pointmongo.com/browse/skills/distraction">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 60 feet
+  cooldown: ''
+  limitations: Requires an enemy with senses relevant to the senses engaged in the distraction
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: upua3GiQeJykZqTL
+      rankThreshold: 5
+      description: <p>You may make a free Evade Check against each Attack redirected to you (roll separately vs. each Attack as usual). Then you may still spend an Action to Evade other Attacks and reroll any Fails from your free Evades.</p>
+    - id: 7uS2wsnkuLrK8IgU
+      rankThreshold: 10
+      description: <p>Your ally's Hide in shadow checks are made with advantage</p>
+    - id: 3MrXv6qnNeEC83br
+      rankThreshold: 15
+      description: <p>Your free Evade Checks against redirected attacks are made with Advantage.</p>
+flags:
+  point-mongo:
+    id: 1687
+    category: skills
+    slug: distraction
+    url: https://pointmongo.com/browse/skills/distraction
+    source: Community submission — Seacore
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.2787527Z'
+    needsRestat: false
+    missingFields: []

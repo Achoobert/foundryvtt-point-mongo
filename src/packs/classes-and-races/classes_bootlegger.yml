@@ -1,0 +1,24 @@
+_id: LbK9qZrLYab5XpIF
+_key: '!items!LbK9qZrLYab5XpIF'
+name: Bootlegger
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue/Arcanist class that brews potent hooch and potions with ease, and knows when to get out of Dodge.</em></p><p>When people think bootleggers they think prohibition. Which is correct, but it''s a tradition that has existed across human cultures. Wherever there have been governments looking to control the production and or sale of alcohol, there have been enterprising sorts looking to circumvent the usual channels to get high-test hooch to the thirsty masses.</p><p>Dungeons are no different. But here we are free of the Syndicate''s grubby fingers*. You are free to manufacture and distribute whatever you want with minimal consequence. So why would you want to be a bootlegger?</p><p>Let me answer that with another question. Wouldn''t it be awesome to craft powerful potables with ease? Sure there may be unintended (intended?) side effects, but you also have a knack for getting out of Dodge when things get dicey.</p><p>*The Syndicate has its fingers in everything here. They''re definitely taking a cut of the money you make on the unique shit you craft.</p><p><strong>Stat bonuses</strong></p><ul><li>+5 dexterity</li><li>+2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 driving skill</li><li>+2 alchemy skill</li><li>+2 escape plan skill</li><li>+2 infusion skill</li></ul><p><strong>Benefits</strong></p><ul><li>access to Desperado Club <em>(minor)</em></li><li>bonus gold for selling your crafted alcohols/potions <em>(minor)</em></li><li>immune to shit-faced debuff <em>(major)</em></li><li>advantage to crafting checks to create potions/alcohols <em>(moderate)</em></li><li>reduce dc of alchemy and infusion checks at upgraded alchemy tables by -1 <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>all crafted potions require the drinker to check constitution vs 10+floor. On failure they become shit-faced <em>(1 pt)</em></li><li>no access to club vanquisher <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/bootlegger">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+    - Arcanist
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1649
+    category: classes
+    slug: bootlegger
+    url: https://pointmongo.com/browse/classes/bootlegger
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.0717012Z'
+    needsRestat: false
+    missingFields: []

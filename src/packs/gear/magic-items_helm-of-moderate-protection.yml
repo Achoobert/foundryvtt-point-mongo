@@ -1,0 +1,20 @@
+_id: XigBCVxOyvid5GT8
+_key: '!items!XigBCVxOyvid5GT8'
+name: Helm of Moderate Protection
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> effects</p><p><em>A horned helm that moderately protects you. That is all.</em></p><p>This horned steel helm is a Silver tier enchanted item.  When equipped it bestows the following benefit: +2 Damage Resistance.  This is a helm of moderate protection.  It moderately protects you from incoming damage.  That is all.  What else do you want from a silver item?  Maybe next time you''ll actually listen to my advice and do something spectacular to earn a better reward.  Or not.  Honestly, I don''t care either way.  Run along now, Daddy''s got more important things to do.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-moderate-protection">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1670
+    category: magic-items
+    slug: helm-of-moderate-protection
+    url: https://pointmongo.com/browse/magic-items/helm-of-moderate-protection
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1936139Z'
+    needsRestat: false
+    missingFields:
+      - effects

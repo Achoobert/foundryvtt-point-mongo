@@ -1,0 +1,23 @@
+_id: jaEfXX65ZYINzpCG
+_key: '!journal!jaEfXX65ZYINzpCG'
+name: Standard Dungeon Crawler
+folder: mBT13Qr2Ij2CrxNP
+pages:
+  - _id: BYEYqDJm2NGTxde5
+    _key: '!journal.pages!jaEfXX65ZYINzpCG.BYEYqDJm2NGTxde5'
+    name: Standard Dungeon Crawler
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A jumping spider that grows to the size of a large dog, climbs anything, and is unnervingly handsy with its pedipalps.</em></p><p>The Standard Dungeon Crawler is a garden variety dungeon-based arachnid. While most earth-born arachnids are predators that spin webs and lie in wait, we prefer the model of your wolf spiders and jumping spiders. Though they start life quite small, these critters are keen of eye and prone to ambush. And they grow to be the size of a large dog. They are mobile, quiet, and unnervingly handsy with their pedipalps.</p><p>They also have a climb speed equal to their move speed.</p><table><tbody><tr><th>infantSize</th><td>1</td></tr><tr><th>adultSize</th><td>4</td></tr><tr><th>role</th><td>Utility</td></tr><tr><th>origin</th><td>Either</td></tr><tr><th>abilities</th><td>["Catcher (Rank = Floor)","Jump 20ft","Heightened Senses"]</td></tr><tr><th>attacks</th><td>[{"name":"Fangs","as":"Bite","damageType":"Piercing","notes":"On critical hit deals d4+F poison and applies 1 stack of Poison"},{"name":"Web Spell","notes":"Only accessible after level 10. Level = Floor"}]</td></tr><tr><th>level15</th><td>It''s a Dungeon Crawler''s world: gain ambush and stealth skills at level = floor. The spider no longer requires light to see. Spider avoids all damage from traps on a successful save. It can also sense vibration through its feet or any webs it is in contact with.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/pets/standard-dungeon-crawler">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1688
+    category: pets
+    slug: standard-dungeon-crawler
+    url: https://pointmongo.com/browse/pets/standard-dungeon-crawler
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.2818488Z'
+    needsRestat: false
+    missingFields: []

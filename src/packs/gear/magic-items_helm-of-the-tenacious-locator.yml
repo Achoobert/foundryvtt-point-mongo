@@ -1,0 +1,19 @@
+_id: jjbBqOlpmU7kDzhQ
+_key: '!items!jjbBqOlpmU7kDzhQ'
+name: Helm of the Tenacious Locator
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A burnished helm for tracking down a missing party member, an escaped nemesis, or that crawler you forgot to fist-bump.</em></p><p>This burnished steel helm is a Silver Tier enchanted item.  When equipped it grants the following benefits: +1 Damage Resistance, +1 Find Crawler Skill.  Is a party member missing ? Did your nemesis in the World Dungeon escape your clutches?  Did you forget to fist-bump that hot Amazonian Crawler that you encountered at the Desperado Club?  This enchanted helmet is the right tool for you.  Just be careful, as once you have located your quarry, there''s no telling just how they will react to your persistent tracking.  It may not be the happy reunion you envisioned.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Find Crawler Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-the-tenacious-locator">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1667
+    category: magic-items
+    slug: helm-of-the-tenacious-locator
+    url: https://pointmongo.com/browse/magic-items/helm-of-the-tenacious-locator
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1908739Z'
+    needsRestat: false
+    missingFields: []

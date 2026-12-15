@@ -1,0 +1,19 @@
+_id: iZjYXVutiKeOEqDJ
+_key: '!items!iZjYXVutiKeOEqDJ'
+name: Helm of Unarmed Combat Proficiency
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A starter helm for crawlers who would rather settle things with bare knuckles.</em></p><p>This steel banded leather helm is a Silver tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance, +1 Unarmed Combat Skill.  Designed for Crawlers who would rather settle issues with their bare knuckles, this piece of starter level gear can offer an early leg up for low level Crawlers.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Unarmed Combat Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/helm-of-unarmed-combat-proficiency">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1672
+    category: magic-items
+    slug: helm-of-unarmed-combat-proficiency
+    url: https://pointmongo.com/browse/magic-items/helm-of-unarmed-combat-proficiency
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-15T05:25:10.1954113Z'
+    needsRestat: false
+    missingFields: []
