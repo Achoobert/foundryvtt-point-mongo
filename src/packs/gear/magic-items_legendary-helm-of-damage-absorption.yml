@@ -1,0 +1,19 @@
+_id: fDSUa85kYFf826FU
+_key: '!items!fDSUa85kYFf826FU'
+name: Legendary Helm of Damage Absorption
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A brass-edged burgonet that does one thing very well: five points of Damage Resistance.</em></p><p>This polished steel burgonet helm is edged in brass filigree.  It is also a Legendary tier enchanted item.  When equipped, this helm bestows the following benefit: +5 Damage Reduction.  This powerful enchanted armor piece offers solid protection in the World Dungeon.  It may not allow you to negate gravity, or wield thunderbolts, but it just might help keep you alive a little bit longer...which makes it a solid base for any front line crawler build.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>5</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-damage-absorption">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1734
+    category: magic-items
+    slug: legendary-helm-of-damage-absorption
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-damage-absorption
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.3708415Z'
+    needsRestat: false
+    missingFields: []

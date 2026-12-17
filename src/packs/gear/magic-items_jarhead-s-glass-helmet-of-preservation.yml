@@ -1,0 +1,19 @@
+_id: UURYvgqGLdSoBNON
+_key: '!items!UURYvgqGLdSoBNON'
+name: Jarhead's Glass Helmet of Preservation
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A glass jar for your head that keeps out every cloud and never fogs, in honor of a crawler who suffocated in his own glass armor.</em></p><p>Jarhead was an iguanoid of little consequence. His world was chosen for a crawl hundreds of cycles ago. His true name forgotten, he lives on through a legacy unlike any other. He wore glass helmets, glass armor, glass everything.</p><p>We aren''t actually sure if he was a glassblower in his previous life or if there was even a glassblowing skill before him, but he crafted a shit-ton of glass gear. This would ultimately be his downfall,  as his armor was melted around him and he suffocated in a chrysalis of glass.</p><p>This is not one of his creations, but it does poke fun at his legacy. With this glass jar snugly over your head you too can have a memorable, if brief, showing in your own crawl.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helmet</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Shield spell</li><li>I Can See Clearly Now benefit: this glass helmet never fogs up and grants clear vision in all conditions</li><li>Blinded by the Light penalty - all conditions except bright light, which glares off the glass and grants -1 to attacks and vision based checks are at disadvantage.</li><li>Hermetically Sealed benefit- immune to all cloud based effects.</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/jarhead-s-glass-helmet-of-preservation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1729
+    category: magic-items
+    slug: jarhead-s-glass-helmet-of-preservation
+    url: https://pointmongo.com/browse/magic-items/jarhead-s-glass-helmet-of-preservation
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.3661401Z'
+    needsRestat: false
+    missingFields: []

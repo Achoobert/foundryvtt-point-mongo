@@ -1,0 +1,19 @@
+_id: so7wjUltFpIwocuj
+_key: '!items!so7wjUltFpIwocuj'
+name: Ricky’s Enchanted Boots of Sticky Feet
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>Red leather wrestling boots with golden flames that keep your feet stuck to the ring.</em></p><p>These boots once belonged to a young fella named Ricky, who loved his flashy boots! These calf-length red leather boots have soft soles, black laces, and are adorned with golden flames starting at the toe and riding all the way up. Just what you need to get in the ring!</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Boots</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+ 3 to Dexterity</li><li>Buff: Sticky Feet</li></ul><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/magic-items/ricky-s-enchanted-boots-of-sticky-feet">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1700
+    category: magic-items
+    slug: ricky-s-enchanted-boots-of-sticky-feet
+    url: https://pointmongo.com/browse/magic-items/ricky-s-enchanted-boots-of-sticky-feet
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0616794Z'
+    needsRestat: false
+    missingFields: []

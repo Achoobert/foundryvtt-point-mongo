@@ -1,0 +1,19 @@
+_id: 7v6atwQ9FMsLkFt9
+_key: '!items!7v6atwQ9FMsLkFt9'
+name: Helmlet
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A melodramatic skull-faced helm with a feathered hat, for bards who perform and raise the dead.</em></p><p>"Alas, poor Yorick"</p><p>A flair for melodrama had never served anyone poorly in the dungeon. Lean into it. This ornate, highly stylized helmet is made of fine, light metal and features an ornate, removable faceplate crafted to look like a bleached human skull. It comes topped with a foppish Renaissance style hat complete with garishly long feather.</p><p>While offering no additional protection, it does manage to make you look like an idiot. But you didn''t have friends before, did you?</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Limitations</th><td>Bard classes</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 charisma</li><li>+5 performance (oration or acting)</li><li>Once per combat cast Rise, Dead Minion! At level 10</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/helmlet">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1736
+    category: magic-items
+    slug: helmlet
+    url: https://pointmongo.com/browse/magic-items/helmlet
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.3737482Z'
+    needsRestat: false
+    missingFields: []

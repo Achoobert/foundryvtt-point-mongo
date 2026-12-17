@@ -1,0 +1,19 @@
+_id: H7hpBtXpQlmte5rB
+_key: '!items!H7hpBtXpQlmte5rB'
+name: Legendary Helm of Expanded Potential
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An ornate open-faced helm whose percentage boosts to Constitution, Dexterity and Intelligence grow as you level.</em></p><p>This ornate steel, open faced helm is a Legendary tier item.  When equipped, it bestows the following benefits:  +1 Damage Resistance, +10% Constitution, +10% Dexterity, +10% Intelligence, +5 Climbing Skill.  This helm seeks to unlock the wearer''s potential by boosting several key stats.  Because of the way the percentages continue to stack as a Crawler continues to level up, this helm has the potential to be a key component in any build.  Now say thank-you to Daddy, and get back out there...I''m getting bored.  Entertain me.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Constitution</li><li>+10% Dexterity</li><li>+5 Climbing Skill</li><li>+10% Intelligence</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-expanded-potential">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1707
+    category: magic-items
+    slug: legendary-helm-of-expanded-potential
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-expanded-potential
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0682562Z'
+    needsRestat: false
+    missingFields: []

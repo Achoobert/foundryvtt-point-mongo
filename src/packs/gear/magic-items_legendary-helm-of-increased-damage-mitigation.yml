@@ -1,0 +1,19 @@
+_id: DCZwW5CQxqajR6oz
+_key: '!items!DCZwW5CQxqajR6oz'
+name: Legendary Helm of Increased Damage Mitigation
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An ornate filigreed helm that reflects damage and adds Strength and Constitution, if you don''t do anything too stupid.</em></p><p>This ornate shining steel helm is covered in silver filigree.  It is a Legendary tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Reduction, +10% Strength, +10% Constitution, Damage Reflection Buff.   This helm should be able to help keep you alive, if you don''t do anything too stupid.  Good luck out there Champ.  You''re gonna need it.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Constitution</li><li>Damage Reflection Buff</li><li>+10% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-increased-damage-mitigation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1711
+    category: magic-items
+    slug: legendary-helm-of-increased-damage-mitigation
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-increased-damage-mitigation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0718385Z'
+    needsRestat: false
+    missingFields: []

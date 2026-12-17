@@ -1,0 +1,19 @@
+_id: fp2SvwZEYCSmcVx3
+_key: '!items!fp2SvwZEYCSmcVx3'
+name: Legendary Helm of Premature Detonation Avoidance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A wide-brimmed iron helm for Goblin Explosives, so you never go off too early again.</em></p><p>This wide brimmed iron hat style helm is a Legendary tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Reduction, +10% Strength, +10% Constitution, +5 Goblin Explosives Skill.  Don''t worry big guy.  Most of us have been there.  You''re ready for the Big Bang, when suddenly,  pop! The end is here.  You''ve missed your big moment, blown your load, as it were.  This magical helmet should help you avoid any repeat performance issues in the future.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Constitution</li><li>+10% Strength</li><li>+5 Goblin Explosives Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-premature-detonation-avoidance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1714
+    category: magic-items
+    slug: legendary-helm-of-premature-detonation-avoidance
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-premature-detonation-avoidance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0745791Z'
+    needsRestat: false
+    missingFields: []

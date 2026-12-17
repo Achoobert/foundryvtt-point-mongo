@@ -1,0 +1,19 @@
+_id: 6lsjTH2mlfUOjdY1
+_key: '!items!6lsjTH2mlfUOjdY1'
+name: Holy Helm of the Papacy
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A silver helm from the Pope''s personal guard that he swore he never had: holy resistance, Charisma, and a templar with a grudge on call.</em></p><p>A shiny silver helm that used to belong to the pope''s own personal guard that he claimed to never have, you''ll hear the words of the gods like never before! That''s NEVER ended in any sort of religious psychosis, I swear! Wearers of this helmet find themselves in much more leadership positions than they expected, as well as the ability to stand up to the gods themselves (kinda, don''t let it go to your head). Take this out for when you need to make that inspiring stand against the forces of evil (or whatever you call a religion that isn''t your own) and want to impress your subordinates</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Holy damage</li><li>+5% Charisma</li><li>Summons 1 templar with a grudge for 5 rounds (1d8 damage, 5 health bars at 2 health). Useable once every 30 hours</li></ul><hr><p><em>Source: Community submission — Ikashi. From <a href="https://pointmongo.com/browse/magic-items/holy-helm-of-the-papacy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1726
+    category: magic-items
+    slug: holy-helm-of-the-papacy
+    url: https://pointmongo.com/browse/magic-items/holy-helm-of-the-papacy
+    source: Community submission — Ikashi
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.3031755Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,60 @@
+_id: ZmcMhbA6UaIMGJcT
+_key: '!actors!ZmcMhbA6UaIMGJcT'
+name: Blood Moth Hatchling
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A swarm of newborn Blood Moths that drain blood from any open wound they can find.</em></p><p>Born of a corpse, the Blood Moth is naturally drawn to blood. Laid in bunches of 40, after the Blood Moth eggs hatch, they will all immediately begin consuming the blood of their host.</p><p>Once the host has been drained of its blood, they will lie dormant, until their hunger forces them to escape dried husk, that remains of their host.</p><p>The newly freed hatchlings will then fly as a swarm, searching for more blood. As they slowly grow.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Hazel Comedy. From <a href="https://pointmongo.com/browse/mobs/blood-moth-hatchling">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 1
+  size: Tiny (1)
+  creatureType: Animal
+  move: '5'
+  hbSlotsOverride: null
+  hb:
+    value: 1
+    max: 1
+  dr: 1
+  stats:
+    str:
+      value: 1
+    dex:
+      value: 2
+    con:
+      value: 1
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: bIXA99kwdUGYH9dK
+    _key: '!actors.items!ZmcMhbA6UaIMGJcT.bIXA99kwdUGYH9dK'
+    name: Leech
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d2
+      damageType: poison
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>The Blood Moth Hatchling is only able to leech a target, if the target already has an open wound. To which, they will swarm, and attempt to drink their fill. On an Evade Major Fail or worse, the crawler will gain the, The Taint - Debuff.</p>
+prototypeToken:
+  name: Blood Moth Hatchling
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1690
+    category: mobs
+    slug: blood-moth-hatchling
+    url: https://pointmongo.com/browse/mobs/blood-moth-hatchling
+    source: Community submission — Hazel Comedy
+    tags: []
+    updatedAt: '2026-12-17T05:40:49.9655805Z'
+    needsRestat: false
+    missingFields: []

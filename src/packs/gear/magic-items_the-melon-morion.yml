@@ -1,0 +1,19 @@
+_id: 6LC6kZPERY94n9CL
+_key: '!items!6LC6kZPERY94n9CL'
+name: The Melon Morion
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A watermelon-painted morion that turns eating a watermelon into an hour of enormous stat boosts.</em></p><p>A morion-shaped helm painted like a watermelon. This helmet grants the user benefits whenever they eat a watermelon.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>Limitations</th><td>Benefits are only given for 1 hour and has a cooldown for 2 days. User must eat watermelon to activate benefits.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+15 Strength</li><li>+15 Constitution</li><li>+15 Dexterity</li><li>+30% faster health regain</li></ul><hr><p><em>Source: Community submission — Quinn C. From <a href="https://pointmongo.com/browse/magic-items/the-melon-morion">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1696
+    category: magic-items
+    slug: the-melon-morion
+    url: https://pointmongo.com/browse/magic-items/the-melon-morion
+    source: Community submission — Quinn C
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0579902Z'
+    needsRestat: false
+    missingFields: []

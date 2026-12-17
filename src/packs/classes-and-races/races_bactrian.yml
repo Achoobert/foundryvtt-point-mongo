@@ -1,0 +1,23 @@
+_id: pZUeKr4lWPFhH60l
+_key: '!items!pZUeKr4lWPFhH60l'
+name: Bactrian
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Stinky, shaggy two-humped camel-folk: stronger, sturdier and slower than their Dromedarian cousins, and nicer than they smell.</em></p><p>The Bactrians are the stinkier, shaggier, slower, stronger, and sturdier of the dungeon''s camel-folk. Just don''t tell the Dromedarians that last bit. They''re also more thoughtful, contemplative, and slower to action than their cousins.</p><p>Where Dromedarians have cornered the market on rugged industriousness, Bactrians have adapted to the hardships of their environment by bearing it better physically and putting each other back together when they can''t. It''s a shame about the stink, because they''re actually pretty nice guys. Kind of like your incel dudes before the internet ruined them.</p><p>Also they have two humps.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 strength</li><li>+4 constitution</li><li>-2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 endurance skill</li><li>+2 survival skill</li><li>+2 to any one reach weapon skill</li><li>+2 first aid skill</li><li>+2 alchemy skill</li></ul><p><strong>Benefits</strong></p><ul><li>can go [con mod] days without drinking <em>(moderate)</em></li><li>resist cold damage <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage to charisma-based checks when dealing with dromedarians <em>(1 pt)</em></li><li>disadvantage to hide in shadows and stealth checks against foes with keen senses of smell <em>(1 pt)</em></li><li>Slow to Start - when ambushed/surprised you cannot take a step on your first round of combat OR you can only perform one action <em>(1 pt)</em></li><li>disadvantage to swimming checks <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/bactrian">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1739
+    category: races
+    slug: bactrian
+    url: https://pointmongo.com/browse/races/bactrian
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.4690104Z'
+    needsRestat: false
+    missingFields: []

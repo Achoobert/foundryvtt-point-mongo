@@ -1,0 +1,19 @@
+_id: ERa647BCBY81fCmR
+_key: '!items!ERa647BCBY81fCmR'
+name: Enchanted Red Kick Ball
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>The red rubber playground ball of childhood nightmares, now able to leave a monster Enraged.</em></p><p>The iconic red ball feared by all children pre-2006. When you saw your gym teacher rolling out the bin of kick balls you knew your class was going to be great and potentially life threatening. You won''t find its replacement used here in the Dungeon, cause no one has found the foam replacement threatening by any means. You either learned to get out of this ball''s way or were skilled enough to catch it. Dodge this you filthy casual! *PING*</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Object</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Limitations</th><td>You''ll need to pick this item back up, cause chances are it''s not bouncing back to you.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>On hit has a 20% chance to apply Enraged to monster hit.</li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/magic-items/enchanted-red-kick-ball">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1698
+    category: magic-items
+    slug: enchanted-red-kick-ball
+    url: https://pointmongo.com/browse/magic-items/enchanted-red-kick-ball
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.059805Z'
+    needsRestat: false
+    missingFields: []

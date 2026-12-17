@@ -5,12 +5,12 @@ type: mob
 img: icons/svg/mystery-man.svg
 folder: iQNs6vbNOySXoz7Q
 system:
-  biography: '<p><strong>Missing:</strong> Move</p><p><em>A skeletal executive necromancer who binds his employees'' souls to their contracts and resurrects his salarymen.</em></p><p>A towering skeletal executive dressed in an immaculate black three-piece suit with a crimson tie, golden cufflinks and glowing green eyes. A powerful necromancer, he has discovered the ultimate solution to employee turnover: legally binding his employees'' souls to their employment contracts!</p><p>He''s that kind of Boss that will tell you that you need to increase your productivity while he putts a golf ball on one of those shitty little office golf things.</p><table><tbody><tr><th>Floor</th><td>1</td></tr><tr><th>Elite</th><td>Yes (acts once per crawler)</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/bosses/the-necromanager">Point Mongo</a>.</em></p>'
+  biography: '<p><em>A skeletal executive necromancer who binds his employees'' souls to their contracts and resurrects his salarymen.</em></p><p>A towering skeletal executive dressed in an immaculate black three-piece suit with a crimson tie, golden cufflinks and glowing green eyes. A powerful necromancer, he has discovered the ultimate solution to employee turnover: legally binding his employees'' souls to their employment contracts!</p><p>He''s that kind of Boss that will tell you that you need to increase your productivity while he putts a golf ball on one of those shitty little office golf things.</p><table><tbody><tr><th>Floor</th><td>1</td></tr><tr><th>Elite</th><td>Yes (acts once per crawler)</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/bosses/the-necromanager">Point Mongo</a>.</em></p>'
   mobTier: neighborhood
   level: 8
   size: Large (5)
   creatureType: Undead
-  move: ''
+  move: '20'
   hbSlotsOverride: null
   hb:
     value: 11
@@ -87,7 +87,6 @@ flags:
     url: https://pointmongo.com/browse/bosses/the-necromanager
     source: Community submission — Connor MT Dargan
     tags: []
-    updatedAt: '2026-12-14T14:56:06.0087609Z'
+    updatedAt: '2026-12-17T05:40:50.1409046Z'
     needsRestat: false
-    missingFields:
-      - Move
+    missingFields: []

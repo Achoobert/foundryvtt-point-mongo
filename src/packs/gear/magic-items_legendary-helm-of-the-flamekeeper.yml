@@ -1,0 +1,19 @@
+_id: ktuiYWteAkVtFuPW
+_key: '!items!ktuiYWteAkVtFuPW'
+name: Legendary Helm of the Flamekeeper
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An iron kettle helm that summons a handful of Minor Flame Elemental Minions once a day.</em></p><p>This iron kettle style helm is a Legendary tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Resistance, +5 Axe Skill, +10% Strength, Summoning - Once per day it can summon 1d4+1 Minor Flame Elemental Minions to fight for the wearer of the helm.  Minor Flame Elemental Minions (PM) can remain summoned for 2 hours or until destroyed in combat or dismissed.  Sometimes a controlled burn is the way forward.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Axe Skill</li><li>+10% Strength</li><li>Summoning:  It summons 1d4+1 Minor Flame Elemental Minions to fight for you.</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-the-flamekeeper">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1713
+    category: magic-items
+    slug: legendary-helm-of-the-flamekeeper
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-the-flamekeeper
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0736418Z'
+    needsRestat: false
+    missingFields: []

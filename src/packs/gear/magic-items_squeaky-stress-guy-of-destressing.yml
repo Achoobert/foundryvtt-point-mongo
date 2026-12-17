@@ -1,0 +1,19 @@
+_id: PjcmFjjU9K2KgoQK
+_key: '!items!PjcmFjjU9K2KgoQK'
+name: Squeaky stress guy of destressing
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A flesh-colored stress toy whose squeeze clears Shocked, Stunned or Terrified, for a moment anyway.</em></p><p>A flesh colored squeezable stress toy. When you squeeze it you feel a sense of relief but only for a moment. Maybe if you squeeze hard enough the dread might go away! Or maybe the eyes won''t ever go back the same WHO KNOWS!</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Object</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>Damage type</th><td>Bludgeoning</td></tr><tr><th>Limitations</th><td>Can only cleanse one debuff per squeeze.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Action - Squeeze - cleanse one of the following debuffs - Shocked, Stunned, or Terrified.</li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/magic-items/squeaky-stress-guy-of-destressing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1697
+    category: magic-items
+    slug: squeaky-stress-guy-of-destressing
+    url: https://pointmongo.com/browse/magic-items/squeaky-stress-guy-of-destressing
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0589074Z'
+    needsRestat: false
+    missingFields: []

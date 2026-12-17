@@ -1,0 +1,19 @@
+_id: 1zpUWRVNtQ4uzmVG
+_key: '!items!1zpUWRVNtQ4uzmVG'
+name: Goalie Mask
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>An old-school white goalie mask: a little protection and a lot of Jason Voorhees.</em></p><p>This pale white, old school Goalie Mask is a bronze tier item.  When equipped it bestows +1 Damage Resistance.  As an added bonus, you now look like Jason Voorhees when you wear it.  I bet all your fellow crawlers are going to love that!  It should at least be entertaining watching you try to make new friends.  Good luck with that.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Mask</td></tr><tr><th>Tier</th><td>Bronze</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/loot/goalie-mask">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1724
+    category: loot
+    slug: goalie-mask
+    url: https://pointmongo.com/browse/loot/goalie-mask
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.148989Z'
+    needsRestat: false
+    missingFields: []

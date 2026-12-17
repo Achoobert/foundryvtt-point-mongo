@@ -1,0 +1,19 @@
+_id: kG7pMG9TuFIkncDX
+_key: '!items!kG7pMG9TuFIkncDX'
+name: Hellik's Rosary Necklace
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A sun-medallion rosary that grants the blessings of Hellik''s worshipers without the worship.</em></p><p>This is a gold beaded Rosary with a sun medallion the symbol of Hellik. This excessively tanned individual is one of the children of Apito and god of Sun and Life. Standing too close to this god will make your skin bubble like you''ve been in the sun for far too long. The Rosary gives off a small amount of heat as if it were recently held in between your hands.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Necklace</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Gives you the benefit of Worshiping Hellik (without actually worshiping him) and applies one level higher of devotion if already a Worshiper of Hellik.</li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/magic-items/hellik-s-rosary-necklace">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1702
+    category: magic-items
+    slug: hellik-s-rosary-necklace
+    url: https://pointmongo.com/browse/magic-items/hellik-s-rosary-necklace
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0636189Z'
+    needsRestat: false
+    missingFields: []

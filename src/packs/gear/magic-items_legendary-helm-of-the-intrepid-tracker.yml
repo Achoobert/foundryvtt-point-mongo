@@ -1,0 +1,19 @@
+_id: y7cfsBzPswxj13TD
+_key: '!items!y7cfsBzPswxj13TD'
+name: Legendary Helm of the Intrepid Tracker
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A camouflage-enameled helm for tracking a target down and then blowing it up with Goblin Explosives.</em></p><p>This steel open face helm is enameled in mottled greens and browns to mimic forest camouflage.  It is also a Legendary tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Reduction, +10% Intelligence, +5 Tracking Skill, +5 Jumping Skill, +5 Goblin Explosives Skill.  This helm is enchanted with skills to help you locate a target, simultaneously augmenting your Intelligence to assist your hunt, and your Goblin Explosives Skill so you can blow them straight to the Planes of Ascendancy when you find them.  I just made a fresh batch of popcorn...show me what you''ve got.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Tracking Skill</li><li>+5 Goblin Explosives Skill</li><li>+10% Intelligence</li><li>+5 Jumping Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-the-intrepid-tracker">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1735
+    category: magic-items
+    slug: legendary-helm-of-the-intrepid-tracker
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-the-intrepid-tracker
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.371826Z'
+    needsRestat: false
+    missingFields: []

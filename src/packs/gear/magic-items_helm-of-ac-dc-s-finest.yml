@@ -1,0 +1,19 @@
+_id: HTz7B6ffbA56PENh
+_key: '!items!HTz7B6ffbA56PENh'
+name: Helm of AC/DC’s Finest
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A brass-trimmed helm with a CD slot that grants a different effect for each AC/DC song you play.</em></p><p>This steel helmet with brass trimming isn''t just a statement for the round table, it is a statement to the world that rock never dies.</p><p>On the back of the helmet there is a thin slot for installing something that archaeologists call a “CD” .</p><p>When a cd of the greatest rockers in earths history AC/DC is inserted, the helmet will play the song in full surround sound as well as granting differing effects based on the song.</p><p>+3dr</p><p>+2 con</p><p>Thunderstruck: for the duration of the song you absorb lightning based attacks. Each instance absorbed is stored for the next hr and can be released for 1d6 per instance all at once at the end of the hr. Releasing the lightning causes you to lose -1 int permanently.</p><p>High Way To Hell: for the duration of the song, trail a path of fire behind you.</p><p>Back in black: if made unconscious while this song is playing you or anyone in earshot of the song will be made conscious on 10% of their max health.</p><p>T.N.T: for the duration of this song all physical damage you take is stored and released at the end of the song as an explosion equal in ft to xd6 where x is the number of hits you take. Releasing this attack grants the sore as fuck debuff and makes you unconscious.</p><p>For Those About To Rock: grants all allies within earshot for the duration of the song, the rock out buff</p><p>The rock out buff grants a +1 to all stat modifiers for the duration of this buff.</p><p>Money talks: for the duration of this song you may boost your own charisma by a number equal to a conversion of 100g = 1 charisma.</p><p>This is a fleeting item</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>Damage type</th><td>Sonic</td></tr><tr><th>DR</th><td>3</td></tr><tr><th>Duration</th><td>3minute per song</td></tr><tr><th>Cooldown</th><td>1hr</td></tr><tr><th>Charges</th><td>3 songs an hr</td></tr><tr><th>Limitations</th><td>Fleeting</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Constitution</li></ul><hr><p><em>Source: Community submission — Leastbadge. From <a href="https://pointmongo.com/browse/magic-items/helm-of-ac-dc-s-finest">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1716
+    category: magic-items
+    slug: helm-of-ac-dc-s-finest
+    url: https://pointmongo.com/browse/magic-items/helm-of-ac-dc-s-finest
+    source: Community submission — Leastbadge
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0765462Z'
+    needsRestat: false
+    missingFields: []

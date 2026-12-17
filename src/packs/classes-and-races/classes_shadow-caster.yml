@@ -1,0 +1,23 @@
+_id: eDDCg4djPAknmsPa
+_key: '!items!eDDCg4djPAknmsPa'
+name: Shadow Caster
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage class that wraps itself in darkness, jumps between shadows, and lobs spells from where you can''t see it.</em></p><p>The dungeon can be a dark and scary place. Use that to your advantage. Shadow Casters are kind of like the edgelords of the mage world. They clothe themselves in the very shadows they use to shape their spells. They jump between shadows like a ninja. They''re dark, mysterious, broody, and have probably never known the touch of a woman.</p><p>While their capacity for manipulating darkness makes them pretty annoying, the real issue with them is how they lob offensive spells from out of the darkness. It''s really problematic if you''re on the receiving end of it.</p><p>Weaknesses include bright lights, bright colors, and a genuine sense of happiness.</p><table><tbody><tr><th>Prerequisites</th><td>Rank 5 in darkness spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 dexterity</li><li>+5 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 path of shadows spell</li><li>+3 Umbral shell spell</li><li>+3 Shadow Stalker spell</li></ul><p><strong>Benefits</strong></p><ul><li>darkvision <em>(minor)</em></li><li>add your intelligence modifier a second time on spell attacks when casting from complete darkness <em>(moderate)</em></li><li>+1 to advancement checks for shadow-based spells <em>(moderate)</em></li><li>-2 mana cost for shadow-based spells <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>+3 mana cost to non-shadow spells <em>(2 pt)</em></li><li>may not use Torch spell or other spells specifically designed to create a light source. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/shadow-caster">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+  prerequisites: Rank 5 in darkness spell
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1722
+    category: classes
+    slug: shadow-caster
+    url: https://pointmongo.com/browse/classes/shadow-caster
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.1335048Z'
+    needsRestat: false
+    missingFields: []

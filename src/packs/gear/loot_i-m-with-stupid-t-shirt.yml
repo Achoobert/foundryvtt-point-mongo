@@ -1,0 +1,19 @@
+_id: r0UerIdpC1jOVNxp
+_key: '!items!r0UerIdpC1jOVNxp'
+name: '"I''m with Stupid" T-Shirt'
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>A plain white T-shirt whose arrow always points at someone else in your party.</em></p><p>It''s just a plain white T-shirt with the words in black lettering "I''m with stupid". It always points at the other crawlers in your party (GM designation on who specifically).</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Shirt</td></tr><tr><th>Tier</th><td>Bronze</td></tr></tbody></table><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/loot/i-m-with-stupid-t-shirt">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1723
+    category: loot
+    slug: i-m-with-stupid-t-shirt
+    url: https://pointmongo.com/browse/loot/i-m-with-stupid-t-shirt
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.1479568Z'
+    needsRestat: false
+    missingFields: []

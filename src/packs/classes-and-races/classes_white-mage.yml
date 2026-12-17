@@ -1,0 +1,23 @@
+_id: lfwZ8sQpif2ff4K4
+_key: '!items!lfwZ8sQpif2ff4K4'
+name: White Mage
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage class that gives up firepower to keep the party shielded and topped up on health.</em></p><p>Not cool enough to get invited to the other mages'' parties. Not douchey enough to belong to a temple. White mages bridge the gap between clerics and other spellcasters. While most mages focus on awesome spells that reduce foes to piles of ash, the White Mages focus on keeping their allies protected and topped up on health, a lackluster but necessary job in the dungeon. And while they''re never going to be the life of the party,  they''ll probably be the reason your party is alive.</p><table><tbody><tr><th>Prerequisites</th><td>Rank 5 in a healing spell or shield spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 intelligence</li><li>+3 charisma</li><li>-2 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 heal other spell</li><li>+3 heal self spell</li><li>+3 shield spell</li><li>+1 alchemy skill</li></ul><p><strong>Benefits</strong></p><ul><li>membership to Club Vanquisher <em>(minor)</em></li><li>+1 to advancement rolls for healing and defensive spells <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>+3 mana cost for damage-dealing spells <em>(2 pt)</em></li><li>spells that have a damage effect deal 50% less damage <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/white-mage">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+  prerequisites: Rank 5 in a healing spell or shield spell
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1737
+    category: classes
+    slug: white-mage
+    url: https://pointmongo.com/browse/classes/white-mage
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.4621389Z'
+    needsRestat: false
+    missingFields: []

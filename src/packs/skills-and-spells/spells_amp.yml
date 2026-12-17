@@ -1,0 +1,43 @@
+_id: pekvevQQw3Q5WORX
+_key: '!items!pekvevQQw3Q5WORX'
+name: Amp
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A Bard''s zone of amplification that carries songs farther and, at high rank, hits enemies with feedback.</em></p><p>Create a zone of sound amplification around the caster. This spell increases the range of effect of bard songs and music an additional 20 ft around the caster.  It also grants disadvantage on stealth checks.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/amp">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 8
+  range: Self
+  duration: 5 minutes
+  cooldown: 5 minutes
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Bard
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: IlCU0GhZDq41XRv2
+      rankThreshold: 5
+      description: <p>Enemies within the radius of effect take disadvantage on sound based perception checks for anything outside of the area of effect while Amp is active and bard is playing music.</p>
+    - id: UOYp6CM8B86YlxbF
+      rankThreshold: 10
+      description: <p>Caster's sonic based spells and skills deal an additional die of damage.</p>
+    - id: 5bSjBNQ37epN7w58
+      rankThreshold: 15
+      description: <p>Extend radius an additional 30 feet. Enemies experience a wave of feedback that deals 3d6 sonic damage. All sonic damage from caster is also amplified to deal 3d6 more damage.</p>
+flags:
+  point-mongo:
+    id: 1720
+    category: spells
+    slug: amp
+    url: https://pointmongo.com/browse/spells/amp
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.1288045Z'
+    needsRestat: false
+    missingFields: []

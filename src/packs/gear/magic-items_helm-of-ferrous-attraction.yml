@@ -1,0 +1,19 @@
+_id: 3VxCNawP6t1YVc91
+_key: '!items!3VxCNawP6t1YVc91'
+name: Helm of Ferrous Attraction
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A helm for the wannabe Magneto: shape iron, fling it, and levitate over ferrous ground.</em></p><p>The wearer of this Helm gains the ability to bend and control ferrous metals by either fabricating them to shape in their desired image or as a projectile to attack targets. If you are on a surface made from ferrous metal you have the ability to levitate up to 10 feet high for 10 minutes within the area of the surface.</p><p>The perfect gift for the wannabe Magneto.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>Can only levitate above and within area of ferrous metal.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Intelligence</li><li>+1 Ferrous Projectile Spell</li><li>+5 Fabricate (With Ferrous Metal)</li><li>Magnetic Levitation: You may levitate up to 10 feet above a ferrous surface for up to ten minutes. Must be while above the magnetic surface. Cannot be used on non- magnetic surface.</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magic-items/helm-of-ferrous-attraction">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1715
+    category: magic-items
+    slug: helm-of-ferrous-attraction
+    url: https://pointmongo.com/browse/magic-items/helm-of-ferrous-attraction
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0754713Z'
+    needsRestat: false
+    missingFields: []

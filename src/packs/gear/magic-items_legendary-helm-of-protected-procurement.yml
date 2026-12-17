@@ -1,0 +1,19 @@
+_id: QzC6eXg6wbCYIFDd
+_key: '!items!QzC6eXg6wbCYIFDd'
+name: Legendary Helm of Protected Procurement
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A dark leather helm for getting into locked places and watching your own back while you do.</em></p><p>This steel banded dark leather helm is a Legendary Tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Resistance, +10% Constitution, +5% Lockpicking Skill, Resistance to Ice Damage.  The skills imparted by this enchanted helm would be of great use to anyone interested in getting into locked places.  The added protections simply make it easier for you to watch your own back if you don''t have a party you can trust.  Oh, not YOU, Crawler, we both know your allies are rock solid. They''d never abandon you at the first sign of trouble...don''t be silly. They wouldn''t do that to you.  TRUST me.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to Ice damage</li><li>+10% Constitution</li><li>+5 Lockpicking Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-protected-procurement">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1706
+    category: magic-items
+    slug: legendary-helm-of-protected-procurement
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-protected-procurement
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.067346Z'
+    needsRestat: false
+    missingFields: []

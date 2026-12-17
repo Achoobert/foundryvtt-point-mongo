@@ -1,0 +1,19 @@
+_id: aVMlX6JdkW1wWfKB
+_key: '!items!aVMlX6JdkW1wWfKB'
+name: Legendary Helm of Force Mitigation
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A filigreed helm that stacks Damage Resistance and Force resistance to keep you alive a few hours longer.</em></p><p>This silver filigree covered steel helm is a Legendary tier item.  When equipped, it bestows the following benefits: +3 Damage Resistance, Resistance to Force Damage, +10% Strength.   This magical helm should be able to boost your odds of survival, for at least the next few hours.  Try to make them count.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>3</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Force damage</li><li>+10% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-force-mitigation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1708
+    category: magic-items
+    slug: legendary-helm-of-force-mitigation
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-force-mitigation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T05:40:50.0691477Z'
+    needsRestat: false
+    missingFields: []

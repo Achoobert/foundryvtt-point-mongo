@@ -1,0 +1,23 @@
+_id: 7meKG7NMfVuTBZ72
+_key: '!items!7meKG7NMfVuTBZ72'
+name: Dromedarian
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Haughty, hardy one-humped camel-folk who make useful things out of junk and can go days without water.</em></p><p>A distinctly different race from the other camel-based dungeon race, (not the SINGLE hump), the Dromedarians are haughty, hardy, and handy. Few races are as industrious as these guys when it comes to making cool shit out of junk. It''s pretty necessary to be able to make use of everything you can in the harsh environments they are adapted to. They are quick to distrust, quick to anger, and resistant to dehydration.</p><p>Pretty much the same as their Bactrian brethren. Just don''t tell them that.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 dexterity</li><li>+2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 to any one explosives skill</li><li>+2 endurance skill</li><li>+2 survival skill</li><li>+2 fabricate skill</li><li>+2 repair skill</li></ul><p><strong>Benefits</strong></p><ul><li>can go [con mod] days without drinking <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage to charisma-based checks when interacting with Bactrians <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/dromedarian">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1738
+    category: races
+    slug: dromedarian
+    url: https://pointmongo.com/browse/races/dromedarian
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.4680522Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: x2ZVOavnF6HGluuj
+_key: '!items!x2ZVOavnF6HGluuj'
+name: Legendary Helm of Psi-Warding
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A red-enameled helm that makes you immune to Psychic damage. A little late for the childhood trauma, but still.</em></p><p>This open faced steel helm is finished with deep red enamel.  It is also a Legendary tier enchanted item.  When equipped it bestows the following benefits: +2 Damage Reduction, +10% Charisma, +10% Dexterity, Immunity to Psychic Damage.  This helm bestows a high level of protection from Psychic Damage.  Too bad you didn''t have it growing up, maybe it would have helped you process some of that trauma.  Oh well, better late than never, I always say.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Charisma</li><li>+10% Dexterity</li><li>Immunity to Psychic damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-psi-warding">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1732
+    category: magic-items
+    slug: legendary-helm-of-psi-warding
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-psi-warding
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.3689658Z'
+    needsRestat: false
+    missingFields: []

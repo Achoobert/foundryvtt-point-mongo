@@ -1,0 +1,19 @@
+_id: s84ETHyqZTNUFs2G
+_key: '!items!s84ETHyqZTNUFs2G'
+name: Legendary Helm of Augmented Damage Avoidance
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A steel helm with heavy Damage Resistance and percentage boosts to Intelligence and Constitution.</em></p><p>This steel helm is a Legendary tier enchanted item.  When equipped, it bestows the following benefits: +3 Damage Reduction, +10% Intelligence, +10% Constitution.  This helm grants stat buffs and reduces incoming damage in an effort to help you survive this floor.  Now get back out there, and put it to good use.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>3</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Intelligence</li><li>+10% Constitution</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/legendary-helm-of-augmented-damage-avoidance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1730
+    category: magic-items
+    slug: legendary-helm-of-augmented-damage-avoidance
+    url: https://pointmongo.com/browse/magic-items/legendary-helm-of-augmented-damage-avoidance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-17T06:26:46.367076Z'
+    needsRestat: false
+    missingFields: []

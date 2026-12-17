@@ -1,0 +1,76 @@
+_id: u3bpwtVEBcHJbIoz
+_key: '!actors!u3bpwtVEBcHJbIoz'
+name: Blood Moth Hive Guard
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A starving male Blood Moth that latches on with a barbed stinger and starts eating you alive.</em></p><p>When a Blood Moth reaches adulthood, it is divided based on its sex. The males become drones, and guards to the females.</p><p>While male Blood Moths, outnumber the Females 99 to 1, the vast majority are cannibalized by their fellow guards. In a desperate attempt to remain fed, while they watch the females, and leader gorge themselves.</p><p>Existing in a constant state of desperation, and malnourishment. The Hive Guard will feast on anyone stupid enough to approach their nest. That means you, dumbass.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Hazel Comedy. From <a href="https://pointmongo.com/browse/mobs/blood-moth-hive-guard">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 3
+  size: Small (2)
+  creatureType: Animal
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 3
+    max: 3
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 3
+    con:
+      value: 6
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: H2L32aUn59nnUwQX
+    _key: '!actors.items!u3bpwtVEBcHJbIoz.H2L32aUn59nnUwQX'
+    name: Stinger
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d4+1
+      damageType: ''
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>With a barbed stinger, the Hive Guard attempts to attach itself to the target. On an Evade Major Fail or worse, the target will suffer the Held - Debuff. If the stinger is severed, the Hive Guard will die.</p>
+  - _id: YY8qggJNvuXivmGV
+    _key: '!actors.items!u3bpwtVEBcHJbIoz.YY8qggJNvuXivmGV'
+    name: Bite
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d4+2
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>After The Hive Guard is latched on, via their Stinger, they will begin Biting the target. Attempting to eat them alive. On an Evade Major Fail or worse, the target will suffer an extra 2d4 damage.</p>
+prototypeToken:
+  name: Blood Moth Hive Guard
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1691
+    category: mobs
+    slug: blood-moth-hive-guard
+    url: https://pointmongo.com/browse/mobs/blood-moth-hive-guard
+    source: Community submission — Hazel Comedy
+    tags: []
+    updatedAt: '2026-12-17T05:40:49.9671088Z'
+    needsRestat: false
+    missingFields: []
