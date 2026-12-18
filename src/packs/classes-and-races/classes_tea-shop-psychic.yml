@@ -1,0 +1,24 @@
+_id: VCaQjrBbeSx6Yc0N
+_key: '!items!VCaQjrBbeSx6Yc0N'
+name: Tea Shop Psychic
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Bard/Necromancer class for the palm-reading charlatan who might be the real thing: séances in the saferoom and a premonition before danger hits.</em></p><p>Palm reading, aura reading, tarot cards, tea leaves; whatever your game was, you probably would have been better off wasting your money at a slot machine or a blackjack table. At least at the casino you might get a free drink voucher.</p><p>A Tea Shop Psychic is the charlatan peddling all these wares and more, putting on a performance tailored to each and every customer. You want to hear from your beloved dear aunt? We might have a seance for you! You want to know if he''s cheating? Girl, let''s check the crystal ball and dish on all the signs you''re already picking up that point to yes, absolutely. Whether or not the psychic abilities are real, that entrepreneurial spirit sure is.</p><table><tbody><tr><th>DR</th><td>0</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+1 Charisma</li><li>+1 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Deception</li><li>+1 Detect Lies</li><li>+1 Good First Impression</li><li>+2 Astral Hand Spell</li><li>+2 Grand Illusion Spell</li><li>+5 Size Up Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Seance, Once per rest, while in a Saferoom you can invoke the spirit of a deceased creature that you or someone willing in the room had examined in the dungeon, summoning an apparition of them that will answer a number of questions equal to your Int modifier. <em>(minor)</em></li><li>Dejá Voodoo, Once per rest, you get a genuine premonition of something dangerous happening. Once per rest, you or a crawler of your choice who is close enough to see or hear you can add +10 to an Interrupt Action that requires a check (typically Evade). <em>(major)</em></li></ul><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/classes/tea-shop-psychic">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+    - Necromancer
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1743
+    category: classes
+    slug: tea-shop-psychic
+    url: https://pointmongo.com/browse/classes/tea-shop-psychic
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2012359Z'
+    needsRestat: false
+    missingFields: []

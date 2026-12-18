@@ -1,0 +1,92 @@
+_id: HDRQqx0Iw8vaWLLY
+_key: '!actors!HDRQqx0Iw8vaWLLY'
+name: Big-Bill-in-a-Blanket
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A steroid-pumped prize hog rolled up in armor who eats anything, his own minions included, and is soft only on his backside.</em></p><p>Take a prize winning pig, roll him up in some armor and shoot his ass full of GMOs and steroids, and you get this here hog-to-end-all-hogs. Literally - he''s very territorial, and will eat anything, including any of his own minions too slow to get out of his way when it''s feeding time. And for this pig, it''s always feeding time.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/bosses/big-bill-in-a-blanket">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 8
+  size: Huge (6)
+  creatureType: Beastly
+  move: '40'
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 15
+    dex:
+      value: 6
+    con:
+      value: 12
+    int:
+      value: 1
+    cha:
+      value: 5
+items:
+  - _id: P5wuy4kXwMKeKiVd
+    _key: '!actors.items!HDRQqx0Iw8vaWLLY.P5wuy4kXwMKeKiVd'
+    name: Tusks
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d4+4
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On an Evade Major Fail or worse, the crawler is also sent flying 10 feet away from the Boss and gains the Take Down debuff.</p>
+  - _id: CG4TOzVwJLpYwZ98
+    _key: '!actors.items!HDRQqx0Iw8vaWLLY.CG4TOzVwJLpYwZ98'
+    name: Pork Roll
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d8+4
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: oBsv5d0dxuUwYMEK
+    _key: '!actors.items!HDRQqx0Iw8vaWLLY.oBsv5d0dxuUwYMEK'
+    name: Notes
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Rolled Armor—Big Bill enjoys DR 4 from the front or sides, but only DR 1 on his unarmored backside.</p>
+prototypeToken:
+  name: Big-Bill-in-a-Blanket
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1744
+    category: bosses
+    slug: big-bill-in-a-blanket
+    url: https://pointmongo.com/browse/bosses/big-bill-in-a-blanket
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2036554Z'
+    needsRestat: false
+    missingFields: []

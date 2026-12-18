@@ -5,7 +5,7 @@ type: item
 img: icons/svg/item-bag.svg
 folder: IAic1C8xuCprLJVv
 system:
-  description: '<p><strong>Missing:</strong> slot, effects</p><p><em>Cozy but fragile bedroom slippers that let the wearer move silently.</em></p><p><strong>Type:</strong> Footwear</p><p>Super cozy bedroom slippers that allow the wearer to move silently. Not very durable or protective.</p><table><tbody><tr><th>Type</th><td>Footwear</td></tr></tbody></table><hr><p><em>Source: Community submission — Jay (Crawler #221). From <a href="https://pointmongo.com/browse/magic-items/slippers-of-shhhh">Point Mongo</a>.</em></p>'
+  description: '<p><em>Cozy but fragile bedroom slippers that let the wearer move silently.</em></p><p><strong>Type:</strong> Footwear</p><p>Super cozy bedroom slippers that allow the wearer to move silently. Not very durable or protective.</p><table><tbody><tr><th>Slot</th><td>Feet</td></tr><tr><th>Type</th><td>Footwear</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Stealth Skill</li></ul><hr><p><em>Source: Community submission — Jay (Crawler #221). From <a href="https://pointmongo.com/browse/magic-items/slippers-of-shhhh">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 191
@@ -16,8 +16,6 @@ flags:
     tags:
       - dcc-ccs
       - magic-items
-    updatedAt: '2026-09-03T16:29:38.8686061Z'
+    updatedAt: '2026-12-18T07:30:31.1066983Z'
     needsRestat: false
-    missingFields:
-      - slot
-      - effects
+    missingFields: []

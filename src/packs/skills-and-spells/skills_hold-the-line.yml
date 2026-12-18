@@ -1,0 +1,41 @@
+_id: LnlwqSt7jMMPbsNN
+_key: '!items!LnlwqSt7jMMPbsNN'
+name: Hold the Line
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Plant your shield and pull up to three foes'' attacks off your allies and onto yourself.</em></p><p>You’ve stood your ground in a burning stairwell with civilians behind you. You’ve stood your ground in a raid with four squishies behind you. Functionally, it’s the same job, and you’ve never once broken from it.</p><p>Once per day, as an Interrupt, make a Con-Opposed Skill Check against up to 3 foes within 10ft of you who have an announced Attack targeting an ally. On Success against a foe, redirect that Attack to yourself instead, reducing its damage by your Con Mod before DR applies.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — NovaArray. From <a href="https://pointmongo.com/browse/skills/hold-the-line">Point Mongo</a>.</em></p>'
+  governingStat: con
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: 10ft
+  cooldown: 30 Hours
+  limitations: Requires a Shield (same requirement as Shield Block).
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 3989JU64gQMP93pR
+      rankThreshold: 5
+      description: <p>Affects up to 5 foes, and the range increases to 15ft.</p>
+    - id: oeMWqJLzi4UUYrYU
+      rankThreshold: 10
+      description: <p>You may use this Skill without spending your Interrupt for the round, provided you haven’t used your Shield Block Interrupt yet this round. Weaving cooldowns is just something your hands know how to do now.</p>
+    - id: myQls0fcs69k3FuQ
+      rankThreshold: 15
+      description: <p>A foe that fails its Opposed Check against you cannot choose a different target for the remainder of the round, even on their own turn. Old habits — threat tables don’t reset just because the fight did.</p>
+flags:
+  point-mongo:
+    id: 1750
+    category: skills
+    slug: hold-the-line
+    url: https://pointmongo.com/browse/skills/hold-the-line
+    source: Community submission — NovaArray
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2311954Z'
+    needsRestat: false
+    missingFields: []

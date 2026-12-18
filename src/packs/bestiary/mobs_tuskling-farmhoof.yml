@@ -1,0 +1,92 @@
+_id: KWN8Hu60P4N6VYJk
+_key: '!actors!KWN8Hu60P4N6VYJk'
+name: Tuskling Farmhoof
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A compact, stubby-legged peasant of the Orcish Supremacy who fights with the gardening tools he farms with, and struggles to get back up.</em></p><p>Peasants sitting at the bottom of a feudal caste system that puts even Earth''s proud history of capitalist assholery to shame, Tuskling Farmhoofs spend their days toiling in the dirt of the Orcish Supremacy so the noble Knights and Courtesans of the oligarch class above them can spend their nights dispensing the profits of their labor on champagne fountains and orgies. C''est la vie.</p><p>Unlike the fat pigs who collect their taxes, Tuskling laborers are compact little bundles of muscle, who know their way around the gardening tools they use as weapons. So,  maybe watch your back when you''re on their turf.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/mobs/tuskling-farmhoof">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 2
+  size: Petite (3)
+  creatureType: Humanoid
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 2
+    max: 2
+  dr: 1
+  stats:
+    str:
+      value: 6
+    dex:
+      value: 2
+    con:
+      value: 4
+    int:
+      value: 2
+    cha:
+      value: 1
+items:
+  - _id: tK8clCIK5vqnL4TC
+    _key: '!actors.items!KWN8Hu60P4N6VYJk.tK8clCIK5vqnL4TC'
+    name: Gardening Hoe
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6+3
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: 0K1VExyYBIUQWsGc
+    _key: '!actors.items!KWN8Hu60P4N6VYJk.0K1VExyYBIUQWsGc'
+    name: Tie 'em Up
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 10ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: lS73BQhp1SvpxVOh
+    _key: '!actors.items!KWN8Hu60P4N6VYJk.lS73BQhp1SvpxVOh'
+    name: Notes
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Stubby Legs—If a Tuskling falls prone, it takes all of their movement to stand up.</p>
+prototypeToken:
+  name: Tuskling Farmhoof
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1742
+    category: mobs
+    slug: tuskling-farmhoof
+    url: https://pointmongo.com/browse/mobs/tuskling-farmhoof
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.1928508Z'
+    needsRestat: false
+    missingFields: []

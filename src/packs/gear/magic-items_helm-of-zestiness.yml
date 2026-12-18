@@ -1,0 +1,19 @@
+_id: h4ZHHI7mEWI911H5
+_key: '!items!h4ZHHI7mEWI911H5'
+name: helm of zestiness
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A helm in any hat shape you like that hands out zesty commentary and a lot of Charisma, as long as you keep saying "Spicy!"</em></p><p>can look like any kind of haberdashery you wish. It gives zesty commentary (ex. that was hot).</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Duration</th><td>N/A</td></tr><tr><th>Cooldown</th><td>N/A</td></tr><tr><th>Charges</th><td>N/A</td></tr><tr><th>Limitations</th><td>Every hr. you must say "Spicy!"  or the effects don''t do anything. When using chat you must put ":)" at the end of the message</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+13 to Cha</li><li>+5 AI favor</li></ul><hr><p><em>Source: Community submission — Cam R. (Crawler #80808). From <a href="https://pointmongo.com/browse/magic-items/helm-of-zestiness">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1741
+    category: magic-items
+    slug: helm-of-zestiness
+    url: https://pointmongo.com/browse/magic-items/helm-of-zestiness
+    source: 'Community submission — Cam R. (Crawler #80808)'
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.1450653Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,43 @@
+_id: iTyaeZV0SoGZQNhw
+_key: '!items!iTyaeZV0SoGZQNhw'
+name: Size Up
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> Mana cost</p><p><em>A rare spell that reads a mob''s stats and skills, and gets cheaper to cast as it ranks up.</em></p><p>A rare spell that gives detail about mobs, including their stats and skills. At level 1, its mana cost is equal to the level of the creature the spell targets times 2. Each level up decreases the mana cost by 10%, so that at level 10, the mana cost is equal to the target''s level, and at 15 the mana cost is equal to half the target''s level.</p><table><tbody><tr><th>Base damage</th><td>0</td></tr></tbody></table><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/spells/size-up">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 1
+  range: 50 ft.
+  duration: Instant
+  cooldown: ''
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: d8i7r8PH8XlCwOoh
+      rankThreshold: 5
+      description: <p>Provides more detailed information</p>
+    - id: RW9MkKiX3lqgllbN
+      rankThreshold: 10
+      description: <p>Provides more detailed information</p>
+    - id: 74iUKDxCoDLQEQ3r
+      rankThreshold: 15
+      description: <p>Provides more detailed information</p>
+flags:
+  point-mongo:
+    id: 1746
+    category: spells
+    slug: size-up
+    url: https://pointmongo.com/browse/spells/size-up
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2170223Z'
+    needsRestat: false
+    missingFields:
+      - Mana cost

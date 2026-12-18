@@ -1,0 +1,43 @@
+_id: PoGFttf0M6P8rJaY
+_key: '!items!PoGFttf0M6P8rJaY'
+name: Blood Patch
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> Mana cost</p><p><em>Spend some of your own Health to heal an ally and stop their bleeding.</em></p><p>Spend a health bar to restore d4 health bars to a target and remove bleeding effects.</p><table><tbody><tr><th>Limitations</th><td>This cannot be used if you do not have at least 1 more health bar than is necessary to cast.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/blood-patch">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 1
+  range: 10 ft
+  duration: ''
+  cooldown: ''
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 3PGHPPBZhcTjgMhb
+      rankThreshold: 5
+      description: <p>May sacrifice an additional health bar to increase healing to 2d4</p>
+    - id: fpZZ7dAwhZet30Nb
+      rankThreshold: 10
+      description: <p>Healed target also gains +d4 DR for remainder of combat</p>
+    - id: 0icUt6VknRnHKZ2n
+      rankThreshold: 15
+      description: <p>Healing is now d4+INT. Target is immune to further bleeding effects for duration of combat..</p>
+flags:
+  point-mongo:
+    id: 1747
+    category: spells
+    slug: blood-patch
+    url: https://pointmongo.com/browse/spells/blood-patch
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2179462Z'
+    needsRestat: false
+    missingFields:
+      - Mana cost

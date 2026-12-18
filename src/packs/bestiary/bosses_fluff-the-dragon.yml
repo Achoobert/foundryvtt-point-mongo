@@ -1,0 +1,92 @@
+_id: xI5UvHDLSWxnLP2V
+_key: '!actors!xI5UvHDLSWxnLP2V'
+name: Fluff the "Dragon"
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A Borough boss in a ten-foot patchwork dragon costume that breathes real fire, with someone wailing inside it.</em></p><p>Imagine training one of your primitive AI models on nothing but children''s television programming depictions of dragons and dinosaurs, and then asking it to design a 10 foot tall dragon costume that combines all the most awkward elements. That''s what Fluff looks like, with his too-long tail, slouched humanoid posture, and mismatched patchwork color scheme. At least until he opens his mouth and shows you his teeth.</p><p>Don''t underestimate ol'' Fluff - he is a borough boss, after all, and trust me when I say he breathes fire with the best of them.</p><p>Fluff is immune to bludgeoning damage, as all blunt attacks sink harmlessly into the fabric of his outer skin. He is also resistant to fire damage.</p><p>If a crawler is adjacent to Fluff any time after his health gets below half, they can faintly hear the muffled sounds of a man wailing from somewhere within the monstrous costume.</p><p>Clues:</p><p>-Scorch marks around the door to the Borough Boss area warn of a fire attack</p><p>-Posters and set props incorporated into the walls of the hallway hint to the Boss''s theme</p><p>-During combat, Fluff''s throat glows slightly red when he stretches for his Bite attack, giving a hint to observant crawlers on disabling his fire attack.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/bosses/fluff-the-dragon">Point Mongo</a>.</em></p>'
+  mobTier: borough
+  level: 12
+  size: Large (5)
+  creatureType: Patchwork
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 16
+    max: 16
+  dr: 1
+  stats:
+    str:
+      value: 18
+    dex:
+      value: 12
+    con:
+      value: 24
+    int:
+      value: 8
+    cha:
+      value: 20
+items:
+  - _id: sbhGBL07oUWdugXA
+    _key: '!actors.items!xI5UvHDLSWxnLP2V.sbhGBL07oUWdugXA'
+    name: Dragon Breath™
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 4d6+5
+      damageType: fire
+      range: 25ft line
+      isArea: true
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On an Evade Major Fail or worse, the crawler gains the Burned debuff</p>
+  - _id: vCmkb1IyrsqtBHEw
+    _key: '!actors.items!xI5UvHDLSWxnLP2V.vCmkb1IyrsqtBHEw'
+    name: A Little Bite
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d10+4
+      damageType: piercing
+      range: 15ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Fragile SFX–Fluff can stretch his neck up to 15ft away to take a bite out of a crawler. His neck specifically can be targeted on rounds where he makes a Bite attack, and if hit by an edged weapon, a rip in the fabric of his throat disables his Dragon Breath™ attack.</p>
+  - _id: 1NhoI3uvda6flpRs
+    _key: '!actors.items!xI5UvHDLSWxnLP2V.1NhoI3uvda6flpRs'
+    name: Dragon Tale
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 2d6+4
+      damageType: bludgeoning
+      range: 10ft.
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On an Evade Major Fail or worse, a crawler hit with this attack is also sent flying 10 feet away and gains the Take Down debuff.</p>
+prototypeToken:
+  name: Fluff the "Dragon"
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1745
+    category: bosses
+    slug: fluff-the-dragon
+    url: https://pointmongo.com/browse/bosses/fluff-the-dragon
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2047332Z'
+    needsRestat: false
+    missingFields: []

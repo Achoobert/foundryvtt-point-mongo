@@ -1,0 +1,43 @@
+_id: 749NlK0R0rJFKY6X
+_key: '!items!749NlK0R0rJFKY6X'
+name: Eight-legged Grapple Trap
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> Mana cost</p><p><em>Conjure a hidden circle on the ground where a trapdoor spider waits for the first one to step on it.</em></p><p>"Step into my parlour."</p><p>Cast this spell on a location to conjure a trap that generates a 5ft diameter circle virtually indistinguishable from the surrounding ground. The first unit to step on that circle triggers this trap. Roll a spell attack versus their evade. On success they are ambushed by a trapdoor spider that bites them dealing 1d6 piercing and 1d6+int poison damage. On great success or better they are poisoned.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/eight-legged-grapple-trap">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 1
+  range: 30 ft
+  duration: 30 hours or until triggered
+  cooldown: 5 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: Pf1UI3m2papn4HdI
+      rankThreshold: 5
+      description: <p>Target is held for 1 round.</p>
+    - id: x6ZacvBi2rn5j1NT
+      rankThreshold: 10
+      description: <p>Target is held and takes an additional 2d6 damage per round (half piercing/half poison) while held until they escape.</p>
+    - id: fJdyHl4NcmEPaSNh
+      rankThreshold: 15
+      description: <p>Trap is 10ft diameter. On great success the target is pulled into the pit with the spider and suffers disadvantage to escape attempts.</p>
+flags:
+  point-mongo:
+    id: 1748
+    category: spells
+    slug: eight-legged-grapple-trap
+    url: https://pointmongo.com/browse/spells/eight-legged-grapple-trap
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2198378Z'
+    needsRestat: false
+    missingFields:
+      - Mana cost

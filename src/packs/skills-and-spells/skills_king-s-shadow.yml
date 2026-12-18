@@ -1,0 +1,41 @@
+_id: CIyaQe64oxanoy6q
+_key: '!items!CIyaQe64oxanoy6q'
+name: King's Shadow
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Study a target from the sidelines, then ask the GM one question about them, even something they don''t know themselves.</em></p><p>You''ve spent your entire life standing next to people who were praised more, loved more, and celebrated more than you. Eventually, you learned something important:</p><p>Heroes are easiest to understand from the shadows.</p><p>Make a Opposed King''s Shadow check against the target''s CHA after observing a person for at least Two Rounds in combat or 1 minute outside of combat.</p><p>On a success, ask the GM one question about the target. This can include things they may not know about themselves.</p><table><tbody><tr><th>Category</th><td>Utility</td></tr></tbody></table><hr><p><em>Source: Community submission — NovaArray. From <a href="https://pointmongo.com/browse/skills/king-s-shadow">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: Line of Sight
+  cooldown: N/A
+  limitations: ''
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 0LZn3hRu1kxnfYLB
+      rankThreshold: 5
+      description: <p>Whenever you successfully analyze a target with King's Shadow, gain +1 on your first opposed roll against them.</p>
+    - id: kCDqkLyMq06CpN0y
+      rankThreshold: 10
+      description: '<p>You instinctively identify leaders and champions. After observing a group, you automatically know:  Who is in charge. Who thinks they should be in charge. Who everyone fears.</p>'
+    - id: 0C4F5EMiVTT0y6J2
+      rankThreshold: 15
+      description: '<p>You''ve spent your life studying people who believed themselves superior.  Choose a target you''ve successfully analyzed.  Once per encounter you may declare:  "There it is."  Reveal a weakness you noticed.  For one round:  You and allies gain +1 damage against the target. OR allies gain Advantage on social rolls targeting that weakness.</p>'
+flags:
+  point-mongo:
+    id: 1749
+    category: skills
+    slug: king-s-shadow
+    url: https://pointmongo.com/browse/skills/king-s-shadow
+    source: Community submission — NovaArray
+    tags: []
+    updatedAt: '2026-12-18T07:30:31.2300555Z'
+    needsRestat: false
+    missingFields: []
