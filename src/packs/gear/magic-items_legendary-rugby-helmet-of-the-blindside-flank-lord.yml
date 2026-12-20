@@ -1,0 +1,19 @@
+_id: 6ki03IjHNZSP8EPN
+_key: '!items!6ki03IjHNZSP8EPN'
+name: Legendary rugby helmet of The blindside flank-Lord
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A musty leather rugby helmet that lets you Rush across the room, slamming through everything in a line.</em></p><p>This musty leather helmet was designed to make sure that you were able to crush the line and they won''t see it coming.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Dex</li><li>+3 Ambush</li><li>Gain Rush skill while equipped</li><li>Rush:  You bolt across the room and slam through each entity in the way. [Rank = Floor Number] + Dex to hit, 1d12 Bludgeoning, 2d10+3ft Line, then you gain the Fatigued Debuff. Critical Fail on a Natural 4 or less. Cooldown: 30 hours. Add 1d at Rank 5, 10, and 15. Rank only increases by Floor.</li></ul><hr><p><em>Source: Community submission — Y0URM4J15TY. From <a href="https://pointmongo.com/browse/magic-items/legendary-rugby-helmet-of-the-blindside-flank-lord">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1754
+    category: magic-items
+    slug: legendary-rugby-helmet-of-the-blindside-flank-lord
+    url: https://pointmongo.com/browse/magic-items/legendary-rugby-helmet-of-the-blindside-flank-lord
+    source: Community submission — Y0URM4J15TY
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2445111Z'
+    needsRestat: false
+    missingFields: []

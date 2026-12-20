@@ -1,0 +1,92 @@
+_id: GISr8hTvjobatKlq
+_key: '!actors!GISr8hTvjobatKlq'
+name: Goblin - War Chieftain
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>The biggest, meanest goblin in the tribe, with a war axe, a sweeping cleave and a war cry that frightens crawlers.</em></p><p>You don''t become a goblin war chieftain through democratic elections, community outreach or a particularly convincing LinkedIn profile. You become one by being the biggest, meanest bastard in the tribe and introducing anyone who disagrees to the business end of your axe.</p><p>This walking mountain of green testosterone commands the local goblin military, and unlike his cowardly little subordinates, he''s actually looking forward to meeting you.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/bosses/goblin-war-chieftain">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 9
+  size: Medium (4)
+  creatureType: Goblinoid
+  move: '25'
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 18
+    dex:
+      value: 6
+    con:
+      value: 16
+    int:
+      value: 5
+    cha:
+      value: 7
+items:
+  - _id: hmSMoAuB1FpPtdgQ
+    _key: '!actors.items!GISr8hTvjobatKlq.hmSMoAuB1FpPtdgQ'
+    name: Chieftain's War Axe
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d12+5
+      damageType: slashing
+      range: 5 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: OWrBUnlLMU7CTASh
+    _key: '!actors.items!GISr8hTvjobatKlq.OWrBUnlLMU7CTASh'
+    name: Sweeping Cleave
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d12+5
+      damageType: slashing
+      range: 5ft Radius
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Targets all Crawlers within 5 ft.</p>
+  - _id: PjC2LwCq31M1bGXR
+    _key: '!actors.items!GISr8hTvjobatKlq.PjC2LwCq31M1bGXR'
+    name: Chieftain's War Cry
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d6+3
+      damageType: ''
+      range: 15 ft Blast Radius centred on Self
+      isArea: true
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Sonic damage. Damage excludes allied Goblins. On an Evade of a Major fail or worse the Target gains the Frightened Debuff.</p>
+prototypeToken:
+  name: Goblin - War Chieftain
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1762
+    category: bosses
+    slug: goblin-war-chieftain
+    url: https://pointmongo.com/browse/bosses/goblin-war-chieftain
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.271525Z'
+    needsRestat: false
+    missingFields: []

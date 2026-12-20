@@ -1,0 +1,24 @@
+_id: VCbIPvskuAqd2AUD
+_key: '!items!VCbIPvskuAqd2AUD'
+name: Morally Injurious Physicker
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue/Paladin class for the burned-out nurse who heals with one hand and hits back with the other.</em></p><p>Do no harm….at first.</p><p>But eventually, break them all.</p><p>You’ve taken all the abuse from every shift and still made sure that Drunk Billy got his meds on time.</p><p>But when an alien TV show decided to level the hospital right after you poured another 18 hour, soul-sucking shift into it, you decided it was time to start hitting back. After all, Drunk Billy won’t be needing those meds anymore.</p><table><tbody><tr><th>DR</th><td>1</td></tr><tr><th>Prerequisites</th><td>- Heal at least 40 HB of OTHER CRAWLERS health,  Cause at least 40 damage to mobs, Int 12, Dex 10, Con 10</td></tr><tr><th>Crafting table</th><td>Tier 1 Writing table</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 INT</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Mind Tickle</li><li>+1 Heal Others</li><li>+1 Writing Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Crawler Book of the Floor Club <em>(moderate)</em></li><li>Can be a member of both club Vanquisher and Desperado Club (must be earned separately) <em>(moderate)</em></li><li>+1 DR <em>(moderate)</em></li><li>resistance to psychic damage <em>(extreme)</em></li><li>Double damage for psychic or slashing for a single round <em>(major)</em></li><li>Swap Con with INT for determining HB value <em>(major)</em></li><li>Buff the party with regeneration once per day <em>(major)</em></li><li>Add +1 HB per heal with Heal Others <em>(moderate)</em></li><li>when using first action to heal other, and second action to deal damage, add 1HB to heal and 1 HB to damage if both actions are successful <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Vulnerable to necrotic damage <em>(2 pt)</em></li><li>-1 penalty when negotiating prices, and  5% decrease in gold from government / organizations <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Bhorgia. From <a href="https://pointmongo.com/browse/classes/morally-injurious-physicker">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+    - Paladin
+  prerequisites: '- Heal at least 40 HB of OTHER CRAWLERS health,  Cause at least 40 damage to mobs, Int 12, Dex 10, Con 10'
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1752
+    category: classes
+    slug: morally-injurious-physicker
+    url: https://pointmongo.com/browse/classes/morally-injurious-physicker
+    source: Community submission — Bhorgia
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.1055336Z'
+    needsRestat: false
+    missingFields: []

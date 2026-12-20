@@ -1,0 +1,23 @@
+_id: QmdAaIWkVl8jrq0l
+_key: '!items!QmdAaIWkVl8jrq0l'
+name: Sheol-touched
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Humanoids with a demon somewhere in the family tree: immune to fire, marked by horns or hooves, and unwelcome among celestials.</em></p><p>These humanoids have the taint of Sheol somewhere deep in their bloodlines. Whether it''s an ill-fated liaison with a lesser demon or the machinations of one of Sheol''s princes, the seed of Sheol courses through their veins. That tends to make them poorly received by celestial creatures, but also comes with an array of neat benefits.</p><p>For instance, they''re pretty much immune to fire and cannot be burned. Even Sheol fire doesn''t immediately kill them. They are always marked with some indicator of their fiendish heritage, be it horns or a tail, or hooves, or almost shark-like skin. There''s no mistaking the spawn of Sheol when you see them.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 to be distributed between strength, dexterity, and constitution at your discretion</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 deception skill</li><li>+2 intimidate skill OR lockpicking skill</li><li>+1 regeneration skill</li></ul><p><strong>Benefits</strong></p><ul><li>desperado club access <em>(minor)</em></li><li>advantage to charisma based checks and intimidate checks when dealing with demonic creatures with level =[level+Cha mod] or lower <em>(moderate)</em></li><li>immunity to fire damage <em>(major)</em></li><li>resistance to Sheol Fire <em>(major)</em></li><li>[con mod] times per day may inflict d6+int+F fire damage to an enemy that has just dealt damage to you. <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>no access to club vanquisher <em>(1 pt)</em></li><li>cannot worship any gods <em>(1 pt)</em></li><li>disadvantage on cha-based checks with celestial creatures <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/sheol-touched">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1757
+    category: races
+    slug: sheol-touched
+    url: https://pointmongo.com/browse/races/sheol-touched
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2504176Z'
+    needsRestat: false
+    missingFields: []

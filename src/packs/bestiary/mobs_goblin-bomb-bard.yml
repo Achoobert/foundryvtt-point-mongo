@@ -1,0 +1,92 @@
+_id: vULzhRggzhTh5hWT
+_key: '!actors!vULzhRggzhTh5hWT'
+name: Goblin - Bomb Bard
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>An unhinged goblin bomber that blasts crawlers right out of their footwear and never, ever runs.</em></p><p>These bastards are more unhinged and sadistic than those guys who couldn''t pass the psych exam to join the military. They specialize in devastating ranged attacks capable of blasting a crawler right out of their footwear. Any Bomb Bard that still has over half of its fingers intact has survived its own recklessness long enough to be treated as an extreme danger.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/mobs/goblin-bomb-bard">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 4
+  size: Petite (3)
+  creatureType: Goblinoid
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 4
+    max: 4
+  dr: 1
+  stats:
+    str:
+      value: 2
+    dex:
+      value: 6
+    con:
+      value: 3
+    int:
+      value: 5
+    cha:
+      value: 1
+items:
+  - _id: twwTw7cMT2s7vepJ
+    _key: '!actors.items!vULzhRggzhTh5hWT.twwTw7cMT2s7vepJ'
+    name: Banger-Sphere
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d8+3
+      damageType: bludgeoning
+      range: 5 ft Blast Radius, 5 ft Splash Radius
+      isArea: true
+      splash: true
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: p5CDpHOHeEZn0AhO
+    _key: '!actors.items!vULzhRggzhTh5hWT.p5CDpHOHeEZn0AhO'
+    name: Goblin Smoke Bomb
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 20 ft Radius
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Imposes Disadvantage on Attacks to all within Area of Effect.</p>
+  - _id: SQDFfqFsh3nHcZHD
+    _key: '!actors.items!vULzhRggzhTh5hWT.SQDFfqFsh3nHcZHD'
+    name: Go Out With a BANG
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: N/A
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Will refuse to flee from a battle for any reason. They will die before they would flee.</p>
+prototypeToken:
+  name: Goblin - Bomb Bard
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1760
+    category: mobs
+    slug: goblin-bomb-bard
+    url: https://pointmongo.com/browse/mobs/goblin-bomb-bard
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2558507Z'
+    needsRestat: false
+    missingFields: []

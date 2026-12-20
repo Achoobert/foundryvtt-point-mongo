@@ -1,0 +1,92 @@
+_id: absAygTzNlf1Dazv
+_key: '!actors!absAygTzNlf1Dazv'
+name: Goblin - Basic
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>The Ol'' Reliable of fantasy mobs: a weak but crafty goblin with a pineapple-topped club, who runs once half its friends are dead.</em></p><p>The Ol'' Reliable of fantasy mobs: The Goblin. The lowest of the Goblinoid pantheon but in spite of their weakness they are god damn crafty with their scrappy fabrications.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/mobs/goblin-basic">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 2
+  size: Petite (3)
+  creatureType: Goblinoid
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 2
+    max: 2
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 3
+    con:
+      value: 3
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: yoJytaevxZs3dtLS
+    _key: '!actors.items!absAygTzNlf1Dazv.yoJytaevxZs3dtLS'
+    name: Cowardly
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: N/A
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>When at least half of its fellow goblins have been killed, the goblin will attempt to flee</p>
+  - _id: GWKJzNIoUKTpYeU4
+    _key: '!actors.items!absAygTzNlf1Dazv.GWKJzNIoUKTpYeU4'
+    name: Pineapple Club
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6+2
+      damageType: bludgeoning
+      range: melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Flip 1d2, on a 1 the pineapple falls off and the pineapple falls off downgrading to a shitty club.</p>
+  - _id: wOxpbpGcuvCG59NN
+    _key: '!actors.items!absAygTzNlf1Dazv.wOxpbpGcuvCG59NN'
+    name: Shitty Club
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d4+2
+      damageType: bludgeoning
+      range: melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: Goblin - Basic
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1758
+    category: mobs
+    slug: goblin-basic
+    url: https://pointmongo.com/browse/mobs/goblin-basic
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2533697Z'
+    needsRestat: false
+    missingFields: []

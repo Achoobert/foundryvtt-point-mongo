@@ -1,0 +1,19 @@
+_id: Yh0bKuwK5a96Y7eQ
+_key: '!items!Yh0bKuwK5a96Y7eQ'
+name: Crown of Lies
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A crown for liars that sharpens your wits and your Deception, and crumbles to dust if you lie when asked a question.</em></p><p>Here this is for you, you filthy liar. This will make sure everyone knows what a terrible person you are. Maybe you think it’s okay to lie to them but don''t ever lie to me again.</p><p>This item gives +3 to intelligence, or does it? It also gives +3 to the “I am a terrible liar person” skill. Okay it gives +3 to the deception skill. And I don’t know, resistance to fire damage. Because your pants are on fire. Liar.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Limitations</th><td>If you are ever asked a question you can only speak the truth, insofar as you know it. Or this item crumbles to dust. You can also not speak, we will all enjoy the silence.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 to Intelligence</li><li>+3 to Deception</li><li>Resistance to Fire damage</li></ul><hr><p><em>Source: Community submission — Crawler #361384. From <a href="https://pointmongo.com/browse/magic-items/crown-of-lies">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1755
+    category: magic-items
+    slug: crown-of-lies
+    url: https://pointmongo.com/browse/magic-items/crown-of-lies
+    source: 'Community submission — Crawler #361384'
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2457157Z'
+    needsRestat: false
+    missingFields: []

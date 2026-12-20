@@ -1,0 +1,93 @@
+_id: 5WxUNRNZwfeoNWIb
+_key: '!actors!5WxUNRNZwfeoNWIb'
+name: Goblin - Shaman/Shamanka
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><strong>Missing:</strong> boss tier</p><p><em>The humorless spiritual leader of a goblin clan, slinging spirit bolts and witchfire and patching up its goblins.</em></p><p>Shamans and Shamanka serve as the humorless leaders of goblin clans, outranked only by a War Chieftain or Warlord. To earn their title, graduates must choose two out of three acts involving their own parents. To have sex with, cook, or eat them ... most skip cooking.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/bosses/goblin-shaman-shamanka">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 7
+  size: Petite (3)
+  creatureType: Goblinoid
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 7
+    max: 7
+  dr: 1
+  stats:
+    str:
+      value: 1
+    dex:
+      value: 3
+    con:
+      value: 6
+    int:
+      value: 10
+    cha:
+      value: 6
+items:
+  - _id: RqcYr8lPX6NSIJTZ
+    _key: '!actors.items!5WxUNRNZwfeoNWIb.RqcYr8lPX6NSIJTZ'
+    name: Spirit Bolt
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d6+4
+      damageType: necrotic
+      range: 60 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: TXgq7NovREz3idV5
+    _key: '!actors.items!5WxUNRNZwfeoNWIb.TXgq7NovREz3idV5'
+    name: Witchfire
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d4+4
+      damageType: fire
+      range: 30 ft Range, 10 ft Blast Radius
+      isArea: true
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On Evade of Major Fail or worse the target gains the Burning Debuff.</p>
+  - _id: EK4HBq6byOnKu0GS
+    _key: '!actors.items!5WxUNRNZwfeoNWIb.EK4HBq6byOnKu0GS'
+    name: Ancestral Healing
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: 30 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: '<p>Action: Restore 2 Health Bars to an allied Goblin within 30 ft. Limited to 3 uses per encounter.</p>'
+prototypeToken:
+  name: Goblin - Shaman/Shamanka
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1761
+    category: bosses
+    slug: goblin-shaman-shamanka
+    url: https://pointmongo.com/browse/bosses/goblin-shaman-shamanka
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2703836Z'
+    needsRestat: false
+    missingFields:
+      - boss tier

@@ -1,0 +1,24 @@
+_id: nBH5Jn82sCg2NA9v
+_key: '!items!nBH5Jn82sCg2NA9v'
+name: Circus Strong Man
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Monk/Bard class that wrestles, throws and poses, captivating enemies with feats of ludicrous strength.</em></p><p>Every circus across the universe has a few things in common. They all have people performing dangerous acts in high places. They all have animals that would kill their trainers in a second in the wild. There are always way too many clowns. And they all have some guy performing acts of ludicrous strength.</p><p>Usually these feats of strength are an illusion, but within enhancement zones they''re actually impressive things like juggling spacecraft using only your feet or throwing a small building a considerable distance. These strongmen are the sweethearts of the circus. They are adored by their audiences and cast members alike. They pick things up and put them down and they look darn good doing it.</p><table><tbody><tr><th>Prerequisites</th><td>Minimum Str 30 after build out. Minimum Cha 25 after build out.</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 strength</li><li>+3 constitution</li><li>+4 charisma</li><li>-4 intelligence</li><li>-2 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 wrasslin skill</li><li>+3 throw skill</li><li>+3 performance skill</li></ul><p><strong>Benefits</strong></p><ul><li>double Strength mod when using Wrasslin against an enemy with no allies within 10 feet. <em>(moderate)</em></li><li>respectable muscles benefit - add str mod in addition to cha mod for performance checks not involving singing or instruments <em>(moderate)</em></li><li>once per day you may roll a performance check against enemies within 30 ft to captivate them into watching you for up to [CHA mod] rounds. <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>all spells cost +3 mana <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/circus-strong-man">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Monk
+    - Bard
+  prerequisites: Minimum Str 30 after build out. Minimum Cha 25 after build out.
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1753
+    category: classes
+    slug: circus-strong-man
+    url: https://pointmongo.com/browse/classes/circus-strong-man
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.1655417Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 7bT2ssk6iyUdDW0F
+_key: '!items!7bT2ssk6iyUdDW0F'
+name: Tressym
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Small winged cats, smarter than most humans and magical besides: everything a house cat wishes it were.</em></p><p>While cats see themselves as the peak of Earthly evolution, thumbs be damned, the Tressym is everything they wish they were. Tressym have wings, making them terrifying predators for smaller creatures. They are smarter than most humans, making them genuinely superior on an objective level. And they''re magical.</p><p>So, yeah,  maybe don''t underestimate them.</p><table><tbody><tr><th>Size</th><td>Small (2)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 intelligence</li><li>+3 dexterity</li><li>+3 charisma</li><li>-3 strength</li><li>-1 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 astral paw spell</li><li>+2 magic missile spell</li></ul><p><strong>Benefits</strong></p><ul><li>advantage to advancement rolls for magic missile and astral paw <em>(moderate)</em></li><li>small size <em>(major)</em></li><li>fly up to your total dexterity in feet every hour <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage to attack rolls with melee weapons <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/tressym">Point Mongo</a>.</em></p>'
+  size: Small (2)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1756
+    category: races
+    slug: tressym
+    url: https://pointmongo.com/browse/races/tressym
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-19T19:30:24.2493356Z'
+    needsRestat: false
+    missingFields: []
