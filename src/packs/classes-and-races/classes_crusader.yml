@@ -1,0 +1,24 @@
+_id: wf5mp4JgskUd5gio
+_key: '!items!wf5mp4JgskUd5gio'
+name: Crusader
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Paladin/Cleric class of sword, smite and holy aura, with Paladin spells that cost less Mana.</em></p><p>Champions of faith who kill in the name of their religion are nothing new to the galaxy, but the way the Crusaders of Earth did it is something so unique it puts to shame what anyone else has ever done. The Crusader cares not about background, status, age, wealth…they care only about killing anyone who doesn''t believe in their version of God.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Strength</li><li>+2 Constitution</li><li>+2 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Longsword Skill</li><li>+2 Paladin''s Smite Spell</li><li>+2 Holy Aura Spell</li><li>+2 Heal Others Spell</li><li>+2 Bulwark of Faith Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Divine Conduit: Spells designated as Favored: Paladin cost 2 less Mana to cast, to a minimum of 1 Mana. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/crusader">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Paladin
+    - Cleric
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1766
+    category: classes
+    slug: crusader
+    url: https://pointmongo.com/browse/classes/crusader
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8478971Z'
+    needsRestat: false
+    missingFields: []

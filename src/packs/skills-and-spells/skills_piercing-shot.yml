@@ -1,0 +1,41 @@
+_id: ZO9FDfHWkUesJzMe
+_key: '!items!ZO9FDfHWkUesJzMe'
+name: Piercing Shot
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>An armor-piercing ranged shot that goes through a target''s defenses as if they were paper.</em></p><p>You fire your weapon, piercing through your target''s defenses as if they were paper.</p><p>This is considered Armor-Piercing.</p><table><tbody><tr><th>Category</th><td>Ranged Attack</td></tr><tr><th>Base damage</th><td>1d12 + DEX Mod Piercing damage</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/piercing-shot">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: ranged
+  isPassive: false
+  range: 30 feet
+  cooldown: 2 Rounds
+  limitations: This may only be used with a ranged weapon.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: mvT6B9E5pVIV9aA1
+      rankThreshold: 5
+      description: <p>Add +1d12 base damage.</p>
+    - id: sUloOhvAdGxmWF1T
+      rankThreshold: 10
+      description: <p>Add +1d12 base damage.</p>
+    - id: alNI1elbUOD23sXH
+      rankThreshold: 15
+      description: <p>Add +1d12 base damage.</p>
+flags:
+  point-mongo:
+    id: 1790
+    category: skills
+    slug: piercing-shot
+    url: https://pointmongo.com/browse/skills/piercing-shot
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.0019955Z'
+    needsRestat: false
+    missingFields: []

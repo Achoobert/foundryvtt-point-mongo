@@ -1,0 +1,20 @@
+_id: 5tfxdCnRoZSgQfo5
+_key: '!items!5tfxdCnRoZSgQfo5'
+name: Cursed Cosmic Buff Potion
+type: item
+img: icons/svg/item-bag.svg
+folder: 7UV7PbEPSkb0XNJr
+system:
+  description: '<p><strong>Missing:</strong> item type</p><p><em>A dark, frothy potion that raises a random stat by 10 and spoils fast, and on the tutorial floors it curses you with a random race.</em></p><p>Warning: This item has a short shelf life.</p><p>This item will expire shortly after it was generated. In other words, this isn’t something you can hoard. Don’t be a wuss. Drink it now.</p><p>Warning: If a Crawler who has not yet reached Floor 3 drinks this potion, it will curse that crawler to have their Race selection randomized. This means the crawler will not be able to select their own race and will instead have one randomly assigned. Races eligible for random assignment are not restricted by normal prerequisite conditions.</p><p>Drinking this dark, frothy potion will immediately raise one random stat by 10 points. This increase does not count toward normal stat buff potion limits.</p><table><tbody><tr><th>Slot</th><td>N/A</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>Cursed: inflicts the crawler with an unremovable curse that randomizes their race upon descending to Floor 3.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10 to one random stat</li></ul><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/potions/cursed-cosmic-buff-potion">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1809
+    category: potions
+    slug: cursed-cosmic-buff-potion
+    url: https://pointmongo.com/browse/potions/cursed-cosmic-buff-potion
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9697201Z'
+    needsRestat: false
+    missingFields:
+      - item type

@@ -1,0 +1,43 @@
+_id: kLGVkZszrKLflV1g
+_key: '!items!kLGVkZszrKLflV1g'
+name: Divine Comfort
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A Cleric''s burst of healing for you and every ally nearby, usable as an Interrupt.</em></p><p><em>Blessed are the wounded, for they shall receive complimentary healthcare.</em></p><p>Channel divine energy into a comforting wave of restorative magic, soothing the wounds of yourself and your nearby companions.</p><table><tbody><tr><th>Base damage</th><td>Heal 1d2 Health Bar slots</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>Only affects the caster and allies.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/spells/divine-comfort">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 12
+  range: 20-foot Burst radius, centered on caster
+  duration: Instant
+  cooldown: 3 Rounds
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Cleric
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: JEx9ca5M57rcWP0Z
+      rankThreshold: 5
+      description: <p>Increase healing to 1d4 Health Bar slots.</p>
+    - id: hatfw9v1fkrNyFPv
+      rankThreshold: 10
+      description: <p>Increase Burst radius to 30 feet.</p>
+    - id: jv5lrl8hz461QRqX
+      rankThreshold: 15
+      description: <p>Increase healing to 1d6 Health Bar slots.</p>
+flags:
+  point-mongo:
+    id: 1781
+    category: spells
+    slug: divine-comfort
+    url: https://pointmongo.com/browse/spells/divine-comfort
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.9616061Z'
+    needsRestat: false
+    missingFields: []

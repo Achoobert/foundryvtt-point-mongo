@@ -1,0 +1,19 @@
+_id: pGC14FtqWLoFvpE8
+_key: '!items!pGC14FtqWLoFvpE8'
+name: Enchanted Helm of Robust Healing
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A shining helm for patching up allies on the battlefield, and the Strength to cause injuries of your own.</em></p><p>This shining steel helm is a Gold tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +5 Strength, +1 First Aid Skill.  This helm allows the wearer to treat their allies'' injuries on the battlefield, and the accompanying strength boost should allow them to cause some injuries of their own for good measure.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 First Aid Skill</li><li>+5 Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-robust-healing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1825
+    category: magic-items
+    slug: enchanted-helm-of-robust-healing
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-robust-healing
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9953204Z'
+    needsRestat: false
+    missingFields: []

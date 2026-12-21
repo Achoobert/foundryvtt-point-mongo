@@ -1,0 +1,19 @@
+_id: oonglD9KJEaeVA0N
+_key: '!items!oonglD9KJEaeVA0N'
+name: Enchanted Helm of Value Assessment
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A steel helm for haggling with dungeon merchants: an eye for value and a lot of Charisma.</em></p><p>This steel helm is a Gold tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +1 Determine Value Skill, +5 Charisma.  The Charisma buff attached to this helm should help you in your negotiations with merchants in the World Dungeon, up to a point.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Determine Value Skill</li><li>+5 Charisma</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-value-assessment">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1829
+    category: magic-items
+    slug: enchanted-helm-of-value-assessment
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-value-assessment
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9993379Z'
+    needsRestat: false
+    missingFields: []

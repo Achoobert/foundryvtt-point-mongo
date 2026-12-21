@@ -1,0 +1,23 @@
+_id: GxTSHNhL23buaxo3
+_key: '!items!GxTSHNhL23buaxo3'
+name: Ursine
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Bear-folk whose surviving clerics rebuilt their society into a repressed, rule-bound would-be utopia.</em></p><p>"Hoo boy. An Ursine. So there are bears, which are the vicious, brutal-yet-somehow-cuddly creatures we all know and love. And then there are the Ursine. They’re 49% bear, 51% racist uncle who works for the IRS and has to hide his erection when he prepares for an audit.</p><p>...</p><p>If repressed sexuality and caged instinct was, err, bearified, you would get the Ursine. After Scolopendra’s destruction, the only surviving Ursine were the clerics. That resulted in the formerly-brutal society evolving into something like that town from the movie Footloose. They want a utopia. If you don’t look at the fraying edges, it’s clear they’ve somewhat succeeded."</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Strength</li><li>+5 Constitution</li><li>-2 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Climb, Slice, Powerful Strike, Acute Ears, and Tracking</li><li>+1 Religion</li></ul><p><strong>Benefits</strong></p><ul><li>Can see in total darkness <em>(minor)</em></li><li>Powerful Strike skill can be activated with Slice attacks <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Must worship a deity <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/races/ursine">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1807
+    category: races
+    slug: ursine
+    url: https://pointmongo.com/browse/races/ursine
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-20T20:23:30.1540269Z'
+    needsRestat: false
+    missingFields: []

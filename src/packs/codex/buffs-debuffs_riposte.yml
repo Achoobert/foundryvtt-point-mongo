@@ -1,0 +1,23 @@
+_id: nO3rgEnvBDTnwvFn
+_key: '!journal!nO3rgEnvBDTnwvFn'
+name: Riposte
+folder: th0EqN4kb6te4jni
+pages:
+  - _id: LUjiuydfQKLEGazc
+    _key: '!journal.pages!nO3rgEnvBDTnwvFn.LUjiuydfQKLEGazc'
+    name: Riposte
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Evade an attack for free, then counterattack right away with a Dexterity weapon.</em></p><p><em>Parry this, you filthy casual</em></p><p>While under the effects of Riposte, you may attempt an Evade Check without spending an Action. You must still successfully roll to Evade the incoming Attack. After successfully Evading an enemy''s Attack, you may immediately counterattack that enemy if you are wielding a Dexterity-based weapon, provided the enemy is within its normal range. The counterattack does not cost an Action and you may only Riposte an enemy once per Round.</p><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/buffs-debuffs/riposte">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1797
+    category: buffs-debuffs
+    slug: riposte
+    url: https://pointmongo.com/browse/buffs-debuffs/riposte
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.0301059Z'
+    needsRestat: false
+    missingFields: []

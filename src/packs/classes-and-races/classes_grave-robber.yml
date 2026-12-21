@@ -1,0 +1,23 @@
+_id: 5eaXjZ5M6npFMzMH
+_key: '!items!5eaXjZ5M6npFMzMH'
+name: Grave Robber
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue class of daggers and lockpicks that squeezes extra gold and junk out of every corpse it loots.</em></p><p>Do you remember when Great Gam-Gam passed away leaving you nothing in her will and all of her riches and worldly possessions went to Mister Fawkes, the 60-year-old Parrot? You had no qualms about digging up the old bird (Gam-Gam, not Fawkes) to pilfer her priceless necklace then, and you shouldn''t feel bad about it now! The dead in the Dungeon literally just leave all sorts of amazing things lying around if you''re not afraid to get your hands dirty.</p><table><tbody><tr><th>Build points</th><td>32</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Dexterity</li><li>+3 Intelligence</li><li>-4 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Dagger Skill</li><li>+1 Rapier Skill</li><li>+2 Lockpicking Skill</li><li>+2 Detect Traps Skill</li><li>+2 Flashing Daggers Spell</li><li>+2 Shadow Fade Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Grave Goods: Whenever you loot the corpse of a Mob, you gain an additional 2 gold and one Miscellaneous Junk (as determined by your GM). Previously looted corpses do not provide additional rewards. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/grave-robber">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1768
+    category: classes
+    slug: grave-robber
+    url: https://pointmongo.com/browse/classes/grave-robber
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8497964Z'
+    needsRestat: false
+    missingFields: []

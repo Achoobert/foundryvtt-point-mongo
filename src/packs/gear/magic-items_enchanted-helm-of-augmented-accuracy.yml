@@ -1,0 +1,19 @@
+_id: atWogxYwXV8ZOYU0
+_key: '!items!atWogxYwXV8ZOYU0'
+name: Enchanted Helm of Augmented Accuracy
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A leather-banded helm that steadies your aim and toughens you up a little.</em></p><p>This leather banded steel helm is a Platinum tier enchanted item.  When equipped it bestows the following benefits:  +2 Damage Resistance, +5% Constitution, +4 Aiming Skill.  The added durability afforded by this enchanted helm should help keep a clueless Crawler like you safe for at least the next little while...do yourself a favour and try not to get killed immediately.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Aiming Skill</li><li>+5% Constitution</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-augmented-accuracy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1800
+    category: magic-items
+    slug: enchanted-helm-of-augmented-accuracy
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-augmented-accuracy
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-20T20:23:14.6797062Z'
+    needsRestat: false
+    missingFields: []

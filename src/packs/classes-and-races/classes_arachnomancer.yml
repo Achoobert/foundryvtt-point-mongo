@@ -1,0 +1,24 @@
+_id: GKighWoWC8xA2U8s
+_key: '!items!GKighWoWC8xA2U8s'
+name: Arachnomancer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage/Druid class devoted to spiders: webs, sticky feet, poison immunity, wall-climbing and a spider familiar.</em></p><p>Spiders are fascinating creatures. Did you know they exist throughout syndicate space? Even on planets where they don''t exist there are legends depicting them precisely because they are so alien.</p><p>Their design alone is enough to make most species shiver. Eight spindly legs, multiple inky eyes, venomous fangs. The coup de grace, though, is the ability to produce a high tensile strength, sticky thread from their butts. The things they can do with that butt-thread is truly fascinating.</p><p>Arachnomancers are spellcasters that have developed a special affinity for these eight-legged beasties. They dedicate themselves to spells and skills that put them in closer proximity to the spiders they idolize, at least conceptually. Climbing walls? Check. Venomous bite? Sort of check. Webs? Check.</p><p>They still can''t shoot butt-thread though.</p><table><tbody><tr><th>Prerequisites</th><td>Rank 5 Web spell</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 dexterity</li><li>+4 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 catcher skill</li></ul><p><strong>Benefits</strong></p><ul><li>double your charisma modifier when making charisma-based checks with arachnid creatures <em>(moderate)</em></li><li>gain Sticky Feet for [total INT] seconds [int mod] times per day <em>(moderate)</em></li><li>on 6th floor gain a climb speed equal to your move speed <em>(major)</em></li><li>poison immunity <em>(major)</em></li><li>gain a Standard Dungeon Crawler familiar <em>(major)</em></li><li>gain +1 to web, eight-legged grapple trap, climb, and spiderbite <em>(extreme)</em></li><li>Web spell can be raised to Rank 20 <em>(minor)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/arachnomancer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - Druid
+  prerequisites: Rank 5 Web spell
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1833
+    category: classes
+    slug: arachnomancer
+    url: https://pointmongo.com/browse/classes/arachnomancer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-21T03:08:43.0448912Z'
+    needsRestat: false
+    missingFields: []

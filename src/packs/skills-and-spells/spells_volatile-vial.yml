@@ -5,10 +5,10 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><em>A Conjuration thrown-acid spell with a cooking mechanic that scales into a splash AoE and a random status debuff.</em></p><p>You conjure an acidic vial and toss it at a target. It deals Poison damage, and additional bonus damage if the target has no Damage Resistance.</p><p>Note: Roll for the base damage + INT again if the target has no DR.</p><table><tbody><tr><th>Base damage</th><td>1d4 + INT</td></tr><tr><th>AI favor</th><td>0</td></tr><tr><th>Limitations</th><td>None</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/volatile-vial">Point Mongo</a>.</em></p>'
+  description: '<p><em>Throw a vial of volatile chemicals that hurts more against targets without Damage Resistance, and can be cooked for extra damage.</em></p><p>Throw a vial of volatile chemicals at your target. If the target has no Damage Resistance, deal an additional 1d4 + INT Mod in Poison damage.</p><table><tbody><tr><th>Base damage</th><td>1d4 + INT Mod (Poison).</td></tr><tr><th>AI favor</th><td>0</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem (Crawler #36320). From <a href="https://pointmongo.com/browse/spells/volatile-vial">Point Mongo</a>.</em></p>'
   governingStat: int
   manaCost: 10
-  range: 30ft
+  range: 30 feet
   duration: Instant
   cooldown: 1 Round
   isPassive: false
@@ -16,19 +16,19 @@ system:
     - attack
   favoredClasses: []
   baseDamage:
-    dice: 1d4
-    stat: int
+    dice: ''
+    stat: ''
     damageType: poison
   upgrades:
     - id: TDJ1LdFWclApqCAe
       rankThreshold: 5
-      description: <p>Reduce the DR of the target hit by 1 until the end of the next Round.</p>
+      description: <p>Reduce the target's Damage Resistance by 1 until the end of the next Round.</p>
     - id: ZbNkR9DnDPH2ohqa
       rankThreshold: 10
-      description: <p>You can hold this spell for a round 'cooking' it. If you cook this spell, replace the 1d4 for 1d8 in the base damage. Cooking this spell costs 1 Action.</p>
+      description: <p>You may spend an additional Action to allow the concoction to cook for 1 Round before throwing it. Replace both potential d4 damage dice with d8 damage dice.</p>
     - id: MmfQ4CMCOfF9FTAY
       rankThreshold: 15
-      description: <p>Roll a 1d4. Upon hit, Volatile Vial will apply the Poison, Burned, Paralyzed, or Freeze debuff.</p>
+      description: '<p>Upon successfully hitting the target, roll 1d4 to determine which additional Debuff is applied: 1 — Poisoned, 2 — Burned, 3 — Paralyzed, 4 — Freeze until the end of the next Round.</p>'
 flags:
   point-mongo:
     id: 428
@@ -40,6 +40,6 @@ flags:
       - dcc-ccs
       - spells
       - conjuration
-    updatedAt: '2026-12-11T02:37:22.015754Z'
+    updatedAt: '2026-12-20T19:14:40.9677808Z'
     needsRestat: false
     missingFields: []

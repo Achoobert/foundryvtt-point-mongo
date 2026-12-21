@@ -1,0 +1,23 @@
+_id: YlZNnIHeW4AOhFG7
+_key: '!items!YlZNnIHeW4AOhFG7'
+name: Hemomancer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage class that bleeds for its magic, casting blood spells and paying in Health when the Mana runs out.</em></p><p>Also called Blood Mages or Bloodbenders, Hemomancers are major outcasts in the magic community. Where most mages are limited by the confines of mana, hemomancers tap into their own life to cast spells. It''s a brutal trick those wussy mages could only dream of doing. Not because it''s hard to do. Just because it hurts like hell.</p><p>Needless to say, most hemomancers are shameless masochist. And probably sadistic too. And they''re probably into all that other sexually deviant shit. I dunno. We mostly use this as a mob class because, like mages, you crawlers are usually too big of wimps to pay the price for real power.</p><p><strong>Stat bonuses</strong></p><ul><li>+3 constitution</li><li>+5 intelligence</li><li>-2 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 transfusion spell</li><li>+3 blood spike spell</li><li>+3 blood patch spell</li></ul><p><strong>Benefits</strong></p><ul><li>immunity to bleeding effects <em>(major)</em></li><li>+1 to advancement checks for blood-based spells <em>(moderate)</em></li><li>if you are out of mana you may deal damage to yourself equal to a spells mana cost to cast it <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>deal 50% less spell damage to creatures without blood <em>(1 pt)</em></li><li>+3 mana cost for non-blood spells <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/hemomancer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1832
+    category: classes
+    slug: hemomancer
+    url: https://pointmongo.com/browse/classes/hemomancer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-21T03:08:43.0436479Z'
+    needsRestat: false
+    missingFields: []

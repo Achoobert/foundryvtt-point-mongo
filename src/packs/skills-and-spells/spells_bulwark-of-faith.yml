@@ -1,0 +1,43 @@
+_id: OUIuG0QYydEgNfQw
+_key: '!items!OUIuG0QYydEgNfQw'
+name: Bulwark of Faith
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>A Paladin''s taunt that pulls enemy attacks off your allies and onto you, with extra Damage Resistance while it holds.</em></p><p><em>Faith may move mountains, but today it''s keeping your skull intact.</em></p><p>Channel your faith to Taunt an opponent into attacking you instead of your allies. Make a Charisma-opposed Spell Check against your target. On success, redirect one of the opponent''s Attacks from an ally onto yourself. Each higher degree of success allows you to redirect one additional Attack. For the remainder of the Spell''s duration, the affected opponent must target you with its subsequent Attacks whenever able. While successfully taunting an opponent with this ability, increase your Damage Resistance by +2.</p><table><tbody><tr><th>AI favor</th><td>0</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/spells/bulwark-of-faith">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 8
+  range: 30 feet
+  duration: 2 Rounds
+  cooldown: 3 Rounds
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Paladin
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: SgdC2ZwpN3HsBE1H
+      rankThreshold: 5
+      description: <p>Increase the Damage Resistance bonus to +3.</p>
+    - id: 1BhDy3S3NP1Y3AG5
+      rankThreshold: 10
+      description: <p>Increase the duration of the Taunt to 3 Rounds.</p>
+    - id: AxosEwXnzCER3cE3
+      rankThreshold: 15
+      description: <p>Increase the Damage Resistance bonus to +4.</p>
+flags:
+  point-mongo:
+    id: 1780
+    category: spells
+    slug: bulwark-of-faith
+    url: https://pointmongo.com/browse/spells/bulwark-of-faith
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.9606572Z'
+    needsRestat: false
+    missingFields: []

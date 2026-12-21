@@ -1,0 +1,23 @@
+_id: SoR6RgpRPIbXSVxt
+_key: '!items!SoR6RgpRPIbXSVxt'
+name: Arbalest
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A crossbow-only Fighter class built around a hand-held siege weapon, with double damage against anything destructible.</em></p><p>Behold the Arbalest, a lesson in Medieval siege engineering that was so badass, we had to turn it into a class. This versatile hand-held siege weapon was not quite strong enough to take down walls, but packed enough of a punch that would turn enemy knights into a metal-on-flesh-on-metal shish kabab. Talk about delicious!</p><table><tbody><tr><th>DR</th><td>2</td></tr><tr><th>Prerequisites</th><td>You must have Crossbow at Rank 5.</td></tr><tr><th>Build points</th><td>32</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Constitution</li><li>+3 Strength</li><li>+3 Dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Piercing Shot Skill</li><li>+2 Engineering Skill</li><li>+2 Aiming Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Crossbow Skill can be raised to Rank 20 <em>(minor)</em></li><li>Gain Advantage when attacking creatures made of Stone or Metal <em>(moderate)</em></li><li>Siege Artist: You deal double damage to destructible objects with your Crossbow. <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>You may only use Crossbows for weapons <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/arbalest">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: You must have Crossbow at Rank 5.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1764
+    category: classes
+    slug: arbalest
+    url: https://pointmongo.com/browse/classes/arbalest
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8451638Z'
+    needsRestat: false
+    missingFields: []

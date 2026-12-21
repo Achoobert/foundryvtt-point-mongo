@@ -1,0 +1,41 @@
+_id: RhE9IJUrTgUwB2fW
+_key: '!items!RhE9IJUrTgUwB2fW'
+name: Iron Swan
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Pirouette forward, strike with your weapon, and glide back to where you started.</em></p><p>You pirouette forward gracefully up to 5 feet, making an Attack with your weapon, before returning to your starting position.</p><p>You may move up to 5 feet in any direction freely using this before attacking, provided that in your new spot you''re able to Attack your opponent. After movement, roll to make an Attack using your equipped weapon like normal, then return to your starting position. Note: Movement by this Skill can trigger anything that requires movement to trigger it, like a trap.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>Based on your equipped Weapon</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/iron-swan">Point Mongo</a>.</em></p>'
+  governingStat: str
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Equipped Weapon's Range
+  cooldown: None
+  limitations: Requires an equipped melee weapon.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: Q8diBTatz8h5KcFf
+      rankThreshold: 5
+      description: <p>Your return movement no longer triggers movement-based triggers.</p>
+    - id: v2XWWplMO4JkJN44
+      rankThreshold: 10
+      description: <p>Increase the free movement to 10 feet. You still return to your original starting spot.</p>
+    - id: 0zPjlMFvnpHeZBm5
+      rankThreshold: 15
+      description: <p>You Attack with your weapon at Advantage.</p>
+flags:
+  point-mongo:
+    id: 1789
+    category: skills
+    slug: iron-swan
+    url: https://pointmongo.com/browse/skills/iron-swan
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.0010691Z'
+    needsRestat: false
+    missingFields: []

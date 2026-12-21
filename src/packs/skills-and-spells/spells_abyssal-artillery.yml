@@ -1,0 +1,42 @@
+_id: u9vsfIJeTgPUrsXQ
+_key: '!items!u9vsfIJeTgPUrsXQ'
+name: Abyssal Artillery
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Call down a barrage of eldritch tendrils on an area, dealing Necrotic damage and leaving the badly hurt Woozy.</em></p><p><em>Something beyond the veil has agreed to provide air support.</em></p><p>Summon a mass of eldritch tendrils from above, striking creatures within the targeted area and dealing Necrotic damage.</p><table><tbody><tr><th>Base damage</th><td>1d8 + INT Mod Necrotic with a 10-foot Blast radius</td></tr><tr><th>AI favor</th><td>0</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/spells/abyssal-artillery">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 15
+  range: 60 feet
+  duration: Instant
+  cooldown: 2 Rounds
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: necrotic
+  upgrades:
+    - id: 4gJhOOJdyEkoiqcW
+      rankThreshold: 5
+      description: <p>+1d8 base damage.</p>
+    - id: BuNH6rnufrJAhPe4
+      rankThreshold: 10
+      description: <p>+1d8 base damage, and creatures that lose at least 3 Health Bar slots gain the Woozy Debuff.</p>
+    - id: KqoFgDYihxMU7GyB
+      rankThreshold: 15
+      description: <p>+1d8 base damage, and +5 feet Blast radius.</p>
+flags:
+  point-mongo:
+    id: 1779
+    category: spells
+    slug: abyssal-artillery
+    url: https://pointmongo.com/browse/spells/abyssal-artillery
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.959541Z'
+    needsRestat: false
+    missingFields: []

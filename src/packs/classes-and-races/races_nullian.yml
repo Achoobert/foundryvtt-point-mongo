@@ -1,0 +1,23 @@
+_id: 7PqQtbtxans5rdA7
+_key: '!items!7PqQtbtxans5rdA7'
+name: Nullian
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The Null, better known on Earth as the Grays: small, big-headed, chatty, and always somewhere they shouldn''t be.</em></p><p>"First, you need to know what a Nullian is. The Null. You know those annoying, little fuckers with the giant heads? Won’t ever shut up? You called them “The Grays” which is giving them way too much credit.</p><p>There’s a reason why you earthlings knew what these twits looked like. They were always poking about this planet illegally."</p><table><tbody><tr><th>Size</th><td>Petite (3)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Intelligence</li><li>+1 Dexterity</li><li>-2 Strength</li><li>-2 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 Escape Plan Skill</li><li>+1 Negotiation, Taunt, Perception, Investigation, and Dumpster Diving</li><li>+2 Detect Lies, Deception, and Streetwise</li></ul><p><strong>Benefits</strong></p><ul><li>Access to Desperado Club <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>-1 Popularity immediately upon selecting this Race, and Disadvantage on social checks during interviews <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Brandon Re. From <a href="https://pointmongo.com/browse/races/nullian">Point Mongo</a>.</em></p>'
+  size: Petite (3)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1806
+    category: races
+    slug: nullian
+    url: https://pointmongo.com/browse/races/nullian
+    source: Community submission — Brandon Re
+    tags: []
+    updatedAt: '2026-12-20T20:23:30.0954832Z'
+    needsRestat: false
+    missingFields: []

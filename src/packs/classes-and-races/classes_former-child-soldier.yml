@@ -1,0 +1,23 @@
+_id: 3iBX360Yiec7e7OW
+_key: '!items!3iBX360Yiec7e7OW'
+name: Former Child Soldier
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class for a crawler raised in someone else''s war: guns, a melee weapon, survival, and a burst of fury when an ally goes down.</em></p><p>For the majority of history the ranks of armies and militias have been populated with children. Pulled from the remains of families devastated by conflict, these child soldiers are hardened by abuse, trauma, deprivation of food and sleep, and celebration of violence. With little actual training they are given drugs and guns and thrown into the front lines.</p><p>But what happens when the conflicts are over? When there is no one left to shoot and kill?</p><p>Then these children grow up to be maladjusted sorts with an affinity for killing and a distrust for authority. They become criminals or soldiers of fortune. They live short, violent lives. So, really, they''re ideal for the shit we put you through in the dungeon.</p><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+2 dexterity</li><li>+3 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 to either Handguns or Assault Rifle skill</li><li>+2 to one melee weapon skill</li><li>+2 double tap skill</li><li>+1 explosive handling skill</li><li>+3 survival</li></ul><p><strong>Benefits</strong></p><ul><li>Trauma Bonded - when an ally obtains the dying condition, add double your stat modifier to your next attack <em>(moderate)</em></li><li>access to the Naughty Boys Employment Agency <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>-2 to checks against charm effects <em>(1 pt)</em></li><li>-1 to checks against drug effects <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/former-child-soldier">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1803
+    category: classes
+    slug: former-child-soldier
+    url: https://pointmongo.com/browse/classes/former-child-soldier
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-20T20:23:14.7648778Z'
+    needsRestat: false
+    missingFields: []

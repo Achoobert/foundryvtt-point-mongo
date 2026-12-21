@@ -1,0 +1,23 @@
+_id: uFwgTw57iaQfbA2Q
+_key: '!items!uFwgTw57iaQfbA2Q'
+name: Antiquarian
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>An Arcanist class for the scholar and appraiser, who stays alive by sticking close to the party and ducking out of the way.</em></p><p>You are a scholar, collector, and appraiser, someone who possesses a keen eye for valuable objects and hidden treasures. In your role as the Antiquarian, you rely on protective magic, evasive maneuvers, and the presence of companions to survive dangerous encounters. Your expertise makes you particularly valuable outside of combat, where a successful discovery or negotiation can benefit the entire party.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Intelligence</li><li>+3 Charisma</li><li>+1 Dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Negotiation Skill</li><li>+2 Determine Value Skill</li><li>+2 Investigation Skill</li><li>+2 Wisp Armor Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Safety in Numbers: While adjacent to at least one conscious party member, you gain +2 DR <em>(extreme)</em></li><li>Get Down!: Once per Combat, when targeted by an enemy Attack, you may immediately take a free Step away from the attacker before the Attack resolves. <em>(moderate)</em></li><li>Investigation Skill can be raised to Rank 20 <em>(minor)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/antiquarian">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Arcanist
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1763
+    category: classes
+    slug: antiquarian
+    url: https://pointmongo.com/browse/classes/antiquarian
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.7850748Z'
+    needsRestat: false
+    missingFields: []

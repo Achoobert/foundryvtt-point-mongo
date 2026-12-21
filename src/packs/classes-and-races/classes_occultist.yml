@@ -1,0 +1,23 @@
+_id: ffxHl4qCyeao7GOq
+_key: '!items!ffxHl4qCyeao7GOq'
+name: Occultist
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage class that calls down abyssal tendrils and gambles on unpredictable eldritch healing.</em></p><p>A scholar of forbidden knowledge, you''ve learned how to draw upon eldritch powers that exist beyond mortal comprehension. Through extensive study of ancient religions, supernatural entities, and forgotten rituals, as an Occultist, you have learned to manipulate life forces, siphon souls, and summon devastating manifestations of otherworldly magic.</p><p>Remember, kids: Just because something answers your prayers doesn''t mean you should have been praying to it.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Intelligence</li><li>+2 Charisma</li><li>+1 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Dagger Skill</li><li>+2 Religion Skill</li><li>+2 Lore Skill</li><li>+2 Soul Collector Spell</li><li>+2 Abyssal Artillery Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Wyrd Reconstruction: You channel an unpredictable eldritch force into yourself or an ally within 30 feet once every 2 hours. Roll a d6. On a 1, no healing is done and the target gains the Blood Trail Debuff. On a 2-5, restore 1-4 Health Bar slots respectively. On a 6, restore 6 Health Bar slots. When used in Combat, this costs 1 Action and may be used as an Interrupt. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/occultist">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1775
+    category: classes
+    slug: occultist
+    url: https://pointmongo.com/browse/classes/occultist
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8563384Z'
+    needsRestat: false
+    missingFields: []

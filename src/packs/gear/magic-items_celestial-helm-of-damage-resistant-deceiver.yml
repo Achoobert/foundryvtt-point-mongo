@@ -1,0 +1,19 @@
+_id: pc8ExhALn4oE0CwU
+_key: '!items!pc8ExhALn4oE0CwU'
+name: Celestial Helm of Damage Resistant Deceiver
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A plain steel helm with heavy Damage Resistance for a crawler who leans all the way into lying.</em></p><p>This steel helm is a Celestial tier enchanted item.  When equipped, it bestows the following benefits: +5 Damage Resistance, +6 Deception Skill.  While everybody tells little white lies...you choose to really lean into the art of falsehood.  This helm will help your silver-tongued ways...and provide solid protection here in the Dungeon.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>5</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+6 Deception Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-helm-of-damage-resistant-deceiver">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1814
+    category: magic-items
+    slug: celestial-helm-of-damage-resistant-deceiver
+    url: https://pointmongo.com/browse/magic-items/celestial-helm-of-damage-resistant-deceiver
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9834841Z'
+    needsRestat: false
+    missingFields: []

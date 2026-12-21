@@ -1,0 +1,23 @@
+_id: 2ucdhXFE30rr9z6L
+_key: '!items!2ucdhXFE30rr9z6L'
+name: Bounty Hunter
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue class that ambushes, intimidates and gets paid in gold for every kill, and more for every boss.</em></p><p>You may not quite be Boba Fett, but you know how to work around official channels to bring in the highest paying jobs. Crafty and dangerous, someone like you prefers to play with their food before eating it. You''re going to get your reward no matter the cost. Just be smarter than your average rogue and you won''t end up in a carbonite bath yourself. Maybe.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Dexterity</li><li>+3 Strength</li><li>+2 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Ambush Skill</li><li>+2 Intimidate Skill</li><li>+2 Tactics Skill</li><li>+2 Flashpowder Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Access to the Desperado Club <em>(minor)</em></li><li>1 x Floor Number gold when you kill an enemy. <em>(moderate)</em></li><li>5 x Floor Number gold when a boss is killed by you or your party. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/bounty-hunter">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1765
+    category: classes
+    slug: bounty-hunter
+    url: https://pointmongo.com/browse/classes/bounty-hunter
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8469496Z'
+    needsRestat: false
+    missingFields: []

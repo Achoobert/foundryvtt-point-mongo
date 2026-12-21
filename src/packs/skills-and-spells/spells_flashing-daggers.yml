@@ -1,0 +1,42 @@
+_id: JiMT0vy6VrGf5b0r
+_key: '!items!JiMT0vy6VrGf5b0r'
+name: Flashing Daggers
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Conjure spectral daggers and throw them at two targets, more as the spell ranks up.</em></p><p><em>Is that a knife in your pocket, or are you just happy to see me?</em></p><p>Conjure spectral daggers and launch them at up to two different targets within range.</p><table><tbody><tr><th>Base damage</th><td>1d6 + DEX Mod Piercing</td></tr><tr><th>AI favor</th><td>0</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/spells/flashing-daggers">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  manaCost: 10
+  range: 30 feet
+  duration: Instant
+  cooldown: None
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: Pnu84WQzzZN3dUBf
+      rankThreshold: 5
+      description: <p>+1d6 base damage.</p>
+    - id: 9A21qZn4hqVKJDHi
+      rankThreshold: 10
+      description: <p>+1d6 base damage, and you can hit three targets now.</p>
+    - id: 0Sgpn6k2Iz8B0XFD
+      rankThreshold: 15
+      description: <p>+1d6 base damage, and the damage becomes Armor-Piercing.</p>
+flags:
+  point-mongo:
+    id: 1782
+    category: spells
+    slug: flashing-daggers
+    url: https://pointmongo.com/browse/spells/flashing-daggers
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.9625262Z'
+    needsRestat: false
+    missingFields: []

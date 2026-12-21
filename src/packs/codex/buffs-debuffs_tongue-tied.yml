@@ -1,0 +1,24 @@
+_id: QsjNVBFKLjPu1P2A
+_key: '!journal!QsjNVBFKLjPu1P2A'
+name: Tongue-Tied
+folder: th0EqN4kb6te4jni
+pages:
+  - _id: cySp4xokdXj7bN5e
+    _key: '!journal.pages!QsjNVBFKLjPu1P2A.cySp4xokdXj7bN5e'
+    name: Tongue-Tied
+    type: text
+    src: https://pointmongo.com/img/entries/buffs-debuffs-tongue-tied.jpg
+    text:
+      format: 1
+      content: '<p><img src="https://pointmongo.com/img/entries/buffs-debuffs-tongue-tied.jpg"></p><p><em>Stumbling over your words: spellcasting and Charisma-based skills are rolled at Disadvantage.</em></p><p>You are stumbling over your words, and have trouble with anything that requires verbal communication. Spellcasting rolls are made at disadvantage until this debuff ends. While you have this debuff, CHA-based skills are rolled at disadvantage.</p><hr><p><em>Source: Community submission — Greg Holkan. From <a href="https://pointmongo.com/browse/buffs-debuffs/tongue-tied">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1812
+    category: buffs-debuffs
+    slug: tongue-tied
+    url: https://pointmongo.com/browse/buffs-debuffs/tongue-tied
+    source: Community submission — Greg Holkan
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9799655Z'
+    needsRestat: false
+    missingFields: []

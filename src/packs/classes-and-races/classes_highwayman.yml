@@ -1,0 +1,23 @@
+_id: hFzl8NEcKeBWWoCG
+_key: '!items!hFzl8NEcKeBWWoCG'
+name: Highwayman
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue class equally at home with a dagger or a handgun, closing in with a duelist''s advance and a point-blank shot.</em></p><p>As a Highwayman, you are a cunning and versatile combatant who relies on precision, quick reflexes, and opportunistic tactics to overcome your enemies. Equally proficient with blades and firearms, you seamlessly transition between close-quarters combat and ranged attacks. Through calculated movements and swift counterattacks, you exploit openings in your opponents'' defenses while maintaining control over your position on the battlefield.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Dexterity</li><li>+2 Strength</li><li>+1 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Dagger Skill</li><li>+2 Handgun Skill</li><li>+1 Dodge Skill</li><li>+1 Attack of Opportunity Skill</li><li>+2 Duelist''s Advance Skill</li><li>+2 Point Blank Shot Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Dagger Skill can be raised to Rank 20 <em>(minor)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/highwayman">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1770
+    category: classes
+    slug: highwayman
+    url: https://pointmongo.com/browse/classes/highwayman
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.851695Z'
+    needsRestat: false
+    missingFields: []

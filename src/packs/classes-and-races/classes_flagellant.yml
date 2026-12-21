@@ -1,0 +1,24 @@
+_id: 0pa0Si3AU2ZUDzW9
+_key: '!items!0pa0Si3AU2ZUDzW9'
+name: Flagellant
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Cleric/Barbarian class that whips its enemies and takes its allies'' bleeding and suffering onto itself.</em></p><p>You''ve been oh so very naughty, and you know the only way to forgive yourself is at the end of a lash. Back-scarring that''ll leave your spouse questioning where you''ve been aside, the Flagellant is someone who seeks repentance through pain, taking on the painful burdens of others. They''re no stranger to being at the other end of the lash either, as they''re so trained by the refreshing feeling of blood being spilt that they''re willing to show others exactly how cathartic it is.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Constitution</li><li>+2 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Endurance Skill</li><li>+1 Catcher Skill</li><li>+2 Whip Skill</li><li>+2 Rain of Sorrows Skill</li><li>+2 Exsanguinate Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Suffer: Once per Round, as an Action, you may transfer one physical (like Blood Trail) Debuff from an ally within 15 feet to yourself. You cannot transfer Dying, major or minor injuries, or Debuffs to which you are immune. Consult your GM to determine whether a Debuff is physical. <em>(major)</em></li><li>Redeem: Once per Combat, while at 40% Health or less, you may spend 1 Action as an Interrupt to restore 30% Health to yourself and 30% to an ally within 15 feet. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/flagellant">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Cleric
+    - Barbarian
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1767
+    category: classes
+    slug: flagellant
+    url: https://pointmongo.com/browse/classes/flagellant
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8488557Z'
+    needsRestat: false
+    missingFields: []

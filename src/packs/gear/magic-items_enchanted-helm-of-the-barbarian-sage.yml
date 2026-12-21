@@ -1,0 +1,19 @@
+_id: 4dEMm6ooTG9ZkKqh
+_key: '!items!4dEMm6ooTG9ZkKqh'
+name: Enchanted Helm of the Barbarian Sage
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A horned helm for the skull-cracker who also appreciates fine literature.</em></p><p>This horned, steel banded helm is a Gold tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +1 Warhammer Skill, +4 Intelligence.  Who says the guy crushing skulls with the war hammer, can''t also appreciate fine literature, or a civil conversation about the morality of marauding?  People are generally more than a single aspect of their personality.  Unless they aren''t, in which case, maybe it''s time for you to get back to cracking skulls.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Intelligence</li><li>+1 Warhammer Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-barbarian-sage">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1830
+    category: magic-items
+    slug: enchanted-helm-of-the-barbarian-sage
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-barbarian-sage
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:43.0004581Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,42 @@
+_id: 1xWLIRveqNJlGQpU
+_key: '!items!1xWLIRveqNJlGQpU'
+name: Liberation Day
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Free a crawler or NPC from a charm, or cut a minion loose from its master, by out-charming whoever holds the leash.</em></p><p>Free target npc/crawler from charm effects after opposed CHA check with its current master. If target is a minion, free it from the influence of its master for duration.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/liberation-day">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  manaCost: 15
+  range: 50 ft
+  duration: 10 minutes
+  cooldown: 3 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: jnfYbTp9Q7tobsz9
+      rankThreshold: 5
+      description: <p>May now target up to 0.5[CHA mod] targets, rounded down.</p>
+    - id: BJT3w4kRgs6CG2GF
+      rankThreshold: 10
+      description: <p>Gain advantage on opposed charisma check.</p>
+    - id: YGDQ4k08j3stV4th
+      rankThreshold: 15
+      description: <p>May now select up to [cha mod] targets. Minions selected are no longer under anyone's control until such a time as they are bonded with.</p>
+flags:
+  point-mongo:
+    id: 1808
+    category: spells
+    slug: liberation-day
+    url: https://pointmongo.com/browse/spells/liberation-day
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.8416824Z'
+    needsRestat: false
+    missingFields: []

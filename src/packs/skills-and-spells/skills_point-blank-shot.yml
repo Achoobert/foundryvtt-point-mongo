@@ -1,0 +1,41 @@
+_id: 8bb30WfKtVGJR03l
+_key: '!items!8bb30WfKtVGJR03l'
+name: Point Blank Shot
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Shoot an enemy right in front of you with a one-handed ranged weapon for bonus damage, then Step away.</em></p><p>You attempt to shoot your target within close proximity to you. You make a Ranged Attack against a target close to you using your one-handed Ranged weapon''s Skill. Upon a successful hit, the target will take an additional +1d6 damage of your Ranged weapon''s source. After the Attack, you may move up to your Step away freely.</p><p>Normal Disadvantage rules apply when making a short-ranged Attack with your ranged weapon.</p><table><tbody><tr><th>Category</th><td>Ranged Attack</td></tr><tr><th>Base damage</th><td>+1d6 bonus damage to your weapon''s Attack.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/point-blank-shot">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: ranged
+  isPassive: false
+  range: 5 feet
+  cooldown: None
+  limitations: Must be using a one-handed Ranged weapon
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: OogvBOTureElKt6E
+      rankThreshold: 5
+      description: <p>Movement made during this Skill does not trigger movement-based triggers.</p>
+    - id: oh8dPqBatJs1OETt
+      rankThreshold: 10
+      description: <p>Increase the bonus damage to 2d6.</p>
+    - id: pLFq2FQoVcmaGq3j
+      rankThreshold: 15
+      description: <p>Remove Disadvantage penalty with attacking at close range when using this Skill.</p>
+flags:
+  point-mongo:
+    id: 1791
+    category: skills
+    slug: point-blank-shot
+    url: https://pointmongo.com/browse/skills/point-blank-shot
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.0029456Z'
+    needsRestat: false
+    missingFields: []

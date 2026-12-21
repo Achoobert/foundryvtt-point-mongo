@@ -1,0 +1,19 @@
+_id: N2hu5kxeRNg2saj9
+_key: '!items!N2hu5kxeRNg2saj9'
+name: Celestial Helm of Skill Acquisition
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An open-faced helm stuffed with practical skills: salvage, driving, repair, fabrication and endurance.</em></p><p>This steel open face helm is a Celestial tier enchanted item.  When equipped it bestows the following benefits: +1 Damage Resistance, +6 Salvage Skill, +6 Driving Skill, +6 Repair Skill, +6 Fabricate Skill, +6 Endurance Skill.  You just never know when the right skills will come in handy in the World Dungeon.  Are these the definitive, "right skills"? - Good question...I''ll guess we''ll find out if you wind up dead sooner than later.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+6 Salvage Skill</li><li>+6 Driving Skill</li><li>+6 Repair Skill</li><li>+6 Fabricate Skill</li><li>+6 Endurance Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-helm-of-skill-acquisition">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1816
+    category: magic-items
+    slug: celestial-helm-of-skill-acquisition
+    url: https://pointmongo.com/browse/magic-items/celestial-helm-of-skill-acquisition
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.985666Z'
+    needsRestat: false
+    missingFields: []

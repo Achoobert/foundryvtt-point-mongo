@@ -1,0 +1,23 @@
+_id: GK45f5Xg5b8nhBsU
+_key: '!items!GK45f5Xg5b8nhBsU'
+name: Hellion
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Barbarian class of polearms, axes and rage, who shrugs off injuries mid-fight with a burst of adrenaline.</em></p><p>As a Hellion, you are a ferocious warrior who relies on raw physical strength, relentless aggression, and an unyielding fighting spirit. Specializing in polearms and axes, you deliver devastating blows and punish enemies foolish enough to enter your reach. Rather than allowing pain and injury to hinder you, you draw upon your rage and adrenaline to overcome physical ailments and fight with renewed ferocity.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Strength</li><li>+3 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Polearm Skill</li><li>+1 Axe Skill</li><li>+1 Zone of Control Skill</li><li>+2 Wicked Hack Skill</li><li>+2 Iron Swan Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Polearm Skill can be raised to Rank 20 <em>(minor)</em></li><li>Rage <em>(major)</em></li><li>Adrenaline Rush: Once per Combat, you may spend 1 Action to choose and remove one physical Debuff affecting you (such as Blood Trail), then gain Advantage on all melee Attacks until the end of your next turn. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/hellion">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Barbarian
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1769
+    category: classes
+    slug: hellion
+    url: https://pointmongo.com/browse/classes/hellion
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8507653Z'
+    needsRestat: false
+    missingFields: []

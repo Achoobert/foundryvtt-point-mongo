@@ -1,0 +1,41 @@
+_id: giUMCMmlyKjPCNvk
+_key: '!items!giUMCMmlyKjPCNvk'
+name: Greatsword
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>JackWreckem''s take on the big two-handed sword: a die of damage at every rank, and armor-piercing on an Amazing Success at Rank 15.</em></p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>1d10 + STR Mod Slashing</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/greatsword-jackwreckem">Point Mongo</a>.</em></p>'
+  governingStat: str
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: 5 feet
+  cooldown: None
+  limitations: Requires two hands to wield.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: slashing
+  upgrades:
+    - id: zjH1QuTzrceUpaCE
+      rankThreshold: 5
+      description: <p>+1d10 base damage.</p>
+    - id: sRvBnQ52xuQs1E28
+      rankThreshold: 10
+      description: <p>+1d10 base damage.</p>
+    - id: W3qgmxBrpUlNmZu1
+      rankThreshold: 15
+      description: <p>+1d10 base damage, and on an Amazing Success or better, the Attack becomes Armor-Piercing.</p>
+flags:
+  point-mongo:
+    id: 1798
+    category: skills
+    slug: greatsword-jackwreckem
+    url: https://pointmongo.com/browse/skills/greatsword-jackwreckem
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:49:37.42873Z'
+    needsRestat: false
+    missingFields: []

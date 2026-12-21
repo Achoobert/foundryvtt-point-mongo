@@ -1,0 +1,19 @@
+_id: OdvGucN9YZQxuQ02
+_key: '!items!OdvGucN9YZQxuQ02'
+name: Enchanted Helm of the Curious Castor
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A fur-lined helm for casters and tinkerers that keeps your Mana topping itself up and your Repair skill sharp.</em></p><p>This leather helm is lined and accented with fur.  It is also a Platinum tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Reduction, +5% Intelligence, +4 Repair Skill, and Replenish Buff (Regenerate MP = INT every 10 minutes).  This is a very versatile piece of armored headgear  for a Crawler looking to lock in the key components of a whole build design focused on Casting Support and Mana Up Time.  Let''s see if you can put it to good use before you inevitably get yourself squished.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Intelligence</li><li>+4 Repair Skill</li><li>Replenish Buff</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-curious-castor">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1802
+    category: magic-items
+    slug: enchanted-helm-of-the-curious-castor
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-curious-castor
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-20T20:23:14.6826454Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,92 @@
+_id: 2K2wZyFh2Jn2ZMns
+_key: '!actors!2K2wZyFh2Jn2ZMns'
+name: Susan Small Town Theatre Director
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A community theatre director who charms crawlers into their places with her bossy voice, and gets really angry when you miss your lines.</em></p><p>This is a plump curly haired woman who wears a headband and yoga pants and uses her bossy voice to cast CHARM. Her goal is to make sure everyone is in their places and knows their lines! If you don''t, she gets really angry.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Vitrius. From <a href="https://pointmongo.com/browse/bosses/susan-small-town-theatre-director">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 3
+  size: Medium (4)
+  creatureType: ''
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 4
+    con:
+      value: 5
+    int:
+      value: 10
+    cha:
+      value: 10
+items:
+  - _id: GqHVey9bAgMya080
+    _key: '!actors.items!2K2wZyFh2Jn2ZMns.GqHVey9bAgMya080'
+    name: Stage Left
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: ''
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Sonic damage. Players are deafened until the end of their next turn.</p>
+  - _id: qrjzEVrbduevmHAh
+    _key: '!actors.items!2K2wZyFh2Jn2ZMns.qrjzEVrbduevmHAh'
+    name: Sandbag Slam
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: ''
+      damageType: bludgeoning
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Sandbags from the ceiling drop and hit crawlers</p>
+  - _id: rE61WgfULgNBVMqA
+    _key: '!actors.items!2K2wZyFh2Jn2ZMns.rE61WgfULgNBVMqA'
+    name: Do as I say!
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: ''
+      damageType: psychic
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Charmed to move to where she tells you for the scene</p>
+prototypeToken:
+  name: Susan Small Town Theatre Director
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1834
+    category: bosses
+    slug: susan-small-town-theatre-director
+    url: https://pointmongo.com/browse/bosses/susan-small-town-theatre-director
+    source: Community submission — Vitrius
+    tags: []
+    updatedAt: '2026-12-21T03:08:43.0556377Z'
+    needsRestat: false
+    missingFields: []

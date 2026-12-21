@@ -1,0 +1,23 @@
+_id: ZXXRQ9KDtkhTRdp8
+_key: '!items!ZXXRQ9KDtkhTRdp8'
+name: Vestal
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Cleric class devoted to healing, through both medicine and the divine, with a wave of comfort for the whole party.</em></p><p>A devoted servant of divine power, you have taken the oath of the Vestal to channel your faith into restorative magic to mend wounds. Through religious study, medical training, and spiritual discipline, you have developed the ability to treat injuries through both conventional medicine and divine intervention.</p><p>Someone has to keep these idiots alive. Apparently, divine intervention is a full-time job.</p><table><tbody><tr><th>Prerequisites</th><td>Only available to women.</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Charisma</li><li>+1 Intelligence</li><li>+1 Constitution</li><li>+1 Strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Religion Skill</li><li>+3 First Aid Skill</li><li>+3 Heal Others Spell</li><li>+2 Divine Comfort Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Divine Comfort Spell can be raised to Rank 20 <em>(minor)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/vestal">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Cleric
+  prerequisites: Only available to women.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1778
+    category: classes
+    slug: vestal
+    url: https://pointmongo.com/browse/classes/vestal
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8594481Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,41 @@
+_id: 757pvyM8gDT3Pf9S
+_key: '!items!757pvyM8gDT3Pf9S'
+name: Duelist's Advance
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Close in with a Step and a challenging attack, then stand ready to riposte whatever comes back.</em></p><p>Advance on your target and hit them with a challenging Attack, readying yourself for whatever counter may follow. You may move up to your normal Step freely towards an enemy and make a melee Attack against them. After the Attack, regardless of its success, gain the Riposte Buff until the end of your next turn.</p><p>Gain the Riposte Buff until the end of your next turn.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>Based on your currently equipped Dexterity-based melee weapon.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/duelist-s-advance">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Based on Step
+  cooldown: 1 Round
+  limitations: This may only be used if you are wielding a Dexterity-based melee weapon.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: xUQVyuPt4KaaNAlB
+      rankThreshold: 5
+      description: <p>Movement made during this Skill does not trigger movement-based triggers.</p>
+    - id: xClQjdZYmc38CKAi
+      rankThreshold: 10
+      description: <p>Increase your Step movement by 5 feet when using this Skill, allowing you to Step farther.</p>
+    - id: YaxWVbnvQvBKn8wf
+      rankThreshold: 15
+      description: <p>Gain Advantage on the first counterattack made through the Riposte Buff granted by this Skill.</p>
+flags:
+  point-mongo:
+    id: 1786
+    category: skills
+    slug: duelist-s-advance
+    url: https://pointmongo.com/browse/skills/duelist-s-advance
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.9981442Z'
+    needsRestat: false
+    missingFields: []

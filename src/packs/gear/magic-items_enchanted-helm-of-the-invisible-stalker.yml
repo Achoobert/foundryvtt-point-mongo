@@ -1,0 +1,19 @@
+_id: L7ciM3hepviYgWoM
+_key: '!items!L7ciM3hepviYgWoM'
+name: Enchanted Helm of the Invisible Stalker
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A hoplite-style bronze helm that turns you Invisible and helps you find your prey. Expect fewer party invites.</em></p><p>This bronze helm is modeled after a greek hoplite helm.  It is also a Gold tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance,+3 Find Crawler Skill , Invisible Buff.  This enchanted helm will allow you to sneak up on your unsuspecting prey.  Have fun earning all those Player Killer skulls, just don''t be surprised when nobody wants to party up with you.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Invisible Buff</li><li>+3 Find Crawler Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-invisible-stalker">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1823
+    category: magic-items
+    slug: enchanted-helm-of-the-invisible-stalker
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-invisible-stalker
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9933238Z'
+    needsRestat: false
+    missingFields: []

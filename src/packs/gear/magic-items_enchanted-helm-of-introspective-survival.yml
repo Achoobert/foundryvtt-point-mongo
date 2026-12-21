@@ -1,0 +1,19 @@
+_id: 39139IdFoKsrqmI4
+_key: '!items!39139IdFoKsrqmI4'
+name: Enchanted Helm of Introspective Survival
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A banded leather helm for thinking your way out of trouble: more Intelligence and a better Survival skill.</em></p><p>This steel banded leather helm is a Gold Tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance, +5 Intelligence, +3 Survival Skill.  This helm provides benefits aimed to help you think your way through tough situations here in the World Dungeon.  While your survival is far from guaranteed...at least maybe now you have a fighting chance of making it to the next floor.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Intelligence</li><li>+3 Survival Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-introspective-survival">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1831
+    category: magic-items
+    slug: enchanted-helm-of-introspective-survival
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-introspective-survival
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:43.0015557Z'
+    needsRestat: false
+    missingFields: []

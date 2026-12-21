@@ -1,0 +1,24 @@
+_id: jyQdispJKN7Pt5jv
+_key: '!items!jyQdispJKN7Pt5jv'
+name: Jester
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Bard/Rogue class of daggers, performance and a grand finale that hits harder the longer the fight lasts.</em></p><p>As a Jester, you are an unpredictable combatant who combines musical talent, theatrical flair, and deadly precision. Relying on agility rather than brute strength, you weave through combat, delivering calculated strikes while using your performances to inspire allies.</p><p>Every great performance deserves a grand finale. Just make sure you''re not the one receiving the standing ovation at your funeral.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Dexterity</li><li>+3 Charisma</li><li>+1 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Dagger Skill</li><li>+2 Performance Skill</li><li>+2 Dodge Skill</li><li>+2 Finale Skill</li><li>+2 Earworm Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Battle Ballad: Once per Combat, you may spend an Action to perform an inspiring ballad that grants a +2 bonus to Attack Checks to either yourself or one ally within 30 feet of you for 3 Rounds. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/jester">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+    - Rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1772
+    category: classes
+    slug: jester
+    url: https://pointmongo.com/browse/classes/jester
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8535598Z'
+    needsRestat: false
+    missingFields: []

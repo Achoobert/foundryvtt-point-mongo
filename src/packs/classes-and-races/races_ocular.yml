@@ -1,0 +1,23 @@
+_id: nZM7BrAh2A34y53I
+_key: '!items!nZM7BrAh2A34y53I'
+name: Ocular
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Six-eyed floating Beholder cousins, friendly by nature, with an eye ray for every occasion and no limbs at all.</em></p><p>If you''ve ever played dungeons and dragons you''ve heard of these guys. In the game they are referred to as Beholders, but in the greater galaxy they are known as Ocular. Though they share many similarities with their counterpart they only have 6 eye stalks. These guys are usually pretty welcoming and friendly but they can pack a decent punch with their magic eye rays.</p><table><tbody><tr><th>Size</th><td>Large (5)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Intelligence</li><li>-2 Dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Magic Missile</li><li>+1 Dirt Clod</li><li>+1 Fear</li><li>+1 Heal Self</li><li>+1 Ice Blast</li><li>+1 Confusing Fog</li><li>+1 Astral Hand (Telekinesis through Main Eye)</li></ul><p><strong>Benefits</strong></p><ul><li>Resistance to all Spell based Attacks. <em>(epic)</em></li><li>Unrestricted Flight <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>No Limbs so you may not wield any weapons or do anything requiring limbs. <em>(3 pt)</em></li><li>Disadvantage on all Dexterity Based Skill Checks <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/races/ocular">Point Mongo</a>.</em></p>'
+  size: Large (5)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1811
+    category: races
+    slug: ocular
+    url: https://pointmongo.com/browse/races/ocular
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9773569Z'
+    needsRestat: false
+    missingFields: []

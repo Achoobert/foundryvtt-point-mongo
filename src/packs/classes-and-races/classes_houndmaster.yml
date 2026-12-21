@@ -1,0 +1,23 @@
+_id: VTrjWH8bj3rMz3fD
+_key: '!items!VTrjWH8bj3rMz3fD'
+name: Houndmaster
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class fought in a pair with a bonded dog: whistle the target, guard your hound, cry havoc.</em></p><p>As a Houndmaster, you are a disciplined combatant who relies on the unwavering bond between yourself and your canine companion. Through precise commands, defensive techniques, and encouraging cries, the Houndmaster brings out the best in their doggo. Together, you form a coordinated fighting pair whose effectiveness depends on mutual trust.</p><p>After all, there''s no better companion in the Dungeon than man''s best friend. At least someone will be happy to see you survive.</p><table><tbody><tr><th>Prerequisites</th><td>Must already have a bonded canine or canine-adjacent pet.</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Charisma</li><li>+2 Strength</li><li>+2 Constitution</li><li>+1 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Club Skill</li><li>+3 Animal Handling Skill</li><li>+1 Taunt Skill</li><li>+1 Target Whistle Skill</li><li>+1 Heal Critter Spell</li></ul><p><strong>Benefits</strong></p><ul><li>Guard Dog: Once per Combat, when your bonded canine is targeted by an Attack, you may spend an Action as an Interrupt to grant your canine +3 Damage Resistance against that Attack. <em>(major)</em></li><li>Cry Havoc: Once per Combat, as an Action, you let out a rallying cry, removing one mental or psychological Debuff from yourself and your bonded canine. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/houndmaster">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: Must already have a bonded canine or canine-adjacent pet.
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1771
+    category: classes
+    slug: houndmaster
+    url: https://pointmongo.com/browse/classes/houndmaster
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8526308Z'
+    needsRestat: false
+    missingFields: []

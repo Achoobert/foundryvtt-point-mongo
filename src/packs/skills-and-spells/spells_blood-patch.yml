@@ -5,9 +5,9 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Missing:</strong> Mana cost</p><p><em>Spend some of your own Health to heal an ally and stop their bleeding.</em></p><p>Spend a health bar to restore d4 health bars to a target and remove bleeding effects.</p><table><tbody><tr><th>Limitations</th><td>This cannot be used if you do not have at least 1 more health bar than is necessary to cast.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/blood-patch">Point Mongo</a>.</em></p>'
+  description: '<p><em>Spend some of your own Health to heal an ally and stop their bleeding.</em></p><p>Spend a health bar to restore d4 health bars to a target and remove bleeding effects.</p><table><tbody><tr><th>Limitations</th><td>This cannot be used if you do not have at least 1 more health bar than is necessary to cast.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/blood-patch">Point Mongo</a>.</em></p>'
   governingStat: ''
-  manaCost: 1
+  manaCost: 0
   range: 10 ft
   duration: ''
   cooldown: ''
@@ -37,7 +37,6 @@ flags:
     url: https://pointmongo.com/browse/spells/blood-patch
     source: Community submission — Blankgood
     tags: []
-    updatedAt: '2026-12-18T07:30:31.2179462Z'
+    updatedAt: '2026-12-20T20:23:14.7895609Z'
     needsRestat: false
-    missingFields:
-      - Mana cost
+    missingFields: []

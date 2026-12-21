@@ -1,0 +1,19 @@
+_id: 4f2H0VxDilaE38My
+_key: '!items!4f2H0VxDilaE38My'
+name: Celestial Helm of Augmented Trap Detection
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A leather helm for the wary crawler: big boosts to four stats and a nose for traps.</em></p><p>This leather helm is a Celestial tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Resistance, +20% Charisma, + 20% Strength, +20% Intelligence, +20% Dexterity, +6 Detect Traps Skill.  A perfect piece of gear for a wary Crawler, this  Celestial helm may just keep you from tumbling headlong into the next trap in your path...I guess we''ll have to wait and find out.  I''ll make popcorn.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+20% Charisma</li><li>+20% Strength</li><li>+20% Intelligence</li><li>+20% Dexterity</li><li>+6 Detect Trap Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-helm-of-augmented-trap-detection">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1815
+    category: magic-items
+    slug: celestial-helm-of-augmented-trap-detection
+    url: https://pointmongo.com/browse/magic-items/celestial-helm-of-augmented-trap-detection
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9845357Z'
+    needsRestat: false
+    missingFields: []

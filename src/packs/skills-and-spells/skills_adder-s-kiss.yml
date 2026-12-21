@@ -1,0 +1,41 @@
+_id: MDaMdAhJTLtHNzHo
+_key: '!items!MDaMdAhJTLtHNzHo'
+name: Adder's Kiss
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>A venomous strike with a piercing weapon that poisons the target, then lets you slip back out of reach.</em></p><p>Deliver a venomous strike before swiftly withdrawing from your opponent, leaving them to suffer the effects of your Attack.</p><p>Upon a successful hit, inflict one stack of the Poisoned Debuff. After resolving the Attack, you may move up to 5 feet away from the target.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>1d6 + DEX Mod Piercing</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/adder-s-kiss">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Equipped weapon's melee range
+  cooldown: 2 Rounds
+  limitations: Requires a melee weapon that deals Piercing damage.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: tH6AMdiHFoCh2PUF
+      rankThreshold: 5
+      description: <p>+1d6 base damage.</p>
+    - id: T4Oq9U36H6hMloAr
+      rankThreshold: 10
+      description: <p>+1d6 base damage. Increase the withdrawal distance to 10 feet. This withdrawal does not trigger movement-based triggers.</p>
+    - id: OU1iMxWMtbW4iMXl
+      rankThreshold: 15
+      description: <p>+1d6 base damage. On an Amazing Success or better, inflict an additional instance of the Poisoned Debuff.</p>
+flags:
+  point-mongo:
+    id: 1785
+    category: skills
+    slug: adder-s-kiss
+    url: https://pointmongo.com/browse/skills/adder-s-kiss
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.9970974Z'
+    needsRestat: false
+    missingFields: []

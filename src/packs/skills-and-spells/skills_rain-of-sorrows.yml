@@ -1,0 +1,41 @@
+_id: drjlXhrkqUKZaN7P
+_key: '!items!drjlXhrkqUKZaN7P'
+name: Rain of Sorrows
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Lash up to two enemies within a whip''s reach and leave them bleeding, more targets as it ranks up.</em></p><p>You strike your whip on up to two different enemies within reach, damaging them and causing them to bleed.</p><p>On a successful hit, the enemy receives one stack of the Blood Trail Debuff.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>1d4 + STR Mod Slashing damage</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/rain-of-sorrows">Point Mongo</a>.</em></p>'
+  governingStat: str
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Equipped Whip's Range
+  cooldown: 1 Round
+  limitations: This Skill may only be used with a Whip.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: slashing
+  upgrades:
+    - id: nYAiAKDsb2zQygWR
+      rankThreshold: 5
+      description: <p>+1d4 base damage.</p>
+    - id: Sf5RYAgbIWZRtEL2
+      rankThreshold: 10
+      description: <p>+1d4 base damage, this can now target up to three enemies.</p>
+    - id: W9ZSNYurCeuZp4x1
+      rankThreshold: 15
+      description: <p>+1d4 base damage, this can now target up to four enemies.</p>
+flags:
+  point-mongo:
+    id: 1793
+    category: skills
+    slug: rain-of-sorrows
+    url: https://pointmongo.com/browse/skills/rain-of-sorrows
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.0048926Z'
+    needsRestat: false
+    missingFields: []

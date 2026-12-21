@@ -1,0 +1,19 @@
+_id: WhUJcLIzqC9Amcxk
+_key: '!items!WhUJcLIzqC9Amcxk'
+name: Celestial Helm of Clever Antagonism
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An etched helm for taunting your enemies mercilessly and then getting out of the way when they come for you.</em></p><p>This steel helm is covered with ornate silver etchings.  It is also a Celestial tier enchanted item.  When equipped it bestows the following benefits: +2 Damage Resistance, +20% Intelligence, +6 Taunt Skill, +6 Dodge Skill, +6 Perception Skill.  This enchanted helm not only grants you the ability to taunt your enemies mercilessly, but also the skills to get the fuck out of the way when they come looking to settle the score.  Good luck with that.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+6 Taunt Skill</li><li>+20% Intelligence</li><li>+6 Perception Skill</li><li>+6 Dodge Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-helm-of-clever-antagonism">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1817
+    category: magic-items
+    slug: celestial-helm-of-clever-antagonism
+    url: https://pointmongo.com/browse/magic-items/celestial-helm-of-clever-antagonism
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.9868115Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: Y2hvtVGIDKEiSBdO
+_key: '!items!Y2hvtVGIDKEiSBdO'
+name: Enchanted Helm of the Iron Bulwark
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A platinum-trimmed great helm named for a children''s-story hero, with Regeneration and an Iron Skin buff that doubles your Damage Resistance.</em></p><p>This finely wrought steel great helm features platinum detailing.  It is also a Platinum tier enchanted item.  When equipped, it bestows the following benefits: +1 Damage Reduction, +5% Strength, +3 Regeneration Skill, Iron Skin Buff - Doubles your Damage Resistance for 30 minutes.  In the children''s stories of the outer systems, The Iron Bulwark stands against all foes.  I think earth had similar stories about an animated toaster.  Your planet''s art and culture were fuckin'' weird.   The enhancements offered by this helm will help you be more like the Iron Bulwark, unless you''re a yellow bellied chicken?  Guess it''s time to find out.  Buck... Buck... Buck.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Strength</li><li>+3 Regeneration Skill</li><li>Iron Skin Buff</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-iron-bulwark">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1801
+    category: magic-items
+    slug: enchanted-helm-of-the-iron-bulwark
+    url: https://pointmongo.com/browse/magic-items/enchanted-helm-of-the-iron-bulwark
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-20T20:23:14.6816613Z'
+    needsRestat: false
+    missingFields: []

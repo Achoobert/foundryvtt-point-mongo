@@ -1,0 +1,23 @@
+_id: vTIHXyyZ3SMCV84Q
+_key: '!journal!vTIHXyyZ3SMCV84Q'
+name: Merritt
+folder: itvvlpVkvm7BV1DM
+pages:
+  - _id: j7ECe4p496KXtPXN
+    _key: '!journal.pages!vTIHXyyZ3SMCV84Q.j7ECe4p496KXtPXN'
+    name: Merritt
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A Bune Runecrafter and tutorial guild guide who lost both eyes in the Hunting Grounds, made his name with runic tattoos and traps, and has no patience for player killers.</em></p><p>Merritt - Bune Runecrafter level 50</p><p>Merritt is a Bune Arcanist class who became a tutorial guild game guide. During his crawl he lost both eyes in the Hunting Grounds and still managed to survive that bloodbath and descend all the way to the 11th floor, where he immediately took a deal.</p><p>His crawl was pretty unremarkable until the Hunting Grounds. But there he made a name for himself generating runic tattoos and traps that served other crawlers well, even after losing his eyes.  This made him an invaluable resource, and many crawlers who survived Faction Wars to take a deal on the 10th floor credit him with their survival.</p><p>Of course he now possesses an ersatz eye enchanted to grant some vision, but intentionally keeps his left eye socket bare, a reminder of the hardships he suffered.</p><p>He tends towards patience with his charges, but has little tolerance of player killers. He also tends to steer crawlers away from bard classes or other classes with patrons.</p><p>His original race is Iguanoid. He decorates his tutorial guild with scrolls of runic designs and flowing calligraphy. Unsurprisingly, he takes up a position as a trainer in the calligraphy training guild after the tutorial floors.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/npcs/merritt">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1805
+    category: npcs
+    slug: merritt
+    url: https://pointmongo.com/browse/npcs/merritt
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-20T20:23:14.8057028Z'
+    needsRestat: false
+    missingFields: []

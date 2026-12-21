@@ -1,0 +1,23 @@
+_id: 1pJ5D8lLTTdUR7Ee
+_key: '!items!1pJ5D8lLTTdUR7Ee'
+name: Man-At-Arms
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class that leads from the front with a shield and tactics, keeping the rest of the party in formation.</em></p><p>You are a seasoned warrior who relies on military discipline, tactical awareness, and defensive combat techniques. As the Man-at-Arms, you excel at drawing your power from experience and leadership. Your greatest weapon is knowing how to keep everyone else alive.</p><p>Someone has to keep these idiots in formation.</p><table><tbody><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Constitution</li><li>+2 Strength</li><li>+1 Charisma</li><li>+1 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Club Skill</li><li>+2 Shield Block Skill</li><li>+2 Catcher Skill</li><li>+2 Tactics Skill</li><li>+2 Shield Crash Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Seasoned Commander: Once per Combat, when you successfully use the Tactics Skill, you may select two different Combat disciplines instead of one. <em>(major)</em></li></ul><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/classes/man-at-arms">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1774
+    category: classes
+    slug: man-at-arms
+    url: https://pointmongo.com/browse/classes/man-at-arms
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:40.8554136Z'
+    needsRestat: false
+    missingFields: []

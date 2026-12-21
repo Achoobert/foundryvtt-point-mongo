@@ -1,0 +1,19 @@
+_id: uYMnyLglrcattn3x
+_key: '!items!uYMnyLglrcattn3x'
+name: Celestial Helm of the Ambush Hunter
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A camouflage-dyed hunter''s helm for very, very quiet ambushes, on mobs or crawlers. It won''t judge. Much.</em></p><p>This steel banded leather helm is dyed a dappled green in colour to provide camouflage.  It is also a Celestial tier enchanted item.  When equipped, it bestows the following benefits: +2 Damage Resistance, +6 Ambush Skill, +20% Constitution, +20% Intelligence, +20% Strength.  Any hunter worth their salt knows you have to be very, very quiet while preparing an ambush.  This applies whether your prey is Dungeon mobs, or fellow Crawlers.  Really, it is up to you.  I won''t judge.  Much.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Helm</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>DR</th><td>2</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+6 Ambush Skill</li><li>+20% Constitution</li><li>+20% Intelligence</li><li>+20% Strength</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magic-items/celestial-helm-of-the-ambush-hunter">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1813
+    category: magic-items
+    slug: celestial-helm-of-the-ambush-hunter
+    url: https://pointmongo.com/browse/magic-items/celestial-helm-of-the-ambush-hunter
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-21T03:08:42.982444Z'
+    needsRestat: false
+    missingFields: []

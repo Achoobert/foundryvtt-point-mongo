@@ -1,0 +1,42 @@
+_id: RJAdF6OMCpDb3woR
+_key: '!items!RJAdF6OMCpDb3woR'
+name: Finale
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><strong>Missing:</strong> governing stat</p><p><em>A once-per-fight finishing strike that gains a die of damage for every round you wait.</em></p><p>After building anticipation throughout Combat, you unleash a devastating theatrical finishing strike. The longer you wait, the more devastating the Attack will be. You will use your equipped weapon to make the Attack.</p><p>For each Round of Combat that has finished, Finale will grant a +1d8 bonus damage die to your weapon Attack, hitting a maximum of +4d8.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>Damage is equal to your equipped weapon.</td></tr></tbody></table><hr><p><em>Source: Community submission — JackWreckem. From <a href="https://pointmongo.com/browse/skills/finale">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: 5 feet
+  cooldown: Once per Combat
+  limitations: This may only be used once per Combat.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: JSpHray1bKjoy416
+      rankThreshold: 5
+      description: <p>Increase the maximum bonus damage to +5d8.</p>
+    - id: TPdTkvd58U45EYOr
+      rankThreshold: 10
+      description: <p>Make the Finale Attack at Advantage.</p>
+    - id: 5s6lBlmMXSAOEpIE
+      rankThreshold: 15
+      description: <p>Increase the maximum bonus damage to +6d8.</p>
+flags:
+  point-mongo:
+    id: 1788
+    category: skills
+    slug: finale
+    url: https://pointmongo.com/browse/skills/finale
+    source: Community submission — JackWreckem
+    tags: []
+    updatedAt: '2026-12-20T19:14:41.000056Z'
+    needsRestat: false
+    missingFields:
+      - governing stat
