@@ -1,0 +1,24 @@
+_id: ayS6Nt19xlTYQbwE
+_key: '!items!ayS6Nt19xlTYQbwE'
+name: Robotics Coach
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>An Engineer/Wizard class that coaches from behind the control panel, building robot buddies and disarming traps.</em></p><p>You don''t need to scream from the sidelines, your carefully crafted responses are as poignant as they are deadly.</p><table><tbody><tr><th>DR</th><td>1</td></tr><tr><th>Crafting table</th><td>Tier 1 Electronics Table</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 INT</li><li>+3 Cha</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Engineering</li><li>+2 Electronics</li><li>+1 Motivational Speaking</li><li>+1 Pattern Recognition</li><li>+2 Control Panel Programming</li></ul><p><strong>Benefits</strong></p><ul><li>Electronic Identify <em>(minor)</em></li><li>Fusebox Detector <em>(minor)</em></li><li>Trap Disable <em>(moderate)</em></li><li>Robot Buddy - Build Robots for a variety of tasks <em>(major)</em></li><li>Electronics can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Susceptible to fear based attacks <em>(2 pt)</em></li><li>-2 CON <em>(1 pt)</em></li><li>-2 STR <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Vitrius. From <a href="https://pointmongo.com/browse/classes/robotics-coach">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Engineer
+    - Wizard
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1839
+    category: classes
+    slug: robotics-coach
+    url: https://pointmongo.com/browse/classes/robotics-coach
+    source: Community submission — Vitrius
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9672043Z'
+    needsRestat: false
+    missingFields: []

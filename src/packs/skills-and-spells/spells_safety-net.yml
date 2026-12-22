@@ -1,0 +1,42 @@
+_id: IjXFY728Gyy4V95j
+_key: '!items!IjXFY728Gyy4V95j'
+name: Safety Net
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Heightened senses that kick in when danger does, helping you and anyone you pull in find the threat and survive.</em></p><p>This is technically a spell/skill but I’m putting it into spells to help justify its active component.</p><p>Congratulations Crawler, you know how not to die!!!!!! When entering a dangerous situation Safety Net will activate for X ( 1 times level of Intelligence) seconds which will heighten your cognition, take half your mana, and allow you to (maybe) find the threat and help you and the people around you survive. During this time at the cost of ¼ your maximum mana per creature you may also bring other living creatures into the safety net.</p><table><tbody><tr><th>Limitations</th><td>This skill will only be available to learn from items, god worship, or maybe certain classes.</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/spells/safety-net">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 10
+  range: Line of Sight
+  duration: 1 x points of intelligence
+  cooldown: 24 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: bY4CPc6iVtkOFvp8
+      rankThreshold: 5
+      description: <p>Decreases cost to bring others in to ⅛ of your mana</p>
+    - id: lyOj2kt363NlQQil
+      rankThreshold: 10
+      description: <p>Creates a literal safety net around you and those you drag in which will act as a temporary shield against fall damage and blunt force attacks.</p>
+    - id: NJve5b4kP6F8wlrr
+      rankThreshold: 15
+      description: <p>Strengthens the created safety net to allow it to remain for 5 seconds after the spells effect has ended.</p>
+flags:
+  point-mongo:
+    id: 1858
+    category: spells
+    slug: safety-net
+    url: https://pointmongo.com/browse/spells/safety-net
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0308015Z'
+    needsRestat: false
+    missingFields: []

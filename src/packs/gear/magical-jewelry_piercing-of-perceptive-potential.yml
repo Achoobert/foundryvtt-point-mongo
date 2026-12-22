@@ -1,0 +1,19 @@
+_id: RCjQ6G3fcvT3Irrz
+_key: '!items!RCjQ6G3fcvT3Irrz'
+name: Piercing of Perceptive Potential
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A large gold hoop that sharpens your Perception, if you''ll stab it through a soft bit of yourself first.</em></p><p>This large gold hoop is a Silver tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits: +1 Perception Skill.  So, let me get this straight...you''d stab this little hoop through a soft bit of your body for a minor stat increase?  Damn, you nasty.  I sincerely hope it helps!</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Perception Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/piercing-of-perceptive-potential">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1853
+    category: magical-jewelry
+    slug: piercing-of-perceptive-potential
+    url: https://pointmongo.com/browse/magical-jewelry/piercing-of-perceptive-potential
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0039378Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: 6Sns6N9wxKYd7vuc
+_key: '!items!6Sns6N9wxKYd7vuc'
+name: Piercing of Health Recovery
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A gold hoop with a dangling plus sign that restores you to full health once per floor, like an extra life stuck somewhere uncomfortable.</em></p><p>This small gold hoop features a small dangling + symbol ornament.  This is a Silver tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits: Recovery - full health once per floor.  This enchanted item is almost like having an extra life stuck somewhere uncomfortable.  Try not to  do anything too stupid.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Once per floor: Recovery (full Health)</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/piercing-of-health-recovery">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1851
+    category: magical-jewelry
+    slug: piercing-of-health-recovery
+    url: https://pointmongo.com/browse/magical-jewelry/piercing-of-health-recovery
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.001906Z'
+    needsRestat: false
+    missingFields: []

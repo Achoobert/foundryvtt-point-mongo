@@ -1,0 +1,23 @@
+_id: tqRX82Am1M4kgsq9
+_key: '!journal!tqRX82Am1M4kgsq9'
+name: Yosef, God of Fairness and Charity
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: 9kqShS5Tzx9UMLm5
+    _key: '!journal.pages!tqRX82Am1M4kgsq9.9kqShS5Tzx9UMLm5'
+    name: Yosef, God of Fairness and Charity
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A god of light and charity whose followers are kind, though he''s kind of a dick if you won''t share your loot.</em></p><p>You know that one guy at the grocery store who stares over your shoulder when the card reader asks about a charity and will publicly shame you if you press skip? That''s basically Yosef. Although most adherents of this god are actually extremely kind, he is kind of a dick if you don’t want to give your hard-earned loot to others.</p><p>Wears a dark brown long coat and appears as a humanoid made of light</p><table><tbody><tr><th>title</th><td>God of Fairness and Charity</td></tr><tr><th>temple</th><td>Golden Stone</td></tr><tr><th>offering</th><td>Gift one item to a crawler or NPC twice a day Donate 25% of your floors earnings to panhandlers (If this is not a city floor then you may also donate at a shrine in his temple or in your personal space)</td></tr><tr><th>rival</th><td>Johann, God of Dealmaking and Commerce</td></tr><tr><th>skills</th><td>["Spread the Wealth","Safety Net"]</td></tr><tr><th>stat</th><td>Intelligence</td></tr><tr><th>symbol</th><td>A box with a heart on it</td></tr><tr><th>acolyte</th><td>["Regain 25% of your max health and lift fatigue once per day when performing the Daily Offering","Rank 1 in the Spread the Wealth skill"]</td></tr><tr><th>devotee</th><td>["Cast Safety Net at Rank 10 once per day","Gain Rank 5 Detect Lies Skill"]</td></tr><tr><th>zealot</th><td>["Rank 15 Dumpster Diving","Advances ability to cast Safety Net to Rank 15"]</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/deities/yosef-god-of-fairness-and-charity">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1855
+    category: deities
+    slug: yosef-god-of-fairness-and-charity
+    url: https://pointmongo.com/browse/deities/yosef-god-of-fairness-and-charity
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0258284Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,41 @@
+_id: RW2yEIe8GyDpqw7k
+_key: '!items!RW2yEIe8GyDpqw7k'
+name: Lacerate
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>An edged-weapon strike aimed to draw blood, leaving the target with a Blood Trail on a great success.</em></p><p>Attacking with an edged weapon you strike an enemy aiming to draw blood, deal 1d4+dex damage instead of weapon''s base damage. On great success or better apply Blood Trail to the target.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr><tr><th>Base damage</th><td>1d4 + Dex</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/lacerate">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Melee
+  cooldown: 60 seconds
+  limitations: Only usable with edged weapons
+  aiFavor: 0
+  baseDamage:
+    dice: 1d4
+    stat: dex
+    damageType: slashing
+  upgrades:
+    - id: 2w5HoX9vKG2AHvcq
+      rankThreshold: 5
+      description: <p>This attack deals the weapon's base damage. Applies Blood Trail on great success or better.</p>
+    - id: N5OUPZb3WUVUtB3v
+      rankThreshold: 10
+      description: <p>Always applies Blood Trail on hit and deals 1d4+dex additional damage.</p>
+    - id: Rc7YDC7bPW4MpVjj
+      rankThreshold: 15
+      description: <p>Now applies d4 stacks of blood trail on hit. Enemies suffering from a debuff have disadvantage to Evade this strike.</p>
+flags:
+  point-mongo:
+    id: 1840
+    category: skills
+    slug: lacerate
+    url: https://pointmongo.com/browse/skills/lacerate
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.982799Z'
+    needsRestat: false
+    missingFields: []

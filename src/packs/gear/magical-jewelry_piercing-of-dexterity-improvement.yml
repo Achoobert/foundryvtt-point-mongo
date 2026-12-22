@@ -1,0 +1,19 @@
+_id: nlhuvZyKnKf2Neoz
+_key: '!items!nlhuvZyKnKf2Neoz'
+name: Piercing of Dexterity Improvement
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small silver hoop that makes you a little nimbler, in exchange for a hole somewhere tender.</em></p><p>This small silver hoop is a Silver tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits: +2 Dexterity.  So...you''d pierce a tender piece of your body for a minor stat boost?  Seriously?!? You are my kinda people, Crawler.  Get to it!</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Dexterity</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/piercing-of-dexterity-improvement">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1850
+    category: magical-jewelry
+    slug: piercing-of-dexterity-improvement
+    url: https://pointmongo.com/browse/magical-jewelry/piercing-of-dexterity-improvement
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0008274Z'
+    needsRestat: false
+    missingFields: []

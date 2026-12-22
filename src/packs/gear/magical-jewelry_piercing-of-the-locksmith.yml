@@ -1,0 +1,19 @@
+_id: i33hVItfRgGbNBr1
+_key: '!items!i33hVItfRgGbNBr1'
+name: Piercing of the Locksmith
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small silver barbell that helps you into locked places, or into a jail cell if the town guards catch you at it.</em></p><p>This small silver barbell piercing is a Silver tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits: +1 Lockpicking Skill.  This enchanted item might help you find your way into locked places...or it might help you find your way into a Jail cell if you get caught attempting your new skill where the town guards can see you...I guess we''ll have to wait to find out.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Lockpicking Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/piercing-of-the-locksmith">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1849
+    category: magical-jewelry
+    slug: piercing-of-the-locksmith
+    url: https://pointmongo.com/browse/magical-jewelry/piercing-of-the-locksmith
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9998347Z'
+    needsRestat: false
+    missingFields: []

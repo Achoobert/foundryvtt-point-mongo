@@ -1,0 +1,23 @@
+_id: 8WtxF5BFWt2WxEwy
+_key: '!items!8WtxF5BFWt2WxEwy'
+name: Weekend Warrior
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter class running on beer, bravado and a good stretch, who hits hard until the hamstrings give out.</em></p><p>Your planet was chock full of overweight, middle-aged men who did fuck-all 5 days a week then spending 48 hours pretending they shed 20 years. They''d slam beers, play football, remodel bathrooms and tackle pretty much any physical task with nothing but a denial of time''s effect on the human body and a shit-ton of unwarranted confidence.</p><p>Bring that energy into your crawl. Throw yourself into combat with frank ignorance of your likely death or,  at the very least, maiming. Punish your foes for underestimating you, your sense of confidence, and the power of a good stretch. Just remember: you''re not as good as you once were, but you''re as good once as you ever were.</p><table><tbody><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+8 strength</li><li>+4 dexterity</li><li>+4 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 in one weapon skill</li><li>+3 in jumping, climbing, running, or swimming skill</li></ul><p><strong>Benefits</strong></p><ul><li>add your stat mod a second time for climbing, jumping, running, or swimming (whichever you selected above) if you get 2 minutes of stretching in beforehand <em>(minor)</em></li><li>Completely Unwarranted Confidence - the first time each day you make a skill check in a skill you are not trained in, you may roll without disadvantage <em>(moderate)</em></li><li>double your stat mod to your next attack after successfully evading an attack <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Don''t Forget to Stretch - you have to spend 1 hour a day stretching or will gain a minor or major injury on your first major or critical failure on a str, dex, or con based check <em>(1 pt)</em></li><li>when below 50% HP suffer -8 strength, -4 constitution,  and -4 dexterity <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/weekend-warrior">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1837
+    category: classes
+    slug: weekend-warrior
+    url: https://pointmongo.com/browse/classes/weekend-warrior
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9647086Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: n53dSTOtoREz4OTB
+_key: '!items!n53dSTOtoREz4OTB'
+name: Piercing of the Reclaimer
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small silver hoop that sharpens your Salvage skill, for crawlers who still want to recycle on a planet Borant already trashed.</em></p><p>This small silver hoop is a Silver tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefit: +1 Salvage Skill.  So you want to do your part and do your best to reduce, reuse, and recycle?  Too bad Borant has already trashed your filthy mud-ball of a Planet.  Better luck next time bucko.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+1 Salvage Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/piercing-of-the-reclaimer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1844
+    category: magical-jewelry
+    slug: piercing-of-the-reclaimer
+    url: https://pointmongo.com/browse/magical-jewelry/piercing-of-the-reclaimer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9947997Z'
+    needsRestat: false
+    missingFields: []

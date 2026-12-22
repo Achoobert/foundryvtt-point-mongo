@@ -1,0 +1,45 @@
+_id: 0ujWJ0AF0DgDUf64
+_key: '!items!0ujWJ0AF0DgDUf64'
+name: Super Soaker
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>A jet of water like a garden hose that can put out a fire, and at higher ranks knocks enemies flat.</em></p><p>Spray a jet of water. The amount of water generated is F+ Spell Rank gallons. This water is fired as if shot from a hose over 10 seconds. So maybe you can put out a fire or something.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/super-soaker">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 3
+  range: 10 ft
+  duration: 10 seconds
+  cooldown: 10 seconds
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Druid
+    - cleric
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 0U2v2r9028TxGABQ
+      rankThreshold: 5
+      description: <p>The jet may be pressurized enough to deal 1d4+F bludgeoning damage or push target 5 ft.</p>
+    - id: tym2ZRt7VeEuc5o9
+      rankThreshold: 10
+      description: <p>You may now unleash a deluge around yourself, hitting everyone in an adjacent space and hit them with Staggered. Or you push one target 10ft and deal 2d4+F damage to them.</p>
+    - id: IAFU595rDW10ymFe
+      rankThreshold: 15
+      description: <p>The AoE effect around you is 10ft and all hit are affected with take down and 2d4+F damage. Single targets are dealt 6d4+F bludgeoning damage, are shoved 10 ft, and have take down.</p>
+flags:
+  point-mongo:
+    id: 1860
+    category: spells
+    slug: super-soaker
+    url: https://pointmongo.com/browse/spells/super-soaker
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0326432Z'
+    needsRestat: false
+    missingFields:
+      - base damage

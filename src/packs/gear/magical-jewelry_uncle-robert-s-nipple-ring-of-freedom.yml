@@ -1,0 +1,19 @@
+_id: HXJkJwGAOHCMmlIb
+_key: '!items!HXJkJwGAOHCMmlIb'
+name: Uncle Robert's Nipple Ring of Freedom
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>Uncle Robert''s little golden act of defiance: it pushes back against Force damage and casts Liberation Day every six hours.</em></p><p>Do you hate being pushed around and being told what to do? Do you feel as if the world around you is making you feel as if you have to conform to society''s standards? Well fear no more! It turns out your uncle Robert also felt the same way but was too much of a coward to actually do anything to change society''s standards of how he was treated. Now he doesn''t have to worry about it, as you are all as good as dead anyway! This small golden nipple ring allows you to have a greater opportunity to resist but not entirely negate the outside forces of society (and actual Force damage too!), as well as let you cast the Liberation Day spell at Rank 3 once every 6 hours. You better hope that you''re able to pull this off, because Uncle Robert sure as hell wasn''t able to.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Force damage</li><li>Liberation Day Spell at Rank 3, no Mana cost, 6 hour cooldown</li></ul><hr><p><em>Source: Community submission — Ikashi. From <a href="https://pointmongo.com/browse/magical-jewelry/uncle-robert-s-nipple-ring-of-freedom">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1843
+    category: magical-jewelry
+    slug: uncle-robert-s-nipple-ring-of-freedom
+    url: https://pointmongo.com/browse/magical-jewelry/uncle-robert-s-nipple-ring-of-freedom
+    source: Community submission — Ikashi
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9937533Z'
+    needsRestat: false
+    missingFields: []

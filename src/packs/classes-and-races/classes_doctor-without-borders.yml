@@ -1,0 +1,23 @@
+_id: jKYAJABVoxSyWxSk
+_key: '!items!jKYAJABVoxSyWxSk'
+name: Doctor Without Borders
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Healer class for battlefield medics who set up clinics with duct tape and idealism, and run toward crawlers in trouble.</em></p><p>Not all things that come from war are bad. Usually, though, it''s bad stuff. Like famine, displacement, enslavement, disruption of crucial infrastructure, emergence of diseases, crime. You get the picture.</p><p>And who cleans up these messes left behind by war? Certainly not the combatants. No, no, no. Messes are for NGOs, not powerful governments with vast resources.</p><p>One such organization was pretty much the face of hope in regions torn by war, forgotten by their governments, and wracked with plague and famine. In fact, there''s still a goodly number of them on the surface still carrying out their work, Collapse be damned.</p><p>I, of course, am referring to Médecins Sans Frontières.</p><p>Armed with a degree in medicine, a roll of duct tape, and an idealism that makes you want to vomit, these brazen men and women move into the areas of most need to provide necessary treatment where it''s needed most. With almost no resources they establish functional clinics and surgeries. It''s like if MacGyver had an MD.</p><p>Do you have what it takes to put your life on the line for your fellow crawlers? Then accept our honorary degree and become a Doctor Without Borders today.</p><p>(I''m not kidding. We''ll give you a Borant Corporation Presents Dungeon Crawler World: Earth School of Medicine diploma)</p><table><tbody><tr><th>Prerequisites</th><td>Rank 5 or higher First Aid skill</td></tr><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Dexterity</li><li>+2 Constitution</li><li>+5 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 First Aid skill</li><li>+2 Streetwise skill</li><li>+2 to Fabricate, Engineering, Repair, or Alchemy skill</li><li>+2 Heal Others spell</li></ul><p><strong>Benefits</strong></p><ul><li>gain +10 move when approaching non-hostile crawlers/NPCs when they are below 50% health <em>(minor)</em></li><li>+1 to advancement rolls for first aid and healing spells <em>(moderate)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/doctor-without-borders">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Healer
+  prerequisites: Rank 5 or higher First Aid skill
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1838
+    category: classes
+    slug: doctor-without-borders
+    url: https://pointmongo.com/browse/classes/doctor-without-borders
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9662601Z'
+    needsRestat: false
+    missingFields: []

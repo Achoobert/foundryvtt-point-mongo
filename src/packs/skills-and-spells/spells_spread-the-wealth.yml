@@ -1,0 +1,43 @@
+_id: wa1K4vizd6WbCHiO
+_key: '!items!wa1K4vizd6WbCHiO'
+name: Spread the Wealth
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>Share every buff and debuff on you with everything within a 100-foot circle, for better or worse.</em></p><p>This spell allows you to spread all debuffs and/or buffs affecting you to all creatures within a 100ft diameter circle around you.</p><table><tbody><tr><th>Limitations</th><td>Can only be gained by worshipping Yosef, God of Fairness and Charity</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/spells/spread-the-wealth">Point Mongo</a>.</em></p>'
+  governingStat: con
+  manaCost: 10
+  range: 100ft
+  duration: Instant
+  cooldown: 1 hour
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 6eFVbj2COXcMe5iF
+      rankThreshold: 5
+      description: <p>Allows you to choose which debuffs/buffs to spread and what creatures they spread to.</p>
+    - id: hUfO3cxxh0VrxxEY
+      rankThreshold: 10
+      description: <p>Increases range to 300ft diameter</p>
+    - id: TpLd86kIcM5ba9X4
+      rankThreshold: 15
+      description: <p>Allows you to combine this spell with debuff or buff enhancing spells</p>
+flags:
+  point-mongo:
+    id: 1857
+    category: spells
+    slug: spread-the-wealth
+    url: https://pointmongo.com/browse/spells/spread-the-wealth
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0298254Z'
+    needsRestat: false
+    missingFields:
+      - base damage

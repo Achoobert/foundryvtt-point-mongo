@@ -1,0 +1,42 @@
+_id: tdcqM4ERUo4KI9dm
+_key: '!items!tdcqM4ERUo4KI9dm'
+name: Look! A Distraction!
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Throw a sound of your choosing anywhere you can see, loud or soft, to pull attention where you want it.</em></p><p>Create a sound of your choosing at a location you can see within 100 ft. The noise is as loud or as soft as you choose and cannot last more than 10 seconds.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/look-a-distraction">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  manaCost: 6
+  range: 100 ft
+  duration: 10 seconds
+  cooldown: 1 hour
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: YvlFPRyCBilNEpPd
+      rankThreshold: 5
+      description: <p>You no longer need line of sight so long as the area is revealed on your map.</p>
+    - id: 9CS2pT3SPlgShAqc
+      rankThreshold: 10
+      description: <p>Increase duration to up to 1 minute. Range increases to 200 ft.</p>
+    - id: WSUVA8P0wiMHX6q5
+      rankThreshold: 15
+      description: <p>Increase duration to 5 minutes. All enemies and NPCs with a intelligence at least 50 below your charisma are drawn to the sound and captivated until they are attacked.</p>
+flags:
+  point-mongo:
+    id: 1859
+    category: spells
+    slug: look-a-distraction
+    url: https://pointmongo.com/browse/spells/look-a-distraction
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0317106Z'
+    needsRestat: false
+    missingFields: []

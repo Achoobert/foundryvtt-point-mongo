@@ -1,0 +1,24 @@
+_id: LzFprt1aZ0WB6vGk
+_key: '!journal!LzFprt1aZ0WB6vGk'
+name: Johann, God of Dealmaking and Commerce
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: 9oq8MSQYOmBu3sd1
+    _key: '!journal.pages!LzFprt1aZ0WB6vGk.9oq8MSQYOmBu3sd1'
+    name: Johann, God of Dealmaking and Commerce
+    type: text
+    text:
+      format: 1
+      content: '<p><strong>Missing:</strong> Daily offering</p><p><em>The golden-skinned god of deals too good to be true, whose followers track their money and turn kills into gold.</em></p><p>Have you ever heard a deal that’s too good to be true, that seems like such an absolute steal you spend more money than you were originally going to? That type of advertising strategy and many more were pioneered by adherents of this god.</p><p>He is a muscular humanoid with golden skin and blue eyes wearing a black business suit.</p><table><tbody><tr><th>title</th><td>God of Dealmaking and Commerce</td></tr><tr><th>temple</th><td>Golden Stone</td></tr><tr><th>rival</th><td>Yosef, God of Fairness and Charity</td></tr><tr><th>skills</th><td>["Marked Bills","Ya Gotta Spend Money to Make Money"]</td></tr><tr><th>stat</th><td>Charisma</td></tr><tr><th>symbol</th><td>A coin with a wide toothy grin upon it</td></tr><tr><th>acolyte</th><td>["Double Charisma Mod twice per day when making deals or attempting to swindle someone out of their funds","Rank 1 in the Marked Bills skill"]</td></tr><tr><th>devotee</th><td>["Ability to cast Ya Gotta Spend Money to Make Money at Rank 15 once per day.","Immunity to Charm"]</td></tr><tr><th>zealot</th><td>["Rank 15 in Perception","Advances your ability to cast Ya Gotta Spend Money to Make Money to Rank 20"]</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/deities/johann-god-of-dealmaking-and-commerce">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1854
+    category: deities
+    slug: johann-god-of-dealmaking-and-commerce
+    url: https://pointmongo.com/browse/deities/johann-god-of-dealmaking-and-commerce
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-22T03:55:32.0248564Z'
+    needsRestat: false
+    missingFields:
+      - Daily offering

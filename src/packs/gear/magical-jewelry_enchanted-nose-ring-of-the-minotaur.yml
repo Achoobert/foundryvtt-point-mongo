@@ -1,0 +1,19 @@
+_id: Ll6mr7hq5oah3nUL
+_key: '!items!Ll6mr7hq5oah3nUL'
+name: Enchanted Nose Ring of the Minotaur
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A heavy bronze septum ring ripped from a minotaur''s nose that makes you hit like one, especially if you''re bull-headed.</em></p><p>This septum piercing once belonged to a minotaur, presumably right up until you ripped this out of the poor bastard''s nose. It''s not the finest craftsmanship: a heavy, bronzed ring. It does make you a formidable fighter, especially if you''re bull-headed.</p><p>Warning: all piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>May only be used as a nasal septum piercing</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Strength</li><li>+3 Noggin Knocker skill</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-nose-ring-of-the-minotaur">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1842
+    category: magical-jewelry
+    slug: enchanted-nose-ring-of-the-minotaur
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-nose-ring-of-the-minotaur
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9926967Z'
+    needsRestat: false
+    missingFields: []

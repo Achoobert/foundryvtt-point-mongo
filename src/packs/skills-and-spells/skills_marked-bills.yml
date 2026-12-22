@@ -1,0 +1,41 @@
+_id: POXIGPY7L9703BLv
+_key: '!items!POXIGPY7L9703BLv'
+name: Marked Bills
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Track any money that has passed through your hands, out to a mile and growing. Only Johann''s faithful learn it.</em></p><p>You gain the ability to track any money that has passed your hand… up to a certain distance (1 mile) of course but heyyy not too bad if you ask me.</p><table><tbody><tr><th>Category</th><td>Passive</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/skills/marked-bills">Point Mongo</a>.</em></p>'
+  governingStat: int
+  category: passive
+  attackType: ''
+  isPassive: true
+  range: 1 mile
+  cooldown: ''
+  limitations: This skill may only be gained through worshipping Johann, The God of Dealmaking and Commerce
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: 5VmagZBUlmiCUa03
+      rankThreshold: 5
+      description: <p>Increases your tracking range to 2 miles and allows you to choose to track any item you touch with a value of over 100 gold as well.</p>
+    - id: X4rDG0eBhnLtjYQm
+      rankThreshold: 10
+      description: <p>Increases your tracking range to 4 miles and lowers the monetary value needed to track to anything above 50 gold.</p>
+    - id: 0NDmemkFM5DjvCB7
+      rankThreshold: 15
+      description: <p>Increases your tracking range to 10 miles and allows you to also track anything that you touch that is above a monetary value of 25 gold.</p>
+flags:
+  point-mongo:
+    id: 1841
+    category: skills
+    slug: marked-bills
+    url: https://pointmongo.com/browse/skills/marked-bills
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-22T03:55:31.9838476Z'
+    needsRestat: false
+    missingFields: []
