@@ -1,0 +1,19 @@
+_id: hr04X5wsFJNrSGxz
+_key: '!items!hr04X5wsFJNrSGxz'
+name: Enchanted Navel Ring of the Harem Queen
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A gaudy gold-and-ruby relic of Yarilo''s hidden harems that makes you dazzling, and lets you captivate or charm a crowd for as long as you keep dancing.</em></p><p>Harems are definitely a thing everywhere else in the universe. The Dungeon is no different. Demons and fallen gods have harems in Sheol and The Nothing. Some gods have harems on the 12th floor. Most notorious of the harems out there all belonged to Yarilo, God of Lust.</p><p>He hid his harems throughout the floors, trying to keep them out of the sight of Apito. When he wasn''t balls-deep in whatever various fetishes and fantasies he held dear at any one time, (which was pretty much never), he would attend to other duties, but he rarely spent much time in any one of his harems.</p><p>While away he would leave his harems in the care of a "queen". Really just his favored consort, the Harem Queen would keep everyone in line, make sure all needs were taken care of. Even after Yarilo was banished to the nothing, these women retained Yarilo''s favor and kept his harems open and operational, adopting a role as maitre d'' to the general public. They hoped frequent offerings of lust would bring their master back from his banishment.</p><p>Ultimately, these harems were ferreted out by followers of Apito and their men and women were slaughtered in the name of purity and sanctity. But some relics of the harems remain.</p><p>This gaudy piercing is one such relic. It is an ornate piece of craftsmanship made of fine gold shaped in the image of a glistening sheaf of wheat encircled in rubies cut to look like a crown of red flowers, with several other rubies shaped like petals dangling from fine golden links.</p><p>Warning: This ring will only work if placed in the navel and will have no effects if not visible. All piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>Limitations</th><td>This may only be used as a navel piercing. It has no effect if not visible.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+10% Charisma</li><li>+5 Performance skill</li><li>+5 Intimate Touches spell</li><li>Yvan Eht Nioj benefit: Once per day - While dancing you may perform an opposed charisma check against up to CHA targets. On success they are captivated by your performance and will watch you intently, suffering disadvantage to rolls. On great success or better they are charmed and will follow your instructions (within reason). Effect ends when you stop dancing, when they are attacked by you or an ally, or after 5 minutes. Whichever comes first.</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-navel-ring-of-the-harem-queen">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1863
+    category: magical-jewelry
+    slug: enchanted-navel-ring-of-the-harem-queen
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-navel-ring-of-the-harem-queen
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7836738Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: uZohDFtIf5N5oRI4
+_key: '!items!uZohDFtIf5N5oRI4'
+name: Enchanted Piercing of the Charismatic Sage
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small barbell that makes you both smarter and more attractive, though the comments section will have opinions about the look.</em></p><p>This small barbell shaped piercing is a Gold tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits:  +5 Charisma, +5 Intelligence.  Who knew that piercing your tender bits could make you both smarter, and more attractive?  Let''s chalk this one up as a win-win, even though you now look like a thirsty sex-worker.  I don''t judge.  I leave that to the audience at home.  Maybe stay away from the social media feed for a while...those comments are going to get harsh.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Charisma</li><li>+5 Intelligence</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-charismatic-sage">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1869
+    category: magical-jewelry
+    slug: enchanted-piercing-of-the-charismatic-sage
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-charismatic-sage
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7898571Z'
+    needsRestat: false
+    missingFields: []

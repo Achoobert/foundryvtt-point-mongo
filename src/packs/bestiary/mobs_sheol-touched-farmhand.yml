@@ -1,0 +1,76 @@
+_id: pvOKrwOlJb1qUtf6
+_key: '!actors!pvOKrwOlJb1qUtf6'
+name: Sheol-Touched Farmhand
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A fireproof, mean-tempered laborer who keeps the fiendish fowl in line and clobbers anyone near the flock with a shovel or a wrench.</em></p><p>While a lot of different species raise fiendish fowl for a number of purposes, generally you''re going to want a degree of inflammability when dealing with this plucky poultry.</p><p>Enter sheol-touched laborers. They''re already pretty much pariahs in any setting, and pretty much no one wants to mess with chickens that lay incendiary eggs. Fortunately these guys come packaged with the requisite fire-proofing to weather the moods of their birds and the meanness to keep most of them in line.</p><p>They defend their flocks with whatever they have at hand, usually a blunt object like a shovel or a wrench. They don''t take prisoners and they won''t say no to more food for the fowl.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/mobs/sheol-touched-farmhand">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 4
+  size: Medium (4)
+  creatureType: Humanoid
+  move: '30'
+  hbSlotsOverride: null
+  hb:
+    value: 4
+    max: 4
+  dr: 1
+  stats:
+    str:
+      value: 5
+    dex:
+      value: 4
+    con:
+      value: 5
+    int:
+      value: 2
+    cha:
+      value: 1
+items:
+  - _id: 0Bo54FBhbulNfQLk
+    _key: '!actors.items!pvOKrwOlJb1qUtf6.0Bo54FBhbulNfQLk'
+    name: Clobber
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6 + 4
+      damageType: bludgeoning
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Target is staggered on critical failure on evade.</p>
+  - _id: lDGagy55CHhCJUvQ
+    _key: '!actors.items!pvOKrwOlJb1qUtf6.lDGagy55CHhCJUvQ'
+    name: Go, Random Shit!
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6 +2
+      damageType: bludgeoning
+      range: 20 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: Sheol-Touched Farmhand
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1861
+    category: mobs
+    slug: sheol-touched-farmhand
+    url: https://pointmongo.com/browse/mobs/sheol-touched-farmhand
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.6394865Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: by9k4dsjRDLeDGzW
+_key: '!items!by9k4dsjRDLeDGzW'
+name: Enchanted Piercing of the Unweathered Ranger
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small copper hoop for fantasy woodsmen in the making: a little more muscle and a better nose for tracking.</em></p><p>This small Copper hoop is a Gold tier enchanted item.   When equipped, it bestows the following benefits:  +3 Strength, +1 Tracking Skill.  So, you fancy yourself a hero, like the fantasy woodsmen of your world''s literature?  This enchanted piercing will help give you a boost to start you on your path.  Try not to get eaten by the next mob you come across.  All piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Strength</li><li>+1 Tracking Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-unweathered-ranger">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1870
+    category: magical-jewelry
+    slug: enchanted-piercing-of-the-unweathered-ranger
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-unweathered-ranger
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7907857Z'
+    needsRestat: false
+    missingFields: []

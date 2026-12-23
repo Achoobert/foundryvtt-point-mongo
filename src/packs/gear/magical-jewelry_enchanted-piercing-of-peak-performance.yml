@@ -1,0 +1,19 @@
+_id: wCRdaURMKKlhJBk6
+_key: '!items!wCRdaURMKKlhJBk6'
+name: Enchanted Piercing of Peak Performance
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small titanium piercing that makes you tougher and quicker, for anyone willing to pierce their tender bits for it.</em></p><p>This small titanium piercing is a Gold tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits: +5 Constitution, +4 Dexterity.  Oh, let me get this straight.  You''re willing to pierce the tender bits of your anatomy for a stat increase?  You''re obviously my kind of meat puppet.  I''ll keep that in mind if you manage to survive for a little while.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Constitution</li><li>+4 Dexterity</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-peak-performance">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1867
+    category: magical-jewelry
+    slug: enchanted-piercing-of-peak-performance
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-peak-performance
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7878888Z'
+    needsRestat: false
+    missingFields: []

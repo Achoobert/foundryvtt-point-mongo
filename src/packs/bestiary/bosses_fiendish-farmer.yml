@@ -1,0 +1,92 @@
+_id: vUI90LrTn5hq5eyj
+_key: '!actors!vUI90LrTn5hq5eyj'
+name: Fiendish Farmer
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A Sheol-tainted poultry farmer who has lost his mind to the clucking, fighting with a flaming pitchfork and sending his fiendish flock back in for another peck.</em></p><p>One cannot spend much time in Sheol before it starts to seep into their being. It permeates everything it touches and corrupts it into something else. I mean, just look at all these damned chickens and sheol-touched everywhere. And they''re getting off relatively easily, far removed from proximity to Sheol as they are.</p><p>To farm these creatures is to live off them. They are your livelihood. They are your survival. You eat their flesh, their eggs, and they become part of you too. Even if you''ve never even so much as smelled a demon, you too become steeped in the taint over time.</p><p>That''s precisely what happened to this poor bastard. He has been doing this job so long he cannot remember a time before he was surrounded by incessant clucking, before his only conversation was shouting at his farmhands, before his dreams were bathed in all-consuming fire. It''s not been good for his sanity. His entire being is merely an extension of his flock and this floor''s food economy. He thinks not beyond what keeps his flock safe and fed and ready for processing for consumption by the other mobs.</p><p>Now that he has eyes on you, looks like meat is back on the menu, birds.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/bosses/fiendish-farmer">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 7
+  size: Medium (4)
+  creatureType: Humanoid, Demonic
+  move: '30'
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 12
+    dex:
+      value: 12
+    con:
+      value: 12
+    int:
+      value: 5
+    cha:
+      value: 5
+items:
+  - _id: DlUuAY9QCLsN8cwf
+    _key: '!actors.items!vUI90LrTn5hq5eyj.DlUuAY9QCLsN8cwf'
+    name: Pitchfork
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d4+4
+      damageType: piercing
+      range: melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Deals an additional d4 fire damage</p>
+  - _id: xFDPOLMk7rrh55o7
+    _key: '!actors.items!vUI90LrTn5hq5eyj.xFDPOLMk7rrh55o7'
+    name: Pitchfork throw
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: d8+4
+      damageType: piercing
+      range: 40 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Also deals d4 fire damage. If thrown, the pitchfork cannot be used again until next round, when he summons it back.</p>
+  - _id: t2JiFhtCvHAvMu1s
+    _key: '!actors.items!vUI90LrTn5hq5eyj.t2JiFhtCvHAvMu1s'
+    name: Party Fowl
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Order all Fiendish Fowl and Sheol Cocks adjacent to one crawler to attack again with their Peck</p>
+prototypeToken:
+  name: Fiendish Farmer
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1876
+    category: bosses
+    slug: fiendish-farmer
+    url: https://pointmongo.com/browse/bosses/fiendish-farmer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.8408239Z'
+    needsRestat: false
+    missingFields: []

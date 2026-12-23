@@ -1,0 +1,19 @@
+_id: hyXIj9mXCsrrOXrv
+_key: '!items!hyXIj9mXCsrrOXrv'
+name: Enchanted Piercing of Grounded Prestidigitation
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small titanium hoop for aspiring close-up magicians: quicker hands, and lightning can''t touch you.</em></p><p>This small titanium hoop is a Gold tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits:  +3 Sleight of Hand Skill, Immunity to Electric Damage.  So...you''ve always wanted to be a close-up magician.  Really?  Even after we introduced REAL magic to your backwater mud-ball?  Why does your kind insist on setting the bar so remarkably low?  Well...may all your dreams come true, hopefully before you buy the farm in a spectacular fashion.  I''d be rooting for you, if I cared.  Which I don''t.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Sleight of Hand Skill</li><li>Immunity to Electric damage</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-grounded-prestidigitation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1864
+    category: magical-jewelry
+    slug: enchanted-piercing-of-grounded-prestidigitation
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-grounded-prestidigitation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7847159Z'
+    needsRestat: false
+    missingFields: []

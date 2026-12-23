@@ -1,0 +1,19 @@
+_id: y2Emk3siiR0Mxj44
+_key: '!items!y2Emk3siiR0Mxj44'
+name: Enchanted Piercing of Intellectual Mana Restoration
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A shiny silver hoop that sharpens your mind and refills your mana once per floor, for the low price of your tender bits.</em></p><p>This silver hoop piercing is a Gold tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits:  +3 Intelligence, Restore (Once per floor mana refill).  This shiny little hoop will buff your Intelligence, and enable you to regain your lost Mana once per floor...all for the cost of sticking something sharp through your tender bits.  Hope it''s worth it, because the audience is going to have a lot to say about this one.  Maybe avoid the social media feed for a while.  It''s not like you need any more emotional damage.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Intelligence</li><li>Once per floor: Restore (full Mana)</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-intellectual-mana-restoration">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1873
+    category: magical-jewelry
+    slug: enchanted-piercing-of-intellectual-mana-restoration
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-intellectual-mana-restoration
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7935666Z'
+    needsRestat: false
+    missingFields: []

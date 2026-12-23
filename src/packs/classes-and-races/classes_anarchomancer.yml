@@ -1,0 +1,24 @@
+_id: znlVUqsSieBEcJyo
+_key: '!items!znlVUqsSieBEcJyo'
+name: Anarchomancer
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage/Rogue class of street-level enchanters who break charms instead of casting them, and turn the downtrodden into a revolution.</em></p><p>Mages that focus on enchantment magics have always been a screwy bunch. Usually they are preoccupied with control fantasies, wishing to charm and dominate people into following their agendas. That''s not how they market themselves, but honestly, that''s what charms are good for.</p><p>The Anarchomancers buck this stereotype. They seek to liberate people from the shackles of oppression, be they magical or institutional. They aren''t showy like other enchantment specialists. Rather they are people on the streets, in the trenches with the downtrodden. Learning their hopes and dreams and sorrows and hardships. Then, with words and magic, they foment the beginnings of revolution.</p><p><strong>Stat bonuses</strong></p><ul><li>+4 intelligence</li><li>+4 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Liberation Day spell</li><li>+3 Minion Army spell</li><li>+2 persuasion skill</li><li>+2 Streetwise skill</li></ul><p><strong>Benefits</strong></p><ul><li>immunity to charm effects <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>may only worship deities of chaos <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/anarchomancer">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - rogue
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1874
+    category: classes
+    slug: anarchomancer
+    url: https://pointmongo.com/browse/classes/anarchomancer
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.8353738Z'
+    needsRestat: false
+    missingFields: []

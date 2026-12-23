@@ -1,0 +1,19 @@
+_id: sE7HTDfiCBKcaGzR
+_key: '!items!sE7HTDfiCBKcaGzR'
+name: Enchanted Piercing of the Dashing Archer
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small silver arrow for would-be Robin Hoods: dashing good looks and a steadier bow arm, though neither will solve all your problems.</em></p><p>This small silver arrow shaped piercing is a Gold tier enchanted item.  All piercings must be manually affixed the first time they are equipped.  When equipped, it bestows the following benefits:  +3 Charisma, +2 Bow Skill.  Somebody has either seen too many Robin Hood movies, or read too many Green Arrow comic books.  Either way, if you think your new found dashing good looks and skill with a bow are going to solve all your problems here in the World Dungeon, boy do I have news for you.  Well, you know what...maybe I''ll just let you fuck around and find out.  That promises to be MUCH more entertaining.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Charisma</li><li>+2 Bow Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-dashing-archer">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1868
+    category: magical-jewelry
+    slug: enchanted-piercing-of-the-dashing-archer
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-dashing-archer
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7888575Z'
+    needsRestat: false
+    missingFields: []

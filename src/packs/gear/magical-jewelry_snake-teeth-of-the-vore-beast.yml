@@ -1,0 +1,19 @@
+_id: NGfRbRNQ7gtdEmZV
+_key: '!items!NGfRbRNQ7gtdEmZV'
+name: Snake Teeth of The Vore Beast
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>Twin lip piercings carved from Vore Beast fangs that let you unhinge your jaw and swallow a monster whole, digesting it while it fights back.</em></p><p>All piercings must be manually affixed the first time they are equipped.</p><p>These twin snake teeth piercings are carved from the fangs of a Vore Beast. They are intended to be either equipped to your upper or bottom lip. They grant the Big Mouth benefit, as well as the Bite and Iron Stomach skills.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Cooldown</th><td>Once Per Combat</td></tr><tr><th>Limitations</th><td>Must be pierced through upper or lower lip.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Big Mouth Benefit: Can unlock your jaw and stretch it to up to 3 times your size, devouring a monster up to half your size or an object equal to your size. They can still fight back from within though. While inside you they take 3d8 Acid Damage per Round. They remain inside for an amount of rounds equal to your Constitution modifier or until they inflict 30% of your HP in one attack while inside you, in which then you spit them out. Cooldown of Once per Combat.</li><li>+4 Iron Stomach</li><li>+4 Bite</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magical-jewelry/snake-teeth-of-the-vore-beast">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1862
+    category: magical-jewelry
+    slug: snake-teeth-of-the-vore-beast
+    url: https://pointmongo.com/browse/magical-jewelry/snake-teeth-of-the-vore-beast
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-23T01:07:12.7813149Z'
+    needsRestat: false
+    missingFields: []
