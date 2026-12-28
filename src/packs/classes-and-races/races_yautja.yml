@@ -1,0 +1,23 @@
+_id: oGHDZUfoFjiWdyjj
+_key: '!items!oGHDZUfoFjiWdyjj'
+name: Yautja
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Towering, mandibled trophy hunters who see in infrared and live to stalk dangerous prey for sport and honor.</em></p><p>The yautja are ugly motherfuckers.</p><p>They are tall, powerful creatures designed for a singular purpose - killing. They stand about 2 meters tall. Their limbs are muscular and sinewy. Their vision is based in the infrared spectrum. Their mouths are a hideous cross between spider-like mandibles and vicious tearing fangs.</p><p>Because form matches function, they''ve built their whole damned society around the idea of hunting and killing for sport and honor. They will search out dangerous prey and bring them down in order to make a name for themselves, find a mate, or just to get their rocks off. The tougher the foe, the better. It doesn''t seem to matter how they get the kill, though defenseless targets are considered a disgrace. Otherwise, anything seems to be fair game for these bastards: lasers, swords, bombs, traps. You name it.</p><p>They are rare within Syndicate space, but every now and again you''ll see reports of security squadrons brutally slaughtered without any traces left of their attackers.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Strength</li><li>+2 Constitution</li><li>+3 Dexterity</li><li>-4 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Tracking skill</li><li>+3 to any one melee weapon skill</li><li>+3 Trap Engineer skill</li></ul><p><strong>Benefits</strong></p><ul><li>Can see in the infrared spectrum <em>(minor)</em></li><li>Add your str modifier a second time during intimidate checks IF it is the first time the target has ever seen your ugly-ass face <em>(minor)</em></li><li>If you ambush an enemy, your first attack deals 2x damage <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Given infrared based vision, they have impaired vision in extreme heat or cold environments, suffering disadvantage to vision based perception checks in these environments. <em>(1 pt)</em></li><li>Your healing skills/spells are half as effective when used on others. <em>(1 pt)</em></li><li>suffer -1 popularity if you kill a defenseless target. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/yautja">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1878
+    category: races
+    slug: yautja
+    url: https://pointmongo.com/browse/races/yautja
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.1157667Z'
+    needsRestat: false
+    missingFields: []

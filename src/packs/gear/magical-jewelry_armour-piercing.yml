@@ -1,0 +1,19 @@
+_id: PEhnlT71GcfNb7BL
+_key: '!items!PEhnlT71GcfNb7BL'
+name: Armour Piercing
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A tiny buckler-shaped stud that adds a little protection and lets every piercing attack punch through armor.</em></p><p>All piercings must be manually affixed the first time they are equipped.</p><p>This single Stud Piercing is shaped like a tiny buckler. It gives the wearer a boost to their Protection and gives the Armour Piercing effect to all Piercing damage based  attacks.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>DR</th><td>1</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Armour Piercing: Armour Piercing is applied to all Piercing damage based attacks.</li></ul><hr><p><em>Source: Community submission — Connor MT Dargan. From <a href="https://pointmongo.com/browse/magical-jewelry/armour-piercing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1884
+    category: magical-jewelry
+    slug: armour-piercing
+    url: https://pointmongo.com/browse/magical-jewelry/armour-piercing
+    source: Community submission — Connor MT Dargan
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2220909Z'
+    needsRestat: false
+    missingFields: []

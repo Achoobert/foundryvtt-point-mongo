@@ -1,0 +1,76 @@
+_id: HcRIDxkM4uGSMFME
+_key: '!actors!HcRIDxkM4uGSMFME'
+name: Iceez
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A living slushie slime that hurls chunks of itself at you, passes for a mound of slush in the snow, and melts under fire.</em></p><p>You ever wonder what those flavored slushie things would do if they were alive? No?</p><p>Cool. Me neither.</p><p>But that''s basically what an Iceez is. They''re frozen slushie slime thingies that will hurl chunks of themselves at you to deal damage. They require cold in order to survive, so you won''t find them outside of refrigerated places or winter wonderlands. They can pose as mounds of slush in the latter. Not that they''re predators or anything. Not sure what they''d do with meat if they caught it. Maybe you can find out!</p><p>By the way: they''re similar to Operatics in that they can combine to make bigger, smarter versions of themselves. But they really can only do so under very specific conditions. You probably shouldn''t worry about it.</p><p>[GM Notes]</p><p>Immune to Ice Damage</p><p>Susceptible to Fire damage</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/mobs/iceez">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 2
+  size: Petite (3)
+  creatureType: Slime, Ice
+  move: '15'
+  hbSlotsOverride: null
+  hb:
+    value: 2
+    max: 2
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 2
+    con:
+      value: 4
+    int:
+      value: 1
+    cha:
+      value: 1
+items:
+  - _id: rAS88ugtqCzOQQ0e
+    _key: '!actors.items!HcRIDxkM4uGSMFME.rAS88ugtqCzOQQ0e'
+    name: Snowball
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6+2
+      damageType: ice
+      range: 20 ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: t87O4qpxNCeRjfKs
+    _key: '!actors.items!HcRIDxkM4uGSMFME.t87O4qpxNCeRjfKs'
+    name: Head Cold
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d6+1
+      damageType: ice
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Has a 10% chance of inflicting Stiff Legs if it deals 2+ health bars of damage.</p>
+prototypeToken:
+  name: Iceez
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1893
+    category: mobs
+    slug: iceez
+    url: https://pointmongo.com/browse/mobs/iceez
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2595567Z'
+    needsRestat: false
+    missingFields: []

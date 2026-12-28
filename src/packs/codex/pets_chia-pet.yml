@@ -1,0 +1,25 @@
+_id: 9PvS7ZEqXSk8aPHK
+_key: '!journal!9PvS7ZEqXSk8aPHK'
+name: Chia Pet
+folder: mBT13Qr2Ij2CrxNP
+pages:
+  - _id: L1yKK9Pf1RmNMdLW
+    _key: '!journal.pages!9PvS7ZEqXSk8aPHK.L1yKK9Pf1RmNMdLW'
+    name: Chia Pet
+    type: text
+    text:
+      format: 1
+      content: |-
+        <p><em>A terracotta construct that sprouts a green fro after a good soak and grows from a fragile sprout into a sturdy tank.</em></p><p>While not popularized until the 1980s, these terracotta critters were found throughout Mexico. It wasn't until the rugged, capitalistic American interests saw a potential for stupid jingles and profit that they became a sensation.</p><p>In the dungeon we have given these clay-like creatures new life. Most often in the form of an earth sheep or hedgehog, these little guys start life fragile but can grow into formidable tanks to keep you and your party safe.</p><p>This tiny clay construct comes with a bag of seeds and instructions:</p><p>Soak this little critter for 24 hours.</p><p>Remove from water and apply a thin layer of seeds.</p><p>After 2 days the Chia Pet should be sporting the beginnings of a green fro and is ready to play.</p><p>[Vulnerable to bludgeoning damage until lvl 15]</p><table><tbody><tr><th>infantSize</th><td>1</td></tr><tr><th>adultSize</th><td>3</td></tr><tr><th>role</th><td>Tank</td></tr><tr><th>origin</th><td>Either</td></tr><tr><th>abilities</th><td>["60ft Move","Resistance: Fire"]</td></tr><tr><th>attacks</th><td>[{"name":"Headbutt","as":"Slice","damageType":"Bludgeoning"}]</td></tr><tr><th>level15</th><td>Overgrowth: a Chia version of the Vine Porn spell cast at rank = floor centered on Chia Pet and hitting all enemies within 20 ft. Once per day.
+        Seeded: unless destroyed by fire, a Chia Pet can regenerate over F days from a single seed and piece of clay from its body, so long as they are soaked together in water for the duration. It may take on a new shape, but restarts from lvl 1.</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/pets/chia-pet">Point Mongo</a>.</em></p>
+flags:
+  point-mongo:
+    id: 1898
+    category: pets
+    slug: chia-pet
+    url: https://pointmongo.com/browse/pets/chia-pet
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.3074768Z'
+    needsRestat: false
+    missingFields: []

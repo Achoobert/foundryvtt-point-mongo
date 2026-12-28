@@ -1,0 +1,19 @@
+_id: z5AX5YBqrb41vPDj
+_key: '!items!z5AX5YBqrb41vPDj'
+name: Scaramanga's Third Nipple
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A tiny golden-gun barbell that grows you a spare nipple, sharpens your Handgun, and loads one armor-ignoring golden bullet a day.</em></p><p>Your planet once made a movie about the deadliest assassin alive. He charged a million dollars a kill. He had a private island, a solar-powered laser, and a golden gun. And do you know what everybody remembers about him?</p><p>The nipple.</p><p>The extra one.</p><p>This dainty little barbell goes through your left nipple. On one end is a golden gun, perfect in every detail and about the size of a grain of rice. On the other is a fired golden bullet, which is even smaller. People will have to lean in very close to appreciate the craftsmanship. That''s a feature.</p><p>"But I had plans for that nipple," you whimper. Relax, princess. The second the needle goes through, you''ll sprout a brand-new one, a little lower and a little to the outside, exactly where he had his. It''s real. It''s sensitive. And it''s open for business, so go ahead and hang something pretty on it. Just know that the new nipple only works for the man with the golden gun. Take this piercing out, and whatever you''ve got hanging from the spare drops right off. (Cats, dogs, and other overachievers: yes, you still get one. No, it won''t be your third. Stop filing complaints.)</p><p>Now go shoot somebody. You get one golden bullet a day, so make it count. And if you ever get rich enough to build your own funhouse, don''t have a gunfight in it. It did not go well for the last guy.</p><p>All piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Cooldown</th><td>30 Hours</td></tr><tr><th>Charges</th><td>1 Golden Bullet</td></tr><tr><th>Limitations</th><td>The third nipple can hold a piercing only while this one is equipped; each still counts as one Accessory. Sore Chest: Disadvantage on STR Stat Checks for the first 30 hours after affixing.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Handgun Skill</li><li>Golden Bullet: Once every 30 hours, declare the Golden Bullet before you roll a Handgun Attack. The shot needs no ammunition and ignores DR, and if it hits, it is upgraded to a Critical Hit. Hit or miss, the bullet is spent.</li></ul><hr><p><em>Source: Community submission — Teddy Spark. From <a href="https://pointmongo.com/browse/magical-jewelry/scaramanga-s-third-nipple">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1886
+    category: magical-jewelry
+    slug: scaramanga-s-third-nipple
+    url: https://pointmongo.com/browse/magical-jewelry/scaramanga-s-third-nipple
+    source: Community submission — Teddy Spark
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2251668Z'
+    needsRestat: false
+    missingFields: []

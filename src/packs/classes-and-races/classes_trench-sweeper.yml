@@ -1,0 +1,24 @@
+_id: dSYB8sy9L3500keC
+_key: '!items!dSYB8sy9L3500keC'
+name: Trench Sweeper
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter/Rogue class of close-quarters brawlers who thrive in trenches, hallways and tunnels with a spade in one hand and a shotgun close by.</em></p><p>Crawling over no man''s land through mud and blood, and chopping through enemies like a spade through soil. The trench raider is a close quarters brawler, who thrives in the worst spaces the dungeon has to offer- trenches, hallways, tunnels, you name it, as long as there is something to fight. Despite the fact that your comrades might have much more advanced and mechanized weapons, your choice of career brings you face to face with foes, wielding the weapons of a dungeon pragmatist, brutal, deadly, and effective, turning every blind corner into a deathtrap.</p><table><tbody><tr><th>Prerequisites</th><td>Must have rank 5+ in a one handed weapon skill, and have gotten the over the top achievement (charge right out of a saferoom into an obviously dangerous situation)</td></tr><tr><th>Bonus box</th><td>Silver Earth Box</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 con</li><li>+2 str</li><li>+2 dex</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 to a one handed weapon skill of your choice</li><li>+2 shotgun skill</li><li>+1 find trap skill</li><li>+1 build trench spell (build trench scroll as a spell, costs 6 mana)</li></ul><p><strong>Benefits</strong></p><ul><li>Down and Dirty: While in a trench, hallway (less than 2.5m in width), or behind cover (and attacking out from it), you have +1 DR, +1 to shotgun skill, and +2 to the one handed weapon skill you chose earlier <em>(epic)</em></li><li>Immunity to cloud based attacks <em>(major)</em></li></ul><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/classes/trench-sweeper">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Rogue
+  prerequisites: Must have rank 5+ in a one handed weapon skill, and have gotten the over the top achievement (charge right out of a saferoom into an obviously dangerous situation)
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1882
+    category: classes
+    slug: trench-sweeper
+    url: https://pointmongo.com/browse/classes/trench-sweeper
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2093683Z'
+    needsRestat: false
+    missingFields: []

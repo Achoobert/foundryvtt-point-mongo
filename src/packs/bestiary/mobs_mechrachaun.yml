@@ -1,0 +1,76 @@
+_id: RGUXaA6o1xZ4gey1
+_key: '!actors!RGUXaA6o1xZ4gey1'
+name: Mechrachaun
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A leprechaun who''d rather keep his gold and kill you with it, piloting a solid-gold mech suit that pelts crawlers with coins and steals them back.</em></p><p>Mechrachauns</p><p>Eventually, Leprechauns get sick of everyone coming for their gold. It gets old. So what''s a Leprechaun to do?</p><p>Spend their gold on weapons or bodyguards? No! Then they wouldn''t have it. They want to have their gold and use it to murder you too. That''s why they built cute little solid gold mech suits!</p><table><tbody><tr><th>Floor</th><td>3</td></tr></tbody></table><hr><p><em>Source: Community submission — LevTheDevil. From <a href="https://pointmongo.com/browse/mobs/mechrachaun">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 10
+  size: Medium (4)
+  creatureType: Leprechaun, Mech
+  move: '30'
+  hbSlotsOverride: null
+  hb:
+    value: 10
+    max: 10
+  dr: 3
+  stats:
+    str:
+      value: 4
+    dex:
+      value: 4
+    con:
+      value: 12
+    int:
+      value: 10
+    cha:
+      value: 5
+items:
+  - _id: R1zjBkumLiXEfKTd
+    _key: '!actors.items!RGUXaA6o1xZ4gey1.R1zjBkumLiXEfKTd'
+    name: Coin Thrower
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 3d6+4
+      damageType: bludgeoning
+      range: '30'
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>+1 gold for each hit tanked. If you've collected more than 5 gold this way, it triggers the Mechrachaun's second attack.</p>
+  - _id: ZhdXLKlnncRYZJOp
+    _key: '!actors.items!RGUXaA6o1xZ4gey1.ZhdXLKlnncRYZJOp'
+    name: Coin Steal
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: N/A
+      damageType: ''
+      range: ''
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Mechrachaun steals back 1d6+2 coins.</p>
+prototypeToken:
+  name: Mechrachaun
+  actorLink: false
+flags:
+  point-mongo:
+    id: 1894
+    category: mobs
+    slug: mechrachaun
+    url: https://pointmongo.com/browse/mobs/mechrachaun
+    source: Community submission — LevTheDevil
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2607995Z'
+    needsRestat: false
+    missingFields: []

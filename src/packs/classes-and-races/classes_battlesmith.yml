@@ -1,0 +1,23 @@
+_id: gUrPPSagMYO4W2Rj
+_key: '!items!gUrPPSagMYO4W2Rj'
+name: Battlesmith
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Cleric class of war-priests who forge for their god''s holy warriors, keeping blades sharp on the road and shielding allies with Divine Bulwark.</em></p><p>Battlesmiths are revered priests who craft weapons for their deity''s holy warriors. They often come from humble beginnings: simple craftsmen, but they find that divine spark in their work and follow it into the loving arms of a god who wants nothing more than to destroy their enemies.</p><p>While most battlesmiths need not leave a temple to have an impact, some find forge life a bit boring and accompany the questing members of their temple or even whole armies. Here they forge on the road, keeping blades sharp and armor mended.</p><table><tbody><tr><th>Prerequisites</th><td>Rank 3+ in smithing skill</td></tr><tr><th>Crafting table</th><td>Tier 1 Smithing table</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 strength</li><li>+2 constitution</li><li>+3 intelligence</li><li>-2 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Smithing skill</li><li>+3 Repair skill</li><li>+2 Shield spell</li></ul><p><strong>Benefits</strong></p><ul><li>membership to Club Vanquisher <em>(minor)</em></li><li>Divine Bulwark - Once per day grant your allies +3 DR for one combat. <em>(major)</em></li><li>advantage to advancement rolls for Smithing and Repair skills <em>(major)</em></li><li>Smithing can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>may only worship Gods of war, smithing, or protection <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/battlesmith">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Cleric
+  prerequisites: Rank 3+ in smithing skill
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 1880
+    category: classes
+    slug: battlesmith
+    url: https://pointmongo.com/browse/classes/battlesmith
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.207315Z'
+    needsRestat: false
+    missingFields: []

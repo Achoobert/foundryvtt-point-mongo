@@ -1,0 +1,19 @@
+_id: yHQt5FgByJt49nK0
+_key: '!items!yHQt5FgByJt49nK0'
+name: Soggy Shipping Box Shin Guards
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>Water-logged delivery boxes taped to your shins that soak up blunt hits like a mushy sponge, and leave you Wet &amp; Sad for it.</em></p><p>Nothing screams "unprepared basement fulfillment worker thrust into an interdimensional death game" quite like a pair of water-logged, corrugated Amazon delivery boxes crudely strapped to your shins with faded Prime packing tape. The cardboard has the structural integrity of a wet tortilla, the barcode is smeared into an unreadable inkblot, and they leave a faint trail of damp mulch and corporate despair everywhere you walk. Frankly, the only thing they’re protecting you from is the dignity of dying with your calves uncovered.</p><p>Benefit — Corrugated Shock Absorber:</p><p>Miraculously, the pulpy, water-logged layers of double-walled cardboard act like a disgusting, mushy sponge for blunt force trauma. You gain Resistance to Bludgeoning damage (half damage after general DR). However, every time these soggy slabs absorb a heavy hit, they squelch loudly and shed a handful of wet confetti—giving you the Wet &amp; Sad debuff until you dry off.</p><p>Wet &amp; Sad Debuff</p><p>Effect: Your shoes squelch, your morale is in the gutter, and you smell like a forgotten basement. You take a -1 penalty to Charisma and Stealth checks, and Electric attacks deal +1 bonus damage to you (water conducts, after all).</p><p>Removal: Ends as soon as you spend a Short Rest next to a heat source, cast a fire/drying spell, or change out of your damp, depressing gear.</p><table><tbody><tr><th>Slot</th><td>Legs</td></tr><tr><th>Type</th><td>Greaves</td></tr><tr><th>Tier</th><td>Silver</td></tr><tr><th>Limitations</th><td>Causes Wet and Sad debuff when activated</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistance to Bludgeoning Damage</li></ul><hr><p><em>Source: Community submission — Joe C #9,517,088. From <a href="https://pointmongo.com/browse/loot/soggy-shipping-box-shin-guards">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1896
+    category: loot
+    slug: soggy-shipping-box-shin-guards
+    url: https://pointmongo.com/browse/loot/soggy-shipping-box-shin-guards
+    source: 'Community submission — Joe C #9,517,088'
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.3025125Z'
+    needsRestat: false
+    missingFields: []

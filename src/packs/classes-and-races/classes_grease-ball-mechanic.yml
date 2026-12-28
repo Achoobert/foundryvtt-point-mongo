@@ -1,0 +1,23 @@
+_id: xyEkWz98qZS7riix
+_key: '!items!xyEkWz98qZS7riix'
+name: Grease-ball Mechanic
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue class of shop-floor con artists who talk their way through every repair, reeking of oil, cheap beer and Slim Jims.</em></p><p>Ripe with the scent of sweat, oil, and American Spirit cigarettes the Grease-ball Mechanic will tell you that your car that you only brought in for an oil change needs the brakes replaced the tires rotated, and the headlight fluid flushed and refilled. All for the low low price of a second mortgage! Don''t ask that the car only has 42,000 miles on it or why it now reeks of Pabst Blue Ribbon and Slim Jims. You''ve got no choice but to pay the price or bring it to a dealership and hope that they don''t also gouge you for all you''re worth.</p><table><tbody><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Charisma</li><li>+4 Constitution</li><li>-4 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Gear head</li><li>+2 Deception</li><li>+2 Negotiation</li></ul><p><strong>Benefits</strong></p><ul><li>Tier 1 Engineering Table <em>(minor)</em></li><li>use Charisma instead of intelligence on gear head rolls <em>(moderate)</em></li><li>use Charisma instead of intelligence on engineering rolls <em>(moderate)</em></li><li>Immunity to Poison <em>(extreme)</em></li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/classes/grease-ball-mechanic">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 1881
+    category: classes
+    slug: grease-ball-mechanic
+    url: https://pointmongo.com/browse/classes/grease-ball-mechanic
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2083532Z'
+    needsRestat: false
+    missingFields: []

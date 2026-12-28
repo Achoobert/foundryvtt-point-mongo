@@ -1,0 +1,19 @@
+_id: yAvI7GpGkYYRxql7
+_key: '!items!yAvI7GpGkYYRxql7'
+name: Legendary "Truly Outrageous" Earrings
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>Hot pink star earrings from an ''80s rockstar that pulse to the music and let a Bard take on an alter ego and cast Grand Illusion.</em></p><p>These earrings once belonged to a 80''s rockstar. They are hot pink glittery seven (or is it eight?) pointed stars. They seem to glow from within to the beat of any music within earshot. But they are more than they seem, providing the wearer with the option to disguise their appearance, enhance performance, and also will allow you to cast illusions in your time of need. They are absolutely Truly Outrageous!</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>Cooldown</th><td>30 hr</td></tr><tr><th>Limitations</th><td>Must be a Bard class to wear</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 to Performance Skill</li><li>+2 to Charisma</li><li>Alter Ego: Allows wearer to shape shift into an alter ego once per 30 hr</li><li>Ability to cast Grand Illusion at level 5 once per floor</li></ul><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/magical-jewelry/legendary-truly-outrageous-earrings">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1890
+    category: magical-jewelry
+    slug: legendary-truly-outrageous-earrings
+    url: https://pointmongo.com/browse/magical-jewelry/legendary-truly-outrageous-earrings
+    source: Community submission — Xenostitch
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2291642Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,20 @@
+_id: CT8222MwuRYktanC
+_key: '!items!CT8222MwuRYktanC'
+name: Dunce Cap of Smrtz
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><strong>Missing:</strong> item type</p><p><em>A paper cone for the corner of the classroom that, against all odds, makes you a little smarter.</em></p><p>Wear this hat proudly as you learn from the corner of the classroom! This paper conical hat lets everyone know that you might not be the smartest in the room but hey at least you haven''t been expelled yet!</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Tier</th><td>Silver</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+2 Intelligence</li></ul><hr><p><em>Source: Community submission — Zerin. From <a href="https://pointmongo.com/browse/loot/dunce-cap-of-smrtz">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1897
+    category: loot
+    slug: dunce-cap-of-smrtz
+    url: https://pointmongo.com/browse/loot/dunce-cap-of-smrtz
+    source: Community submission — Zerin
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.3035355Z'
+    needsRestat: false
+    missingFields:
+      - item type

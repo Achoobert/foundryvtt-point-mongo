@@ -1,0 +1,19 @@
+_id: BWZpBGsJIYeXejl6
+_key: '!items!BWZpBGsJIYeXejl6'
+name: Enchanted Moon of the Blonde Bombshell
+type: item
+img: https://pointmongo.com/img/entries/magical-jewelry-enchanted-moon-of-the-blonde-bombshell.jpg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A pear-shaped yellow diamond worn as a beauty mark on the upper lip that brings back the charm of your questionable teenage decisions.</em></p><p>A pear-shaped yellow diamond, set in gold, placed just so as a beauty mark on the left side of the upper lip, granting the wearer well-deserved Charisma.</p><p>Have you ever thought that you needed a change to your life and come away with a bit of body modification? Did it give you the boost that you wanted? The attention? Well, this little baby is just what you need to relive those angsty days of youth and questionable decisions. While equipped, the wearer will get a +3 boost to their Charisma stat and +3 of the Persuasion Skill. That''ll show those a-holes from home room!</p><p>All piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Charisma</li><li>+3 Persuasion Skill</li></ul><hr><p><em>Source: Community submission — Nymaera. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-moon-of-the-blonde-bombshell">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1888
+    category: magical-jewelry
+    slug: enchanted-moon-of-the-blonde-bombshell
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-moon-of-the-blonde-bombshell
+    source: Community submission — Nymaera
+    tags: []
+    updatedAt: '2026-12-27T21:54:09.9801555Z'
+    needsRestat: false
+    missingFields: []

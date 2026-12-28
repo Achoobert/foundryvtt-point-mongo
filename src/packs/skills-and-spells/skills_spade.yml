@@ -1,0 +1,42 @@
+_id: lwubfVMBz5cuNrnC
+_key: '!items!lwubfVMBz5cuNrnC'
+name: Spade
+type: skill
+img: https://pointmongo.com/img/entries/skills-spade.jpg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><strong>Missing:</strong> skill category</p><p><em>The weapon skill for a dungeon pragmatist''s entrenching tool, which digs trenches as readily as it cracks skulls.</em></p><p>Known as the E-Tool by military types, the spade is a weapon for a dungeon pragmatist, who has a thin line between their gardening hobbies and killing bosses. A useful multitool, that can open doors, dig trenches, dig graves, and not get stuck in people bones when stabbing them, who would need any other weapon.</p><table><tbody><tr><th>Base damage</th><td>1d4+str</td></tr></tbody></table><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/skills/spade">Point Mongo</a>.</em></p>'
+  governingStat: str
+  category: utility
+  attackType: ''
+  isPassive: false
+  range: Melee
+  cooldown: ''
+  limitations: ''
+  aiFavor: 1
+  baseDamage:
+    dice: 1d4
+    stat: str
+    damageType: slashing
+  upgrades:
+    - id: pBxNZLD2wrY9t9qy
+      rankThreshold: 5
+      description: <p>+1d4 base damage, and on an amazing success or better, you may activate the skull cracker or dirty fighting hand to hand damage effect, which, unlike activating it on an unarmed strike, does not lose you your AI favor.</p>
+    - id: gM4F3dSL98HN3IO6
+      rankThreshold: 10
+      description: <p>+1d4 base damage, and if you have advantage on a attack with this weapon, or spend an AI favor to do so, you may activate the skull cracker or dirty fighting damage effect. In addition, with 15 minutes of work, you can create an effect identical to a build trench scroll, but for each hour spent doing this, make a unopposed endurance check for each hour spent digging, gaining fatigued on a fail</p>
+    - id: iEhKmYckWQR9ryRq
+      rankThreshold: 15
+      description: <p>+1d4 base damage, and whenever you activate a damage effect for this weapon, if the attack hits, give the target of the attack the blood trail debuff. In addition, digging trenches now only takes 10 minutes instead of 15.</p>
+flags:
+  point-mongo:
+    id: 1900
+    category: skills
+    slug: spade
+    url: https://pointmongo.com/browse/skills/spade
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-27T21:54:09.916465Z'
+    needsRestat: false
+    missingFields:
+      - skill category

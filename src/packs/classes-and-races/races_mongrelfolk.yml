@@ -1,0 +1,23 @@
+_id: XOs1XLihUBRtcxVK
+_key: '!items!XOs1XLihUBRtcxVK'
+name: Mongrelfolk
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The stew of races: a wizard''s patchwork of borrowed animal parts, sneaky by necessity, with a random gift rolled on a d20 and rolled again on Floor 6.</em></p><p>Have you ever made a stew?</p><p>It''s a serious question. They''re one of the oldest cooked dishes your people concocted, with probably millennia of culinary history behind them.</p><p>The basic tenets are simple. You have a pot, a fire, a liquid, and some other stuff. Whatever you have on hand usually works just fine. Maybe it''s water, chunks of meat, and veggies. Maybe you have some seafood, old bay, potatoes, and corn. Maybe all you have is an old boot, some salt, and high hopes. However you''ve done it, you''ve made a stew.</p><p>Mongrelfolk are the stew of races. Somewhere in the annals of time some wizard or another got this great idea to take the parts of whatever he had laying around and stick them to a person. Usually the results were functional, but grotesque. I mean, no one wants to see Little Timmy skittering about on spider legs, or that bitch Carol sprout porcupine quills. I mean, hells, she was prickly enough before.</p><p>Mongrelfolk are almost universally looked down upon. They''re generally not the smartest or best looking, but they do get some pretty neat benefits. What those will be, who knows? Might be a second head. Might be extra arms. Might be you have useless bug wings. You''ll also be pretty sneaky, despite everything else. When people don''t want to see you, it''s pretty easy to pass unnoticed, even with a hunchback, a cloven hoof, and a wailing baby growing out of your side.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 Dexterity</li><li>+3 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Hide in Shadows Skill</li><li>+3 Stealth Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Roll a d20 and gain one of the following benefits - 1) Scorpion Tail - natural weapon attack for d6+STR piercing damage that poisons target on critical hit. +4 str. 2)  Cat eyes, cat ears, and a cat tail (no fur) - Acute Ears skill +2, Darkvision, +1 Dexterity. 3) Tortoise Shell - +3 DR. 4) A Prehensile tail - Climbing skill +2, Dexterity +2 5) Leathery bat wings - Fly up to [STR]xMove feet every 6 hours, Resistance to fall damage, +1 Dexterity. 6) Gorilla arms - Powerful Strike skill +1, +4 strength. 7) Goat-like legs and cloven hooves - Balance skill +2, Foot soldier skill +1. 8) One large crab claw replaces a hand - natural attack for d6+str bludgeoning damage, +1 DR, +2 Strength. 9) Slimy eel skin - +d4 to evade checks, Once per combat you may deal 2d6+F electrical damage to an enemy that damages you in melee combat. 10) Frog Legs - +3 to Jumping skill. 11) Mole paws and snout - Gain a Burrowing move speed equal to half your movement, +3 Constitution. 12) Starfish Skin - +1 DR, +2 Regeneration skill. 13) Elephant Trunk - Functionally +1 Limb (it''s just in the middle of your face), +2 Constitution. 14) Axolotl Head and webbed hands - Water breathing, +2 Swimming skill. 15) A neck frill that is vibrant colored - +2 Intimidate skill, +1 Deception skill. 16) Chameleon head - +2 Perception skill, Once per combat you may make a ranged attack with your tongue to grant target Held. 17) Octopus tentacles for fingers - Sleight of hand skill +2, +2 Dexterity. 18) Porcupine Quills - May deal d4+str piercing damage to enemies that attack from behind, +1 DR. 19) Eagle Talons for feet - Back Claw attack +2, +2 Strength. 20) Gecko Hands and Feet - Gain climbing speed equal to Move, +1 Dexterity, +1 Balance skill <em>(epic)</em></li><li>Roll from this table again on descent to the 6th floor <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Either your intelligence or charisma is capped at 10 (your choice) <em>(3 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/mongrelfolk">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1877
+    category: races
+    slug: mongrelfolk
+    url: https://pointmongo.com/browse/races/mongrelfolk
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.0541596Z'
+    needsRestat: false
+    missingFields: []

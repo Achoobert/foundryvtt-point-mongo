@@ -1,0 +1,19 @@
+_id: Logsy6hAHc7wwrLT
+_key: '!items!Logsy6hAHc7wwrLT'
+name: Unintentional Enchanted Battle Scar Piercing
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A five-inch weapon shard lodged in your forearm that makes you tougher, hits back at melee attackers, and gets angrier the more you bleed.</em></p><p>This 5 inch weapon shard now sticking out of your forearm is both a tetanus hazard and a trophy showing how good you are at fighting stuff, definitely. More accurately, it shows how good you are at taking hits, living another day, and making it everyone else’s problem.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Limitations</th><td>Fleeting: Removing this item destroys it</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 con</li><li>Damage Reflect: 3:1 against melee attacks</li><li>Rage: For every 2 HB slots missing, deal +1 damage with all melee attacks</li></ul><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/magical-jewelry/unintentional-enchanted-battle-scar-piercing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1889
+    category: magical-jewelry
+    slug: unintentional-enchanted-battle-scar-piercing
+    url: https://pointmongo.com/browse/magical-jewelry/unintentional-enchanted-battle-scar-piercing
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2281901Z'
+    needsRestat: false
+    missingFields: []

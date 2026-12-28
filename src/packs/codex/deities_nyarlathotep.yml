@@ -1,0 +1,23 @@
+_id: zDsCtEOLQWoZxwz6
+_key: '!journal!zDsCtEOLQWoZxwz6'
+name: Nyarlathotep
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: gSDoTwKnE9QcObZC
+    _key: '!journal.pages!zDsCtEOLQWoZxwz6.gSDoTwKnE9QcObZC'
+    name: Nyarlathotep
+    type: text
+    text:
+      format: 1
+      content: '<p><em>The Creeping Chaos, an Outer God of plans within plans whose followers trade small pieces of themselves for silver tongues and a touch of madness.</em></p><p>"Pray to all space that you never meet me in my thousands of other forms."</p><p>Nyarlathotep is the most active of the Outer Gods, often serving as their vassal, but also serving his own, slightly more determinate ends. While he most often appears as a tall man clothed in robes so black as to deny the presence of light, his skin just as dark; he also possesses myriad more terrifying forms. His presence is rarely subtle, though his influence may be.</p><p>It is said that his fingers have been in the intrigues of every history, that his secrets have shaped the most influential minds - granting them both great knowledge and unspeakable madness. The madness itself seeming to be his end goal.</p><p>He is a great schemer and plotter, and his plans within plans make him a fearsome opponent. Especially when those plans are couched in sheer madness. Though vassal to ostensibly greater eldritch entities he may be, his nearness to his followers and his willingness to wield his own powers and that of his servants makes him a dangerous participant in the Ascendancy, should he choose to take part.</p><table><tbody><tr><th>title</th><td>The Creeping Chaos, The Black Pharaoh, the Messenger</td></tr><tr><th>temple</th><td>The World of Seven Suns</td></tr><tr><th>highCleric</th><td>Nicholas Tesla</td></tr><tr><th>offering</th><td>Any small part of yourself</td></tr><tr><th>rival</th><td>---</td></tr><tr><th>sponsor</th><td>---</td></tr><tr><th>skills</th><td>["Persuasion skill","Bad Faith spell"]</td></tr><tr><th>stat</th><td>Charisma</td></tr><tr><th>symbol</th><td>A robed, black humanoid figure outlined by seven glowing orbs</td></tr><tr><th>acolyte</th><td>["Advantage to Persuasion skill checks","Double CHA mod to one skill once per day"]</td></tr><tr><th>devotee</th><td>["Immunity to charm effects","Double CHA mod to all skill checks for 10 minutes once per day"]</td></tr><tr><th>zealot</th><td>["Rank 10 Persuasion skill","Double CHA mod to all skill checks for 4 hours once a day","Level 20 Bad Faith spell once per day"]</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/deities/nyarlathotep">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1892
+    category: deities
+    slug: nyarlathotep
+    url: https://pointmongo.com/browse/deities/nyarlathotep
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2448604Z'
+    needsRestat: false
+    missingFields: []

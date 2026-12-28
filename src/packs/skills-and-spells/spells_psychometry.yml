@@ -1,0 +1,42 @@
+_id: sLv1RvKgFwOo686R
+_key: '!items!sLv1RvKgFwOo686R'
+name: Psychometry
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Touch an object to read its history: who owned it and for how long, and at higher ranks where it has been and what its owner was thinking.</em></p><p>Gain information about an object''s history that might not be offered in its description.  This information includes the name of its previous owner, how long it was in their possession, and how long since it has been in their possession.</p><table><tbody><tr><th>Limitations</th><td>Must be able to physically touch the target object</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/psychometry">Point Mongo</a>.</em></p>'
+  governingStat: int
+  manaCost: 4
+  range: Touch
+  duration: Instant
+  cooldown: 30 hours
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: wbqGBkzbgPBBxsjk
+      rankThreshold: 5
+      description: <p>You now gain knowledge of previous owner's level and class when they parted with the item. Reduce cooldown to 15 hours.</p>
+    - id: dKwADFtf1h05KrmT
+      rankThreshold: 10
+      description: <p>You now gain knowledge of the previous 3 owners as well as a summary of its time with the most recent owner. If this object was kept in their inventory, you gain summary knowledge of the locations it traveled while stored in the inventory.</p>
+    - id: YQkGiw4jyfcDYGPF
+      rankThreshold: 15
+      description: <p>The target now gives you insights into the previous owner's state of mind while they had the item, their current class and level, and pinpoint accurate information of when and where it was while with the previous owner. It maps this information permanently on your map for ease of access.</p>
+flags:
+  point-mongo:
+    id: 1903
+    category: spells
+    slug: psychometry
+    url: https://pointmongo.com/browse/spells/psychometry
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.3216458Z'
+    needsRestat: false
+    missingFields: []

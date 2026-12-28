@@ -1,0 +1,23 @@
+_id: UOVsnAydvJ1EieND
+_key: '!items!UOVsnAydvJ1EieND'
+name: Koinobori
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>A fish-only race of airborne, dragon-finned koi for the one fish that made it to Floor 3, with a knack for wind, illusion and healing magic.</em></p><p>The fact that this race is available to you leads to three conclusions:</p><p>1. You are a fish that somehow managed to enter the dungeon.</p><p>2. You actually became a crawler.</p><p>3. You made it all the way to the Third Floor.</p><p>Each of these things is unlikely on its own. All three combined? Statistically speaking, practically impossible.</p><p>And yet, here you are. A fucking fish.</p><p>For this reason, you are being offered a race exclusively available to fish. It is inspired by an ancient Earth legend in which a carp climbed a waterfall and was rewarded by being transformed into a dragon.</p><p>You''re not getting the whole dragon package, but at least you no longer have to worry about how to climb a staircase without legs.</p><p>On Earth, Koinobori were carp-shaped windsocks traditionally flown in Japan to celebrate Children''s Day, symbolizing strength, perseverance, and healthy growth.</p><p>Here in the dungeon, Koinobori are a magical race resembling elongated koi carp with subtle draconic features, most notably their jagged dorsal and ventral fins. They move through the air as naturally as ordinary fish swim through water. Even when hovering in place, their bodies and fins gently sway as though carried by an invisible breeze.</p><p>Koinobori possess a natural affinity for wind, illusion, and restorative magic.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr><tr><th>Prerequisites</th><td>This limited Race is only available to crawlers who are already a fish or fish-like</td></tr><tr><th>Build points</th><td>25</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Intelligence</li><li>+2 Dexterity</li><li>+2 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Astral Paw Spell</li><li>+2 in one Spell or +1 in two Spells from the following selection: Grand Illusion, Nature’s Breath, Windy Wall, Deep Shield</li></ul><p><strong>Benefits</strong></p><ul><li>You can breathe both air and water <em>(moderate)</em></li><li>Your Mana recovers at twice the normal rate through mending and resting <em>(moderate)</em></li><li>You can fly without limitations and hover in place <em>(epic)</em></li></ul><hr><p><em>Source: Community submission — Bruetel. From <a href="https://pointmongo.com/browse/races/koinobori">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: This limited Race is only available to crawlers who are already a fish or fish-like
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 1879
+    category: races
+    slug: koinobori
+    url: https://pointmongo.com/browse/races/koinobori
+    source: Community submission — Bruetel
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.1173577Z'
+    needsRestat: false
+    missingFields: []

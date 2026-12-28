@@ -1,0 +1,23 @@
+_id: hF0EqT5HF107CNQS
+_key: '!journal!hF0EqT5HF107CNQS'
+name: Yukiana
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: 6qQnLZrYij53uWDC
+    _key: '!journal.pages!hF0EqT5HF107CNQS.6qQnLZrYij53uWDC'
+    name: Yukiana
+    type: text
+    text:
+      format: 1
+      content: '<p><em>The Frost Queen of winter, gentle to her devout and bitter fury to everyone else, whose faithful learn to shrug off the cold.</em></p><p>Yukiana is a lesser known deity of winter and cold. Within her pantheon she represents the duality of that season - its quiet serenity blanketed gently in snow, its bitter fury. She swings between these aspects with little warning, just like the season she represents. Typically to her most devout followers she is that gentle lady who keeps out the cold. However, to her enemies and those who disappoint she is more liable to show her inhospitable nature.</p><p>You would think that with a portfolio like hers she would do well in the Celestial Ascendancy, but even in the seasons where she has been sponsored she is usually pretty quickly eliminated by Hellik or Emberus.</p><table><tbody><tr><th>title</th><td>The Frost Queen/The Frigid Bitch</td></tr><tr><th>temple</th><td>The Glacial Hall</td></tr><tr><th>highCleric</th><td>Yara Njordom</td></tr><tr><th>offering</th><td>Something frozen</td></tr><tr><th>rival</th><td>No formal rivals. May feud with deities who have fiery aspects</td></tr><tr><th>sponsor</th><td>---</td></tr><tr><th>skills</th><td>["Icicles spell","Endurance Skill"]</td></tr><tr><th>stat</th><td>Constitution</td></tr><tr><th>symbol</th><td>A stylized snowflake with one half depicting a serene woman and the other depicting a woman in a rage</td></tr><tr><th>acolyte</th><td>["Resistance to Ice damage","Double CON mods to health bars for one attack once per day"]</td></tr><tr><th>devotee</th><td>["Immunity to Stiff Legs debuff","Double CON mods to health bars for one combat once per day"]</td></tr><tr><th>zealot</th><td>["Rank 10 Icicles Spell. If already rank 10, grant it +2","Immunity to Ice damage","Rank 20 Icicles spell once per day"]</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/deities/yukiana">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 1891
+    category: deities
+    slug: yukiana
+    url: https://pointmongo.com/browse/deities/yukiana
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-27T21:49:49.2437312Z'
+    needsRestat: false
+    missingFields: []
