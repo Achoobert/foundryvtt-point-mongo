@@ -1,0 +1,23 @@
+_id: yfMUVGb7zXqarOks
+_key: '!journal!yfMUVGb7zXqarOks'
+name: I’ll take the ceramic dalmatian, Pat!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: e2jDf42FfOH7d0P9
+    _key: '!journal.pages!yfMUVGb7zXqarOks.e2jDf42FfOH7d0P9'
+    name: I’ll take the ceramic dalmatian, Pat!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 46.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 46.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/I''ll_Take_the_Ceramic_Dalmatian,_Pat!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/i-ll-take-the-ceramic-dalmatian-pat">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2115
+    category: achievements
+    slug: i-ll-take-the-ceramic-dalmatian-pat
+    url: https://pointmongo.com/browse/achievements/i-ll-take-the-ceramic-dalmatian-pat
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5022115Z'
+    needsRestat: false
+    missingFields: []

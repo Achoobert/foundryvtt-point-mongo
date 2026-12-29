@@ -1,0 +1,23 @@
+_id: 1LjDjzd2kAq8v4bG
+_key: '!journal!1LjDjzd2kAq8v4bG'
+name: Holy Hell!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Y37atZQW7doxct5p
+    _key: '!journal.pages!1LjDjzd2kAq8v4bG.Y37atZQW7doxct5p'
+    name: Holy Hell!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum To Hell in a Handbasket Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 58.</em></p><p>Reward: Platinum To Hell in a Handbasket Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 58.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Holy_Hell_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/holy-hell">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2205
+    category: achievements
+    slug: holy-hell
+    url: https://pointmongo.com/browse/achievements/holy-hell
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6040713Z'
+    needsRestat: false
+    missingFields: []

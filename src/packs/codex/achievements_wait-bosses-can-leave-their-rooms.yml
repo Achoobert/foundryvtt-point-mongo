@@ -1,0 +1,23 @@
+_id: s3gO1NrI7k1PZohg
+_key: '!journal!s3gO1NrI7k1PZohg'
+name: Wait, Bosses Can Leave Their Rooms?
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: kfXzgqXxtjEWbczM
+    _key: '!journal.pages!s3gO1NrI7k1PZohg.kfXzgqXxtjEWbczM'
+    name: Wait, Bosses Can Leave Their Rooms?
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 33.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 33.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Wait,_Bosses_Can_Leave_Their_Rooms%3F_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/wait-bosses-can-leave-their-rooms">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2109
+    category: achievements
+    slug: wait-bosses-can-leave-their-rooms
+    url: https://pointmongo.com/browse/achievements/wait-bosses-can-leave-their-rooms
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4943847Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 3wj5DD3yJ2LMKMi3
+_key: '!journal!3wj5DD3yJ2LMKMi3'
+name: What goes up..
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: XMvLlyGIF8dJvhU1
+    _key: '!journal.pages!3wj5DD3yJ2LMKMi3.XMvLlyGIF8dJvhU1'
+    name: What goes up..
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 39.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 39.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/What_Goes_Up_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/what-goes-up">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2111
+    category: achievements
+    slug: what-goes-up
+    url: https://pointmongo.com/browse/achievements/what-goes-up
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4965396Z'
+    needsRestat: false
+    missingFields: []

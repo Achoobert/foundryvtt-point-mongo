@@ -1,0 +1,23 @@
+_id: 4XKNpNVNiPgJgYSB
+_key: '!journal!4XKNpNVNiPgJgYSB'
+name: Oh shit! A country boss!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: kfAGwMs0oKyUSc9F
+    _key: '!journal.pages!4XKNpNVNiPgJgYSB.kfAGwMs0oKyUSc9F'
+    name: Oh shit! A country boss!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Oh_shit!_A_country_Boss!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/oh-shit-a-country-boss">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2180
+    category: achievements
+    slug: oh-shit-a-country-boss
+    url: https://pointmongo.com/browse/achievements/oh-shit-a-country-boss
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5755219Z'
+    needsRestat: false
+    missingFields: []

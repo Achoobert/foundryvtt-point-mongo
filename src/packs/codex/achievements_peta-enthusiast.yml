@@ -1,0 +1,23 @@
+_id: RY9Fb8c2pU86dISi
+_key: '!journal!RY9Fb8c2pU86dISi'
+name: PETA Enthusiast!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: TXrSvtAgUK0wJYtQ
+    _key: '!journal.pages!RY9Fb8c2pU86dISi.TXrSvtAgUK0wJYtQ'
+    name: PETA Enthusiast!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 47.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 47.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/PETA_Enthusiast_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/peta-enthusiast">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2117
+    category: achievements
+    slug: peta-enthusiast
+    url: https://pointmongo.com/browse/achievements/peta-enthusiast
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5043247Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 0eqG4ujaIEQuqvwS
+_key: '!items!0eqG4ujaIEQuqvwS'
+name: Kiffar
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Near-humans with a gift for extrasensory perception who soak up facts, catch every inconsistency and handle minor psychic powers naturally.</em></p><p>Kiffar are a near-human race, indistinguishable from your kind at first glance. They are of comparable build, complexion, and lifespan. They are, however, gifted with intuitive extrasensory perception. This makes them quick to absorb facts, quick to pickup inconsistencies, and also able to wield minor psychic powers naturally.</p><p>Their pores are also twice as large as humans'', which really doesn''t affect much. But now that''s a thing you know.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+1 strength</li><li>+1 dexterity</li><li>+1 constitution</li><li>+1 intelligence</li><li>+1 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 psychometry spell</li><li>+3 detect lies skill</li><li>+3 lore skill</li></ul><p><strong>Benefits</strong></p><ul><li>resistance to psychic damage <em>(moderate)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/kiffar">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: ''
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 2080
+    category: races
+    slug: kiffar
+    url: https://pointmongo.com/browse/races/kiffar
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3620552Z'
+    needsRestat: false
+    missingFields: []

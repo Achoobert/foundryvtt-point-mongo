@@ -1,0 +1,23 @@
+_id: TKCH92WmHEzm9kit
+_key: '!journal!TKCH92WmHEzm9kit'
+name: Assassin!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: IX3KSbnpsz5Bcu6c
+    _key: '!journal.pages!TKCH92WmHEzm9kit.IX3KSbnpsz5Bcu6c'
+    name: Assassin!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Assassin’s Box. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 22.</em></p><p>Reward: Bronze Assassin’s Box</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 22.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Assassin!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/assassin">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2127
+    category: achievements
+    slug: assassin
+    url: https://pointmongo.com/browse/achievements/assassin
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5156625Z'
+    needsRestat: false
+    missingFields: []

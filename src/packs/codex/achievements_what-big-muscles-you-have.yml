@@ -1,0 +1,23 @@
+_id: 7h7kYo4FvUiOK8GX
+_key: '!journal!7h7kYo4FvUiOK8GX'
+name: What big muscles you have!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: NVCWHxxqdmOyDdum
+    _key: '!journal.pages!7h7kYo4FvUiOK8GX.NVCWHxxqdmOyDdum'
+    name: What big muscles you have!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: An upgrade. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 36.</em></p><p>Reward: An upgrade</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 36.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/What_Big_Muscles_You_Have!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/what-big-muscles-you-have">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2177
+    category: achievements
+    slug: what-big-muscles-you-have
+    url: https://pointmongo.com/browse/achievements/what-big-muscles-you-have
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5720321Z'
+    needsRestat: false
+    missingFields: []

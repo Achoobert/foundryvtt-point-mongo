@@ -1,0 +1,23 @@
+_id: jYXRQKdxdLjS7srR
+_key: '!journal!jYXRQKdxdLjS7srR'
+name: Hey Larry, can I borrow your chainsaw?
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 8MWbQOa4qfNkRxDS
+    _key: '!journal.pages!jYXRQKdxdLjS7srR.8MWbQOa4qfNkRxDS'
+    name: Hey Larry, can I borrow your chainsaw?
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A Platinum box with a very long, ranting name. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 57.</em></p><p>Reward: A Platinum box with a very long, ranting name</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 57.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Hey_Larry,_can_I_borrow_your_chainsaw%3F_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/hey-larry-can-i-borrow-your-chainsaw">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2222
+    category: achievements
+    slug: hey-larry-can-i-borrow-your-chainsaw
+    url: https://pointmongo.com/browse/achievements/hey-larry-can-i-borrow-your-chainsaw
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6237247Z'
+    needsRestat: false
+    missingFields: []

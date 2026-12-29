@@ -1,0 +1,23 @@
+_id: bldg60FTGN5PKXjC
+_key: '!journal!bldg60FTGN5PKXjC'
+name: Celestial Loot!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: UOPSxYNDoFPufAzN
+    _key: '!journal.pages!bldg60FTGN5PKXjC.UOPSxYNDoFPufAzN'
+    name: Celestial Loot!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Loot Punch Card (four more celestial pickups unlock something). From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Loot Punch Card (four more celestial pickups unlock something)</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Celestial_Loot_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/celestial-loot">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2210
+    category: achievements
+    slug: celestial-loot
+    url: https://pointmongo.com/browse/achievements/celestial-loot
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6097609Z'
+    needsRestat: false
+    missingFields: []

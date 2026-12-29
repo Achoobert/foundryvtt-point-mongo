@@ -1,0 +1,23 @@
+_id: XZ1RLiCvrzOXYUQV
+_key: '!journal!XZ1RLiCvrzOXYUQV'
+name: Watch where you’re waving that thing, big boy
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: NU8WAkUe0vfxSpgy
+    _key: '!journal.pages!XZ1RLiCvrzOXYUQV.NU8WAkUe0vfxSpgy'
+    name: Watch where you’re waving that thing, big boy
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Your wand-casting skill rises to level 5, and a Gold Wand Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 48.</em></p><p>Reward: Your wand-casting skill rises to level 5, and a Gold Wand Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 48.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Watch_where_you''re_waving_that_thing,_big_boy._Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/watch-where-you-re-waving-that-thing-big-boy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2201
+    category: achievements
+    slug: watch-where-you-re-waving-that-thing-big-boy
+    url: https://pointmongo.com/browse/achievements/watch-where-you-re-waving-that-thing-big-boy
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5993847Z'
+    needsRestat: false
+    missingFields: []

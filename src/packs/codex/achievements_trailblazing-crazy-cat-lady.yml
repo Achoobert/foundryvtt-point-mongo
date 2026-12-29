@@ -1,0 +1,23 @@
+_id: OTqGCXXnPREUIqSy
+_key: '!journal!OTqGCXXnPREUIqSy'
+name: Trailblazing Crazy Cat Lady
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: hD7lgF2vkAD5UNU8
+    _key: '!journal.pages!OTqGCXXnPREUIqSy.hD7lgF2vkAD5UNU8'
+    name: Trailblazing Crazy Cat Lady
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Legendary Pet Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>Reward: Legendary Pet Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Trailblazing_Crazy_Cat_Lady_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/trailblazing-crazy-cat-lady">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2081
+    category: achievements
+    slug: trailblazing-crazy-cat-lady
+    url: https://pointmongo.com/browse/achievements/trailblazing-crazy-cat-lady
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4043709Z'
+    needsRestat: false
+    missingFields: []

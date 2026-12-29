@@ -1,0 +1,23 @@
+_id: KqnDjoq2EiMyANij
+_key: '!journal!KqnDjoq2EiMyANij'
+name: I’m on a train!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Y7w9Nykfivfp2Sdi
+    _key: '!journal.pages!KqnDjoq2EiMyANij.Y7w9Nykfivfp2Sdi'
+    name: I’m on a train!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Train Conductor''s Souvenir Hat. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 1.</em></p><p>Reward: Train Conductor''s Souvenir Hat</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 1.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/I''m_on_a_train_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/i-m-on-a-train">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2131
+    category: achievements
+    slug: i-m-on-a-train
+    url: https://pointmongo.com/browse/achievements/i-m-on-a-train
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5198309Z'
+    needsRestat: false
+    missingFields: []

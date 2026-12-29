@@ -1,0 +1,23 @@
+_id: YQ4SFeTojfRoEgXy
+_key: '!journal!YQ4SFeTojfRoEgXy'
+name: Smushed for Daddy
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: QYkerhc2vQ051lv0
+    _key: '!journal.pages!YQ4SFeTojfRoEgXy.QYkerhc2vQ051lv0'
+    name: Smushed for Daddy
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Spicy Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 2.</em></p><p>Reward: Platinum Spicy Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Smushed_for_Daddy_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/smushed-for-daddy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2146
+    category: achievements
+    slug: smushed-for-daddy
+    url: https://pointmongo.com/browse/achievements/smushed-for-daddy
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5361445Z'
+    needsRestat: false
+    missingFields: []

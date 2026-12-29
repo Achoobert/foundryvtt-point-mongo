@@ -1,0 +1,23 @@
+_id: I5xAbenJKiNFt0wC
+_key: '!journal!I5xAbenJKiNFt0wC'
+name: Interloper!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: H7KaM0Po6MgZ9yu4
+    _key: '!journal.pages!I5xAbenJKiNFt0wC.H7KaM0Po6MgZ9yu4'
+    name: Interloper!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Stranger Danger Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 11.</em></p><p>Reward: Bronze Stranger Danger Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 11.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Interloper_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/interloper">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2189
+    category: achievements
+    slug: interloper
+    url: https://pointmongo.com/browse/achievements/interloper
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5857471Z'
+    needsRestat: false
+    missingFields: []

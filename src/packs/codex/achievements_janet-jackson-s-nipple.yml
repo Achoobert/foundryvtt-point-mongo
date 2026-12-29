@@ -1,0 +1,23 @@
+_id: rQPGO6hv5Rqu0BS2
+_key: '!journal!rQPGO6hv5Rqu0BS2'
+name: Janet Jackson’s Nipple!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: qTO7UGr7vq6P1xgg
+    _key: '!journal.pages!rQPGO6hv5Rqu0BS2.qTO7UGr7vq6P1xgg'
+    name: Janet Jackson’s Nipple!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Fan Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 28.</em></p><p>Reward: Platinum Fan Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Janet_Jackson%E2%80%99s_Nipple_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/janet-jackson-s-nipple">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2158
+    category: achievements
+    slug: janet-jackson-s-nipple
+    url: https://pointmongo.com/browse/achievements/janet-jackson-s-nipple
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5501566Z'
+    needsRestat: false
+    missingFields: []

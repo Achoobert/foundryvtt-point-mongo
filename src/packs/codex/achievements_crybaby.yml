@@ -1,0 +1,23 @@
+_id: U4Ex2CAOvB4nkiBi
+_key: '!journal!U4Ex2CAOvB4nkiBi'
+name: Crybaby!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: BEvfiGxWp0Y1scz5
+    _key: '!journal.pages!U4Ex2CAOvB4nkiBi.BEvfiGxWp0Y1scz5'
+    name: Crybaby!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 14.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 14.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Crybaby_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/crybaby">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2190
+    category: achievements
+    slug: crybaby
+    url: https://pointmongo.com/browse/achievements/crybaby
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5867574Z'
+    needsRestat: false
+    missingFields: []

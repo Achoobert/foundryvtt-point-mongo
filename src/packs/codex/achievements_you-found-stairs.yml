@@ -1,0 +1,23 @@
+_id: gV1RVwAurDpvnICS
+_key: '!journal!gV1RVwAurDpvnICS'
+name: You found stairs!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: do6UUcfAxVXgBmE7
+    _key: '!journal.pages!gV1RVwAurDpvnICS.do6UUcfAxVXgBmE7'
+    name: You found stairs!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 30.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 30.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_Found_Stairs!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-found-stairs">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2108
+    category: achievements
+    slug: you-found-stairs
+    url: https://pointmongo.com/browse/achievements/you-found-stairs
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.493323Z'
+    needsRestat: false
+    missingFields: []

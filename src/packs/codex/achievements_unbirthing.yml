@@ -1,0 +1,23 @@
+_id: DAoFzpfP0VY2h7yP
+_key: '!journal!DAoFzpfP0VY2h7yP'
+name: Unbirthing!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: OVCpPmkT13qBVOtQ
+    _key: '!journal.pages!DAoFzpfP0VY2h7yP.OVCpPmkT13qBVOtQ'
+    name: Unbirthing!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Legendary Spicy Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Legendary Spicy Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Unbirthing_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/unbirthing">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2215
+    category: achievements
+    slug: unbirthing
+    url: https://pointmongo.com/browse/achievements/unbirthing
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6157331Z'
+    needsRestat: false
+    missingFields: []

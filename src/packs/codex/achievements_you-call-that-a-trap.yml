@@ -1,0 +1,23 @@
+_id: fvXNBDW0ZTVjJir9
+_key: '!journal!fvXNBDW0ZTVjJir9'
+name: You call that a trap?
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: KVUfSQuI0lCf5Qdh
+    _key: '!journal.pages!fvXNBDW0ZTVjJir9.KVUfSQuI0lCf5Qdh'
+    name: You call that a trap?
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Sapper’s Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 41.</em></p><p>Reward: Gold Sapper’s Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 41.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_Call_That_a_Trap%3F_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-call-that-a-trap">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2114
+    category: achievements
+    slug: you-call-that-a-trap
+    url: https://pointmongo.com/browse/achievements/you-call-that-a-trap
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5011102Z'
+    needsRestat: false
+    missingFields: []

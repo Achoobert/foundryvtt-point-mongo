@@ -1,0 +1,23 @@
+_id: 4gwd5gFa6XYVJ8nb
+_key: '!journal!4gwd5gFa6XYVJ8nb'
+name: The Hand that Claws the Master (x35)
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: xWZoTp0fc1GkWJY4
+    _key: '!journal.pages!4gwd5gFa6XYVJ8nb.xWZoTp0fc1GkWJY4'
+    name: The Hand that Claws the Master (x35)
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Hunter-Killer Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 6.</em></p><p>Reward: Gold Hunter-Killer Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 6.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Hand_that_Claws_the_Master_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/the-hand-that-claws-the-master-x35">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2165
+    category: achievements
+    slug: the-hand-that-claws-the-master-x35
+    url: https://pointmongo.com/browse/achievements/the-hand-that-claws-the-master-x35
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5582181Z'
+    needsRestat: false
+    missingFields: []

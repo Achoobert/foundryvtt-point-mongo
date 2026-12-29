@@ -1,0 +1,23 @@
+_id: ZYgIkIBXe2Dqzi0s
+_key: '!journal!ZYgIkIBXe2Dqzi0s'
+name: Ménage à Quatro!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: jXCN2mTVZgrnCl4r
+    _key: '!journal.pages!ZYgIkIBXe2Dqzi0s.jXCN2mTVZgrnCl4r'
+    name: Ménage à Quatro!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Orgy Guy Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>Reward: Platinum Orgy Guy Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/M%C3%A9nage_%C3%A0_Quatro_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/m-nage-quatro">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2184
+    category: achievements
+    slug: m-nage-quatro
+    url: https://pointmongo.com/browse/achievements/m-nage-quatro
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5802024Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: xDxlEFTSdTATLYbO
+_key: '!journal!xDxlEFTSdTATLYbO'
+name: Touched by a Demon!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ScywYc1YzIhSl7t0
+    _key: '!journal.pages!xDxlEFTSdTATLYbO.ScywYc1YzIhSl7t0'
+    name: Touched by a Demon!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A cassette of Dio''s Holy Diver, and a Celestial Heavy Metal Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: A cassette of Dio''s Holy Diver, and a Celestial Heavy Metal Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Touched_by_a_Demon_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/touched-by-a-demon">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2213
+    category: achievements
+    slug: touched-by-a-demon
+    url: https://pointmongo.com/browse/achievements/touched-by-a-demon
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6133848Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: WvG97W6UsRvEVY5U
+_key: '!journal!WvG97W6UsRvEVY5U'
+name: War Criminal
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 9B6xByL1UdHoTv6k
+    _key: '!journal.pages!WvG97W6UsRvEVY5U.9B6xByL1UdHoTv6k'
+    name: War Criminal
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Asshole’s Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 19.</em></p><p>Reward: Gold Asshole’s Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 19.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/War_Criminal_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/war-criminal">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2101
+    category: achievements
+    slug: war-criminal
+    url: https://pointmongo.com/browse/achievements/war-criminal
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4855519Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: Ulrab26PMBwSTEAU
+_key: '!journal!Ulrab26PMBwSTEAU'
+name: You now tread in the realm of gods!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: IehnbuJsBrstvu9v
+    _key: '!journal.pages!Ulrab26PMBwSTEAU.IehnbuJsBrstvu9v'
+    name: You now tread in the realm of gods!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 65.</em></p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 65.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_now_tread_in_the_realm_of_gods_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-now-tread-in-the-realm-of-gods">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2224
+    category: achievements
+    slug: you-now-tread-in-the-realm-of-gods
+    url: https://pointmongo.com/browse/achievements/you-now-tread-in-the-realm-of-gods
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6259979Z'
+    needsRestat: false
+    missingFields: []

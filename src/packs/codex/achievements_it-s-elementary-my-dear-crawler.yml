@@ -1,0 +1,23 @@
+_id: rzZwhtq2uAlDTR2m
+_key: '!journal!rzZwhtq2uAlDTR2m'
+name: It’s Elementary, My Dear Crawler!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 1EfnrykWfE59rITa
+    _key: '!journal.pages!rzZwhtq2uAlDTR2m.1EfnrykWfE59rITa'
+    name: It’s Elementary, My Dear Crawler!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 5.</em></p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/It''s_Elementary,_My_Dear_Crawler_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/it-s-elementary-my-dear-crawler">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2119
+    category: achievements
+    slug: it-s-elementary-my-dear-crawler
+    url: https://pointmongo.com/browse/achievements/it-s-elementary-my-dear-crawler
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5070357Z'
+    needsRestat: false
+    missingFields: []

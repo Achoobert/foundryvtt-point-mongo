@@ -1,0 +1,23 @@
+_id: S6yqHEj1SGP7mIlT
+_key: '!journal!S6yqHEj1SGP7mIlT'
+name: Oooh, Magic!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: d3i5Ru6OkvDOurOm
+    _key: '!journal.pages!S6yqHEj1SGP7mIlT.d3i5Ru6OkvDOurOm'
+    name: Oooh, Magic!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Adventurer Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 6.</em></p><p>Reward: Bronze Adventurer Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 6.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Oooh,_Magic_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/oooh-magic">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2098
+    category: achievements
+    slug: oooh-magic
+    url: https://pointmongo.com/browse/achievements/oooh-magic
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4823711Z'
+    needsRestat: false
+    missingFields: []

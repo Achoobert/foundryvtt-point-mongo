@@ -1,0 +1,23 @@
+_id: kDAgOUiQjRBo86AH
+_key: '!journal!kDAgOUiQjRBo86AH'
+name: You’ve entered a guildhall!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: DwfhAFQLy4ffhzsp
+    _key: '!journal.pages!kDAgOUiQjRBo86AH.DwfhAFQLy4ffhzsp'
+    name: You’ve entered a guildhall!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Entered_a_Guildhall!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-entered-a-guildhall">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2093
+    category: achievements
+    slug: you-ve-entered-a-guildhall
+    url: https://pointmongo.com/browse/achievements/you-ve-entered-a-guildhall
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4763313Z'
+    needsRestat: false
+    missingFields: []

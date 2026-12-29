@@ -1,0 +1,23 @@
+_id: nqpZTxhWUkLf4lAQ
+_key: '!journal!nqpZTxhWUkLf4lAQ'
+name: Rock Bottom!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: PscErBoWDDFMwo4z
+    _key: '!journal.pages!nqpZTxhWUkLf4lAQ.PscErBoWDDFMwo4z'
+    name: Rock Bottom!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold I’m Wet Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 28.</em></p><p>Reward: Gold I’m Wet Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Rock_Bottom_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/rock-bottom">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2156
+    category: achievements
+    slug: rock-bottom
+    url: https://pointmongo.com/browse/achievements/rock-bottom
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5478497Z'
+    needsRestat: false
+    missingFields: []

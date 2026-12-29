@@ -1,0 +1,24 @@
+_id: JF5gmZARejwkuTdo
+_key: '!items!JF5gmZARejwkuTdo'
+name: Bud Knight
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Paladin/Bard class fueled by zeal and the cheapest beer money can buy, who fights harder, and charms better, the drunker the whole party gets.</em></p><p>Fueled by zeal, power, and the cheapest alcohol money can buy, the bud knight is a force to be reckoned with. On the battlefield, charging in a alcohol fueled state of resistance and power, and off the battlefield, with charisma to rival that of the best bards.</p><table><tbody><tr><th>Prerequisites</th><td>Must have 1 or more popularity, and have gotten the Raging Alcoholic achievement (enter the dungeon drunk, or enter the dungeon with some form of alcohol)</td></tr><tr><th>Crafting table</th><td>Tier 1 Brewing Table</td></tr><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 str</li><li>+2 con</li><li>+3 cha</li><li>-2 int</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 brewing skill (identical to alchemy skill, but all potions are made are in the form of beers, that also imbue the shit faced debuff on those who drink more than 2 between rests. Use brewing table for crafting)</li><li>+1 to one melee weapon skill of your choice</li><li>+1 catcher skill</li><li>+1 party aura skill (party members within 10 feet of you gain the life of the party benefit you gain from this class. Upgrades to 15 feet at rank 5, 20 at rank 10, and at rank 15, permanently applies to all party members even when you aren’t within 20 feet, and when they are within 10 feet, instead of upgrading to major success on an attack that hits while shit faced, it upgrades to a critical hit. This applies to you as well, as you are in the aura)</li></ul><p><strong>Benefits</strong></p><ul><li>Liquid Courage: While you have the shit faced debuff in combat, you have a bonus to DR equal to the penalty you chose to take to rolls while shit faced. <em>(epic)</em></li><li>Life of the Party: The shit faced debuff now only gives -1 to -5 to all checks, you choose when you gain the shit faced debuff, except charisma checks, which are not debuffed in any way, instead of disadvantage, and upgrades all basic hits from melee attacks you make while shit faced into an amazing success. While shit faced, you Actually double your cha mod when making checks with the shit faced debuff. <em>(extreme)</em></li><li>You gain membership to the desperado club <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Cannot gain membership to club vanquisher</li></ul><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/classes/bud-knight">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Paladin
+    - Bard
+  prerequisites: Must have 1 or more popularity, and have gotten the Raging Alcoholic achievement (enter the dungeon drunk, or enter the dungeon with some form of alcohol)
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2060
+    category: classes
+    slug: bud-knight
+    url: https://pointmongo.com/browse/classes/bud-knight
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.197009Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: XZQZHBjdkFtBR92C
+_key: '!journal!XZQZHBjdkFtBR92C'
+name: Grease Monkey!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 7idxe0KBcISFFZQj
+    _key: '!journal.pages!XZQZHBjdkFtBR92C.7idxe0KBcISFFZQj'
+    name: Grease Monkey!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Mechanic’s Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 41.</em></p><p>Reward: Silver Mechanic’s Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 41.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Grease_Monkey_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/grease-monkey">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2113
+    category: achievements
+    slug: grease-monkey
+    url: https://pointmongo.com/browse/achievements/grease-monkey
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4998692Z'
+    needsRestat: false
+    missingFields: []

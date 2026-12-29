@@ -1,0 +1,23 @@
+_id: pmV2404B17CnxrWY
+_key: '!journal!pmV2404B17CnxrWY'
+name: Pacifist!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 95jSVmOBkQevIINW
+    _key: '!journal.pages!pmV2404B17CnxrWY.95jSVmOBkQevIINW'
+    name: Pacifist!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Pacifist’s Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>Reward: Gold Pacifist’s Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Pacifist_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/pacifist">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2186
+    category: achievements
+    slug: pacifist
+    url: https://pointmongo.com/browse/achievements/pacifist
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5824748Z'
+    needsRestat: false
+    missingFields: []

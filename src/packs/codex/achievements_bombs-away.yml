@@ -1,0 +1,23 @@
+_id: F3j7ZoYEX1QPkw6S
+_key: '!journal!F3j7ZoYEX1QPkw6S'
+name: Bombs Away!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: q5FY4NQmAsrygj8g
+    _key: '!journal.pages!F3j7ZoYEX1QPkw6S.q5FY4NQmAsrygj8g'
+    name: Bombs Away!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Payload Box. From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 10.</em></p><p>Reward: Gold Payload Box</p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 10.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Bomb''s_Away_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/bombs-away">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2226
+    category: achievements
+    slug: bombs-away
+    url: https://pointmongo.com/browse/achievements/bombs-away
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6283146Z'
+    needsRestat: false
+    missingFields: []

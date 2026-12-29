@@ -1,0 +1,23 @@
+_id: Rml6glADjjX2k0nY
+_key: '!journal!Rml6glADjjX2k0nY'
+name: Slip-’n’-slide
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: k4cNogEL9OZekJ40
+    _key: '!journal.pages!Rml6glADjjX2k0nY.k4cNogEL9OZekJ40'
+    name: Slip-’n’-slide
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 25.</em></p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/slip-n-slide">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2231
+    category: achievements
+    slug: slip-n-slide
+    url: https://pointmongo.com/browse/achievements/slip-n-slide
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.634056Z'
+    needsRestat: false
+    missingFields: []

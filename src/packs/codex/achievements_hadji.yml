@@ -1,0 +1,23 @@
+_id: YPhvtfd826d9vxBi
+_key: '!journal!YPhvtfd826d9vxBi'
+name: Hadji!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: qhmR7rj7cpsgIUb1
+    _key: '!journal.pages!YPhvtfd826d9vxBi.qhmR7rj7cpsgIUb1'
+    name: Hadji!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Your Gold Quest Box is upgraded to a Platinum Quest Box. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 13.</em></p><p>Reward: Your Gold Quest Box is upgraded to a Platinum Quest Box</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 13.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Hadji_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/hadji">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2126
+    category: achievements
+    slug: hadji
+    url: https://pointmongo.com/browse/achievements/hadji
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5146157Z'
+    needsRestat: false
+    missingFields: []

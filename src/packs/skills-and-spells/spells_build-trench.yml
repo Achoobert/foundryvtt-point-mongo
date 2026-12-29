@@ -1,0 +1,43 @@
+_id: AXDP3cniGzKpaYDG
+_key: '!items!AXDP3cniGzKpaYDG'
+name: Build Trench
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Dig a permanent World War I trench in soft ground with a word, shielding you from ranged fire and outside blasts, and at Rank 15 a whole fortified position.</em></p><p>Boy, I hope you''re up on your knowledge of the fighting techniques of the first world war.</p><p>Allows for the placement of a permanent trench on soft ground, such as soil or clay, 7.5 feet deep and 6.5 feet wide. Length of the trench is 10 ft+ a number of feet equal to your strength modifier plus your intelligence modifier. While in the trench, you have +5 to evade rolls against ranged attacks originating from outside the trench, and take no damage from area effects that have its epicenter located outside the trench. However, you can''t make ranged attacks from the trench to outside the trench without giving up the evade bonus from being in the trench. You can cast multiple times to make larger dug areas, for better defenses and systems.</p><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/spells/build-trench">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  manaCost: 6
+  range: 5 feet
+  duration: Permanent
+  cooldown: ''
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses:
+    - Trench Sweeper
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: djpxrPYna9Rm47ii
+      rankThreshold: 5
+      description: <p>The trench comes equipped with duckboards, sandbags, and firing parapets, which allow you to make ranged attacks from inside the trench, to outside the trench, without giving up the bonuses of being in the trench.</p>
+    - id: MPOYqUBtKEM4ITED
+      rankThreshold: 10
+      description: <p>You can choose to cover one of the trenches edges with barbed wire, which makes it so any who must pass through it automatically take one rank die of slashing damage.</p>
+    - id: Lh9cg4gUodpXdxY4
+      rankThreshold: 15
+      description: <p>With 2 hours of work and all your mana, you can create a large fortified position, with reinforced walls, a roof, etc, that contains an entrance to a personal space. This lasts until destroyed, or another one is made.</p>
+flags:
+  point-mongo:
+    id: 2075
+    category: spells
+    slug: build-trench
+    url: https://pointmongo.com/browse/spells/build-trench
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3147895Z'
+    needsRestat: false
+    missingFields: []

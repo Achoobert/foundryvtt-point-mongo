@@ -1,0 +1,23 @@
+_id: AcjzgcpbCx0OOScu
+_key: '!journal!AcjzgcpbCx0OOScu'
+name: Uh oh. It talks
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: c1wEOfKYI9hrB4AY
+    _key: '!journal.pages!AcjzgcpbCx0OOScu.c1wEOfKYI9hrB4AY'
+    name: Uh oh. It talks
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A pair of earplugs. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: A pair of earplugs</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Uh_oh._It_talks._Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/uh-oh-it-talks">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2212
+    category: achievements
+    slug: uh-oh-it-talks
+    url: https://pointmongo.com/browse/achievements/uh-oh-it-talks
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6122438Z'
+    needsRestat: false
+    missingFields: []

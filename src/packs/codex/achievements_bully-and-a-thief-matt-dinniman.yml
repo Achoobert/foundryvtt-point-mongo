@@ -1,0 +1,23 @@
+_id: 7nOSIuHgPn0pI6tV
+_key: '!journal!7nOSIuHgPn0pI6tV'
+name: Bully and a Thief!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: jbeosDnHocc9Jg9W
+    _key: '!journal.pages!7nOSIuHgPn0pI6tV.jbeosDnHocc9Jg9W'
+    name: Bully and a Thief!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Asshole’s Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 30.</em></p><p>Reward: Bronze Asshole’s Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 30.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Bully_and_a_Thief_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/bully-and-a-thief-matt-dinniman">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2105
+    category: achievements
+    slug: bully-and-a-thief-matt-dinniman
+    url: https://pointmongo.com/browse/achievements/bully-and-a-thief-matt-dinniman
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4898151Z'
+    needsRestat: false
+    missingFields: []

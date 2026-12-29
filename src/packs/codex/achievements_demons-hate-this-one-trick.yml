@@ -1,0 +1,23 @@
+_id: gB4FlFtUYU0V7KLl
+_key: '!journal!gB4FlFtUYU0V7KLl'
+name: Demons Hate This One Trick!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: CPWzwfTe1xiF5utS
+    _key: '!journal.pages!gB4FlFtUYU0V7KLl.CPWzwfTe1xiF5utS'
+    name: Demons Hate This One Trick!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Your food boxes give unlimited pea soup. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Your food boxes give unlimited pea soup</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Demons_Hate_This_One_Trick_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/demons-hate-this-one-trick">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2208
+    category: achievements
+    slug: demons-hate-this-one-trick
+    url: https://pointmongo.com/browse/achievements/demons-hate-this-one-trick
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.607476Z'
+    needsRestat: false
+    missingFields: []

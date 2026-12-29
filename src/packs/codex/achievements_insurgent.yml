@@ -1,0 +1,23 @@
+_id: EwN5Ir2XEyqRP3dK
+_key: '!journal!EwN5Ir2XEyqRP3dK'
+name: Insurgent
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: VMMAtJigjaBup0vl
+    _key: '!journal.pages!EwN5Ir2XEyqRP3dK.VMMAtJigjaBup0vl'
+    name: Insurgent
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Trapmaster Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 11.</em></p><p>Reward: Gold Trapmaster Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 11.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Insurgent_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/insurgent">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2167
+    category: achievements
+    slug: insurgent
+    url: https://pointmongo.com/browse/achievements/insurgent
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5605082Z'
+    needsRestat: false
+    missingFields: []

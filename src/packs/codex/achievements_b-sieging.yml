@@ -1,0 +1,23 @@
+_id: YRbJuH89tKrqOpxx
+_key: '!journal!YRbJuH89tKrqOpxx'
+name: B’sieging!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: KXFpnegK7y4rQcMi
+    _key: '!journal.pages!YRbJuH89tKrqOpxx.KXFpnegK7y4rQcMi'
+    name: B’sieging!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Siege Master Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 51.</em></p><p>Reward: Silver Siege Master Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 51.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/B''sieging_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/b-sieging">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2178
+    category: achievements
+    slug: b-sieging
+    url: https://pointmongo.com/browse/achievements/b-sieging
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5732134Z'
+    needsRestat: false
+    missingFields: []

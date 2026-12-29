@@ -1,0 +1,19 @@
+_id: VLdXdKmGwtnvyRqv
+_key: '!items!VLdXdKmGwtnvyRqv'
+name: Enchanted Piercing of Perpetual Preparedness
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>An iron hoop that can''t prepare you for everything, but a little Engineering, a softer landing and extra toughness come close.</em></p><p>This iron hoop is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits: +3 Engineering Skill, Safe Fall Buff, +5% Constitution.  While no single enchanted item can actually prepare you to face every scenario here in the World Dungeon, this magical iron body piercing does a decent job of giving you access to a variety of skills and stat buffs that could very well save your life in the right circumstances.  If used correctly.  If not...well, at least your death will likely be entertaining...which is why we''re all here...so win / win.  For us.  Not you.  You''re screwed.  But you already knew that, so go ahead and stick that hoop somewhere uncomfortable.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+3 Engineering Skill</li><li>+5% Constitution</li><li>Safe Fall Buff</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-perpetual-preparedness">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2068
+    category: magical-jewelry
+    slug: enchanted-piercing-of-perpetual-preparedness
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-perpetual-preparedness
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2853321Z'
+    needsRestat: false
+    missingFields: []

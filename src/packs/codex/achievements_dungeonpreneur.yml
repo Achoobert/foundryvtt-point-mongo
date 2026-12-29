@@ -1,0 +1,23 @@
+_id: u6gGHkp6kZMJpqj8
+_key: '!journal!u6gGHkp6kZMJpqj8'
+name: Dungeonpreneur
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: VgGyDPvqoOS2pnov
+    _key: '!journal.pages!u6gGHkp6kZMJpqj8.VgGyDPvqoOS2pnov'
+    name: Dungeonpreneur
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A gold coin for every kill other crawlers make with your invention, even after the dungeon. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 35.</em></p><p>Reward: A gold coin for every kill other crawlers make with your invention, even after the dungeon</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 35.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Dungeonpreneur_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/dungeonpreneur">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2110
+    category: achievements
+    slug: dungeonpreneur
+    url: https://pointmongo.com/browse/achievements/dungeonpreneur
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.495441Z'
+    needsRestat: false
+    missingFields: []

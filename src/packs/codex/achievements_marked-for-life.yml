@@ -1,0 +1,23 @@
+_id: 6nY9N6V3dVM6y1tX
+_key: '!journal!6nY9N6V3dVM6y1tX'
+name: Marked for Life
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 6uyG5W4tjh709cD7
+    _key: '!journal.pages!6nY9N6V3dVM6y1tX.6uyG5W4tjh709cD7'
+    name: Marked for Life
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Apostate Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>Reward: Platinum Apostate Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Marked_for_Life_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/marked-for-life">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2182
+    category: achievements
+    slug: marked-for-life
+    url: https://pointmongo.com/browse/achievements/marked-for-life
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5778944Z'
+    needsRestat: false
+    missingFields: []

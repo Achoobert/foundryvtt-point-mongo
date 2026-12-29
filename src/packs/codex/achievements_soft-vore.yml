@@ -1,0 +1,23 @@
+_id: G8xBZSQdweDqydkN
+_key: '!journal!G8xBZSQdweDqydkN'
+name: Soft Vore!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: YfpPlDE0dDOrVp74
+    _key: '!journal.pages!G8xBZSQdweDqydkN.YfpPlDE0dDOrVp74'
+    name: Soft Vore!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Spicy Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 28.</em></p><p>Reward: Platinum Spicy Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Soft_Vore_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/soft-vore">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2159
+    category: achievements
+    slug: soft-vore
+    url: https://pointmongo.com/browse/achievements/soft-vore
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5513007Z'
+    needsRestat: false
+    missingFields: []

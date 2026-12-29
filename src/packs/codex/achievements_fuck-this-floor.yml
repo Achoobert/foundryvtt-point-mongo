@@ -1,0 +1,23 @@
+_id: R6Ionhv62De3oXwW
+_key: '!journal!R6Ionhv62De3oXwW'
+name: Fuck This Floor
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ie5lwG2Ni100Rpm9
+    _key: '!journal.pages!R6Ionhv62De3oXwW.ie5lwG2Ni100Rpm9'
+    name: Fuck This Floor
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Here’s-Some-Good-Shit-Because-You’re-Gonna-Need-It-Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>Reward: Platinum Here’s-Some-Good-Shit-Because-You’re-Gonna-Need-It-Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Fuck_This_Floor_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/fuck-this-floor">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2185
+    category: achievements
+    slug: fuck-this-floor
+    url: https://pointmongo.com/browse/achievements/fuck-this-floor
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5813548Z'
+    needsRestat: false
+    missingFields: []

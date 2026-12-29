@@ -1,0 +1,23 @@
+_id: g8sg7VmaBOUP1ihb
+_key: '!journal!g8sg7VmaBOUP1ihb'
+name: You in my house now, boy!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: EM2BhDQBexBzceV1
+    _key: '!journal.pages!g8sg7VmaBOUP1ihb.EM2BhDQBexBzceV1'
+    name: You in my house now, boy!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 57.</em></p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 57.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_in_my_house_now_boy_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-in-my-house-now-boy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2220
+    category: achievements
+    slug: you-in-my-house-now-boy
+    url: https://pointmongo.com/browse/achievements/you-in-my-house-now-boy
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6214416Z'
+    needsRestat: false
+    missingFields: []

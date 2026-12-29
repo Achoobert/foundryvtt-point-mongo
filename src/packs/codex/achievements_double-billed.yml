@@ -1,0 +1,23 @@
+_id: GEkVnZpewEo7noKC
+_key: '!journal!GEkVnZpewEo7noKC'
+name: Double-Billed!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: lz2lBQNw8gEKpOWT
+    _key: '!journal.pages!GEkVnZpewEo7noKC.lz2lBQNw8gEKpOWT'
+    name: Double-Billed!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Fan Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 12.</em></p><p>Reward: Platinum Fan Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 12.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Double-Billed_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/double-billed">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2168
+    category: achievements
+    slug: double-billed
+    url: https://pointmongo.com/browse/achievements/double-billed
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5616303Z'
+    needsRestat: false
+    missingFields: []

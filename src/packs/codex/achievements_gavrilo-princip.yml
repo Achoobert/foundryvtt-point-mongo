@@ -1,0 +1,23 @@
+_id: ynkC0FVdxJqu24cI
+_key: '!journal!ynkC0FVdxJqu24cI'
+name: Gavrilo Princip!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 24W2QK7MAUHBXoEx
+    _key: '!journal.pages!ynkC0FVdxJqu24cI.24W2QK7MAUHBXoEx'
+    name: Gavrilo Princip!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Legendary 1914 Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 27.</em></p><p>Reward: Legendary 1914 Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 27.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Gavrilo_Princip_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/gavrilo-princip">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2216
+    category: achievements
+    slug: gavrilo-princip
+    url: https://pointmongo.com/browse/achievements/gavrilo-princip
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6168869Z'
+    needsRestat: false
+    missingFields: []

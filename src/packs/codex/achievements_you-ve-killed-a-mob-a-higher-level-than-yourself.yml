@@ -1,0 +1,23 @@
+_id: E1PEk10dgkuQuXjP
+_key: '!journal!E1PEk10dgkuQuXjP'
+name: You’ve killed a mob a higher level than yourself!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: AB5C2DC6LOfFHZTL
+    _key: '!journal.pages!E1PEk10dgkuQuXjP.AB5C2DC6LOfFHZTL'
+    name: You’ve killed a mob a higher level than yourself!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Adventurer Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>Reward: Bronze Adventurer Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Killed_a_Mob_a_Higher_Level_than_Yourself!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-killed-a-mob-a-higher-level-than-yourself">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2092
+    category: achievements
+    slug: you-ve-killed-a-mob-a-higher-level-than-yourself
+    url: https://pointmongo.com/browse/achievements/you-ve-killed-a-mob-a-higher-level-than-yourself
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4752566Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: IUKCDM8pzxBc6gF6
+_key: '!journal!IUKCDM8pzxBc6gF6'
+name: I Wanna Go Home!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: VeEeuJVfztvEHDeg
+    _key: '!journal.pages!IUKCDM8pzxBc6gF6.VeEeuJVfztvEHDeg'
+    name: I Wanna Go Home!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 6.</em></p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 6.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/I_Wanna_Go_Home_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/i-wanna-go-home">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2163
+    category: achievements
+    slug: i-wanna-go-home
+    url: https://pointmongo.com/browse/achievements/i-wanna-go-home
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5559166Z'
+    needsRestat: false
+    missingFields: []

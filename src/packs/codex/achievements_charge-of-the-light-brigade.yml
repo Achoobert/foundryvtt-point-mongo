@@ -1,0 +1,23 @@
+_id: aAvr3f8GhVzy8rNB
+_key: '!journal!aAvr3f8GhVzy8rNB'
+name: Charge of the Light Brigade
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: PIYoMjxZ8LLjp0Kz
+    _key: '!journal.pages!aAvr3f8GhVzy8rNB.PIYoMjxZ8LLjp0Kz'
+    name: Charge of the Light Brigade
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 52.</em></p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 52.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Charge_of_the_Light_Brigade_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/charge-of-the-light-brigade">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2217
+    category: achievements
+    slug: charge-of-the-light-brigade
+    url: https://pointmongo.com/browse/achievements/charge-of-the-light-brigade
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6180602Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: HeoRbZrhDybNe5mU
+_key: '!journal!HeoRbZrhDybNe5mU'
+name: The early bird gets to squirm!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: VgtUXQk8s9OalGev
+    _key: '!journal.pages!HeoRbZrhDybNe5mU.VgtUXQk8s9OalGev'
+    name: The early bird gets to squirm!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 2.</em></p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Early_Bird_Gets_to_Squirm_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/the-early-bird-gets-to-squirm">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2133
+    category: achievements
+    slug: the-early-bird-gets-to-squirm
+    url: https://pointmongo.com/browse/achievements/the-early-bird-gets-to-squirm
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5220015Z'
+    needsRestat: false
+    missingFields: []

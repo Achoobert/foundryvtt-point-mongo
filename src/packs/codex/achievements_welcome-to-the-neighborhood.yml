@@ -1,0 +1,23 @@
+_id: 8I0aIWxc5bLiTzOf
+_key: '!journal!8I0aIWxc5bLiTzOf'
+name: Welcome to the neighborhood!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: fFnd8ohveNFIKbAj
+    _key: '!journal.pages!8I0aIWxc5bLiTzOf.fFnd8ohveNFIKbAj'
+    name: Welcome to the neighborhood!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 2.</em></p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Welcome_to_the_Neighborhood!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/welcome-to-the-neighborhood">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2135
+    category: achievements
+    slug: welcome-to-the-neighborhood
+    url: https://pointmongo.com/browse/achievements/welcome-to-the-neighborhood
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5241746Z'
+    needsRestat: false
+    missingFields: []

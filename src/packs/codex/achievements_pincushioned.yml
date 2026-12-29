@@ -1,0 +1,23 @@
+_id: wSmckWkBhmxwJtCg
+_key: '!journal!wSmckWkBhmxwJtCg'
+name: Pincushioned!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 4r9ZNrRB0t9n0tAc
+    _key: '!journal.pages!wSmckWkBhmxwJtCg.4r9ZNrRB0t9n0tAc'
+    name: Pincushioned!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum That-Was-Disgusting Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 48.</em></p><p>Reward: Platinum That-Was-Disgusting Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 48.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Pincushioned_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/pincushioned">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2200
+    category: achievements
+    slug: pincushioned
+    url: https://pointmongo.com/browse/achievements/pincushioned
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5982061Z'
+    needsRestat: false
+    missingFields: []

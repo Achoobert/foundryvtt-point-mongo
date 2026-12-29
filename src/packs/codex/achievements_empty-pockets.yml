@@ -1,0 +1,23 @@
+_id: rkOvDwr9D46O8wNc
+_key: '!journal!rkOvDwr9D46O8wNc'
+name: Empty pockets
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: XeE0BW2EypLVCLg0
+    _key: '!journal.pages!rkOvDwr9D46O8wNc.XeE0BW2EypLVCLg0'
+    name: Empty pockets
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Adventurer Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>Reward: Bronze Adventurer Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Empty_Pockets_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/empty-pockets">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2083
+    category: achievements
+    slug: empty-pockets
+    url: https://pointmongo.com/browse/achievements/empty-pockets
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4654512Z'
+    needsRestat: false
+    missingFields: []

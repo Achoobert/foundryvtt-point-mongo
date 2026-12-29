@@ -1,0 +1,23 @@
+_id: 6lbtm230BV83gZH6
+_key: '!journal!6lbtm230BV83gZH6'
+name: Smeat!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Z2ep7bHoJ00UYQgv
+    _key: '!journal.pages!6lbtm230BV83gZH6.Z2ep7bHoJ00UYQgv'
+    name: Smeat!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Spam Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 40.</em></p><p>Reward: Silver Spam Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 40.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Smeat_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/smeat">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2196
+    category: achievements
+    slug: smeat
+    url: https://pointmongo.com/browse/achievements/smeat
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.593636Z'
+    needsRestat: false
+    missingFields: []

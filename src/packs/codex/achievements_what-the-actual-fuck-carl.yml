@@ -1,0 +1,23 @@
+_id: i14mQPssRfXD9MQG
+_key: '!journal!i14mQPssRfXD9MQG'
+name: What the actual fuck, Carl?
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: i1vR1cqAPNJR9J4L
+    _key: '!journal.pages!i14mQPssRfXD9MQG.i1vR1cqAPNJR9J4L'
+    name: What the actual fuck, Carl?
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 97.</em></p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 97.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/what-the-actual-fuck-carl">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2235
+    category: achievements
+    slug: what-the-actual-fuck-carl
+    url: https://pointmongo.com/browse/achievements/what-the-actual-fuck-carl
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6388879Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: MOMzQ5DSBuaHT1RV
+_key: '!journal!MOMzQ5DSBuaHT1RV'
+name: One Quadrillion!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: j4fUEuM6RAsaVclK
+    _key: '!journal.pages!MOMzQ5DSBuaHT1RV.j4fUEuM6RAsaVclK'
+    name: One Quadrillion!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Fan Box. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 13.</em></p><p>Reward: Gold Fan Box</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 13.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/One_Quadrillion!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/one-quadrillion">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2123
+    category: achievements
+    slug: one-quadrillion
+    url: https://pointmongo.com/browse/achievements/one-quadrillion
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5114726Z'
+    needsRestat: false
+    missingFields: []

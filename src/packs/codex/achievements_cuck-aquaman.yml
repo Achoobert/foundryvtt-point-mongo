@@ -1,0 +1,23 @@
+_id: D3uEN3G1DGKhM6UV
+_key: '!journal!D3uEN3G1DGKhM6UV'
+name: Cuck Aquaman!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 3f7Sz7hGSLor6m6C
+    _key: '!journal.pages!D3uEN3G1DGKhM6UV.3f7Sz7hGSLor6m6C'
+    name: Cuck Aquaman!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum It’s Not My Fault You Fish-Headed Assholes Don’t Properly Program Your Quests Box. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 2.</em></p><p>Reward: Platinum It’s Not My Fault You Fish-Headed Assholes Don’t Properly Program Your Quests Box</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Cuck_Aquaman_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/cuck-aquaman">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2134
+    category: achievements
+    slug: cuck-aquaman
+    url: https://pointmongo.com/browse/achievements/cuck-aquaman
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5230624Z'
+    needsRestat: false
+    missingFields: []

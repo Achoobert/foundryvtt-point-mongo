@@ -1,0 +1,23 @@
+_id: 7zY8TFkJ2m2GT0HU
+_key: '!items!7zY8TFkJ2m2GT0HU'
+name: TV Survivalist
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Ranger class for decorated soldiers turned survival-show stars, who learned to eat bugs for the camera and now do it to stay alive.</em></p><p>You used to be a highly decorated soldier in some special unit; now you’re drinking your own piss and eating slimy insects – not to survive, but for the camera that’s following you and the viewers watching.</p><p>Fortunately, the very skills you’ve learnt through this are the ones you need to survive in the dungeon.</p><p><strong>Stat bonuses</strong></p><ul><li>+3 Constitution</li><li>+2 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Survival</li><li>+2 Tracking</li><li>+2 Performance</li><li>+2 Good First Impression</li><li>+1 to a Weapon Skill</li></ul><p><strong>Benefits</strong></p><ul><li>Manager Benefit <em>(major)</em></li><li>Camera Presence: advantage on performance skill checks <em>(major)</em></li><li>Survival can be raised to Rank 20 <em>(minor)</em></li></ul><hr><p><em>Source: Community submission — Bruetel. From <a href="https://pointmongo.com/browse/classes/tv-survivalist">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Ranger
+  prerequisites: ''
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 2061
+    category: classes
+    slug: tv-survivalist
+    url: https://pointmongo.com/browse/classes/tv-survivalist
+    source: Community submission — Bruetel
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.1985286Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: iDExgLQSTAcilInf
+_key: '!journal!iDExgLQSTAcilInf'
+name: I was in the pool!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: SQlkEIgvZSO7ekzC
+    _key: '!journal.pages!iDExgLQSTAcilInf.SQlkEIgvZSO7ekzC'
+    name: I was in the pool!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze I’m Wet Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Stage 4 of 4. The Necropolis of Anser.</em></p><p>Reward: Bronze I’m Wet Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Stage 4 of 4. The Necropolis of Anser.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/I_was_in_the_Pool!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/i-was-in-the-pool">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2154
+    category: achievements
+    slug: i-was-in-the-pool
+    url: https://pointmongo.com/browse/achievements/i-was-in-the-pool
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5454841Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: oOfHJwg21pfrd7Yo
+_key: '!journal!oOfHJwg21pfrd7Yo'
+name: You Can’t Fight City Hall!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ILJpi5OLVxRzZmze
+    _key: '!journal.pages!oOfHJwg21pfrd7Yo.ILJpi5OLVxRzZmze'
+    name: You Can’t Fight City Hall!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 10.</em></p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 10.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_Can''t_Fight_City_Hall!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-can-t-fight-city-hall">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2122
+    category: achievements
+    slug: you-can-t-fight-city-hall
+    url: https://pointmongo.com/browse/achievements/you-can-t-fight-city-hall
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.510414Z'
+    needsRestat: false
+    missingFields: []

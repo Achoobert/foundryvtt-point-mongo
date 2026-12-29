@@ -1,0 +1,19 @@
+_id: iN4JtxGDNbAVGILW
+_key: '!items!iN4JtxGDNbAVGILW'
+name: Enchanted Piercing of Advantageous Negotiation
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A small silver hoop that levels up your game with Dungeon Merchants, if saving a little dough is worth a hole in your tender bits.</em></p><p>This small silver hoop is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits: +5% Charisma, +2 Determine Value Skill, +2 Good First Impression Skill.  This magical body piercing has the potential to really level up your game with Dungeon Merchants.  So you''re willing to pierce your tender bits to save a little dough?  It''s your body, do what you want.  It may just be worth it, in the end...not likely...but hey, you do you.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Charisma</li><li>+2 Determine Value Skill</li><li>+2 Good First Impression Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-advantageous-negotiation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2072
+    category: magical-jewelry
+    slug: enchanted-piercing-of-advantageous-negotiation
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-advantageous-negotiation
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2891833Z'
+    needsRestat: false
+    missingFields: []

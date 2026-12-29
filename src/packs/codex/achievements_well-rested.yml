@@ -1,0 +1,23 @@
+_id: KLKUfoVag54DgiwO
+_key: '!journal!KLKUfoVag54DgiwO'
+name: Well-Rested!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ioemaY7PY6Y0uK6D
+    _key: '!journal.pages!KLKUfoVag54DgiwO.ioemaY7PY6Y0uK6D'
+    name: Well-Rested!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: The Good Rest bonus whenever you sleep in that bed: more base stats, experience and skill training. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 3.</em></p><p>Reward: The Good Rest bonus whenever you sleep in that bed: more base stats, experience and skill training</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 3.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Well-Rested!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/well-rested">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2136
+    category: achievements
+    slug: well-rested
+    url: https://pointmongo.com/browse/achievements/well-rested
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5253155Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: GVQecWGNaHnjs8Ay
+_key: '!journal!GVQecWGNaHnjs8Ay'
+name: Johnny Quest!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 8Zk3vmzVOsjr185J
+    _key: '!journal.pages!GVQecWGNaHnjs8Ay.8Zk3vmzVOsjr185J'
+    name: Johnny Quest!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: New quest locations sometimes appear on your map (on top of the Gold Quest Box for the quest). From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 13.</em></p><p>Reward: New quest locations sometimes appear on your map (on top of the Gold Quest Box for the quest)</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 13.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Johnny_Quest_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/johnny-quest">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2125
+    category: achievements
+    slug: johnny-quest
+    url: https://pointmongo.com/browse/achievements/johnny-quest
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.51357Z'
+    needsRestat: false
+    missingFields: []

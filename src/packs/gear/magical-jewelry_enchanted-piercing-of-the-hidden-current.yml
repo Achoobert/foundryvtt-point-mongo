@@ -1,0 +1,19 @@
+_id: 9fpOGb2wThiMJQLb
+_key: '!items!9fpOGb2wThiMJQLb'
+name: Enchanted Piercing of the Hidden Current
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A gold barbell with a lightning bolt on each end that hides you in the shadows, throws Thunderlash, and keeps you from frying yourself. Hi, Sparky.</em></p><p>This gold barbell piercing features a lightning bolt on either end.  It is also a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits:  Immunity to Electrical Damage, +4 Hide in Shadows Skill, Thunderlash Spell at Rank 3 with a 6 hour cooldown.  So you want to hide in the shadows and throw lightning at your foes.  Okay! Now you can.  The built in immunity to electrical attacks also means you shouldn''t be able to fry yourself in the process.  I simply can''t wait to see how that plays out.  I think I''ll call you Sparky.  Try that nickname on for size and let me know what you think...just kidding.  I don''t care what you think!  Sparky.  It suits you.  Or at least it entertains me in this moment, and that''s enough to make it stick.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+4 Hide in Shadows Skill</li><li>Immunity to Electric damage</li><li>Thunderlash Spell at Rank 3, no Mana cost, 6 hour cooldown</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-hidden-current">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2071
+    category: magical-jewelry
+    slug: enchanted-piercing-of-the-hidden-current
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-the-hidden-current
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2882102Z'
+    needsRestat: false
+    missingFields: []

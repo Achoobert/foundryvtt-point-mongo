@@ -1,0 +1,23 @@
+_id: iEPVWF83OLiSxtLv
+_key: '!journal!iEPVWF83OLiSxtLv'
+name: This little piggy made a boom boom!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: q2HPV8sH9cLlQyuD
+    _key: '!journal.pages!iEPVWF83OLiSxtLv.q2HPV8sH9cLlQyuD'
+    name: This little piggy made a boom boom!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Spicy Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 36.</em></p><p>Reward: Gold Spicy Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 36.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/This_Little_Piggy_Made_a_Boom_Boom!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/this-little-piggy-made-a-boom-boom">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2176
+    category: achievements
+    slug: this-little-piggy-made-a-boom-boom
+    url: https://pointmongo.com/browse/achievements/this-little-piggy-made-a-boom-boom
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5708283Z'
+    needsRestat: false
+    missingFields: []

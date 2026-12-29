@@ -1,0 +1,23 @@
+_id: JlP57xTsQfLpZpnX
+_key: '!journal!JlP57xTsQfLpZpnX'
+name: Lazarus!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: SaMeJ7Whm95d9BSG
+    _key: '!journal.pages!JlP57xTsQfLpZpnX.SaMeJ7Whm95d9BSG'
+    name: Lazarus!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Lucky Bastard Box. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 8.</em></p><p>Reward: Platinum Lucky Bastard Box</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 8.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Lazarus_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/lazarus">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2121
+    category: achievements
+    slug: lazarus
+    url: https://pointmongo.com/browse/achievements/lazarus
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5093643Z'
+    needsRestat: false
+    missingFields: []

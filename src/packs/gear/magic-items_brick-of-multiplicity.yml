@@ -1,0 +1,21 @@
+_id: YMW2OIe9vEXUgSKf
+_key: '!items!YMW2OIe9vEXUgSKf'
+name: Brick of multiplicity
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><strong>Missing:</strong> item type, effects</p><p><em>Drop this glowing brick and it builds itself into a wall up to 100 feet long in five seconds; pull it back out and the wall comes down.</em></p><p>As an action drop this glowing magical brick and watch it multiply into a solid brick wall up to 100ft long 20ft high and 10ft thick. Wall will build itself as you direct. Construction takes 5 seconds.</p><p>Simply pull out the glowing brick and the wall will collapse.</p><table><tbody><tr><th>Slot</th><td>N/A</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><hr><p><em>Source: Community submission — Kedler. From <a href="https://pointmongo.com/browse/magic-items/brick-of-multiplicity">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2078
+    category: magic-items
+    slug: brick-of-multiplicity
+    url: https://pointmongo.com/browse/magic-items/brick-of-multiplicity
+    source: Community submission — Kedler
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3547445Z'
+    needsRestat: false
+    missingFields:
+      - item type
+      - effects

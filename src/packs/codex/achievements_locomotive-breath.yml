@@ -1,0 +1,23 @@
+_id: mu3Xbx81ZuUdyRbs
+_key: '!journal!mu3Xbx81ZuUdyRbs'
+name: Locomotive Breath!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: FeTIcFeGnvTtofdF
+    _key: '!journal.pages!mu3Xbx81ZuUdyRbs.FeTIcFeGnvTtofdF'
+    name: Locomotive Breath!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Engineering Box. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 11.</em></p><p>Reward: Gold Engineering Box</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 11.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Locomotive_Breath_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/locomotive-breath">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2138
+    category: achievements
+    slug: locomotive-breath
+    url: https://pointmongo.com/browse/achievements/locomotive-breath
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5274059Z'
+    needsRestat: false
+    missingFields: []

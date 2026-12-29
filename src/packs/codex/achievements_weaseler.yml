@@ -1,0 +1,23 @@
+_id: QmHKhBXlgA34LeBD
+_key: '!journal!QmHKhBXlgA34LeBD'
+name: Weaseler!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: oaRxQtuKWWCqItt4
+    _key: '!journal.pages!QmHKhBXlgA34LeBD.oaRxQtuKWWCqItt4'
+    name: Weaseler!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Temporary classes and buffs while wearing an enemy''s corpse. From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 25.</em></p><p>Reward: Temporary classes and buffs while wearing an enemy''s corpse</p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/weaseler">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2230
+    category: achievements
+    slug: weaseler
+    url: https://pointmongo.com/browse/achievements/weaseler
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6328828Z'
+    needsRestat: false
+    missingFields: []

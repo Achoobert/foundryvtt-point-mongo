@@ -1,0 +1,24 @@
+_id: FU2RMxENu5GydtPo
+_key: '!items!FU2RMxENu5GydtPo'
+name: Magical Idol
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage/Bard class powered by friendship, dramatic poses and a very long transformation sequence, casting from Charisma instead of study.</em></p><p>Through the power of friendship, dramatic poses and a completely disproportionately long transformation sequence, you turn emotional instability into high-energy projectiles. Your magic doesn’t come from years of study. It comes from believing strongly enough that love, friendship and glittering explosions can solve any problem.</p><table><tbody><tr><th>Prerequisites</th><td>3 Popularity</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 Charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Magic Missile</li><li>+2 Heal Other</li><li>+1 Shield</li><li>+2 Performance</li></ul><p><strong>Benefits</strong></p><ul><li>Heart-Powered Magic: All spells use Charisma instead of Intelligence for spell skill checks and as the stat modifier for spell damage. <em>(epic)</em></li><li>Magical Girl Transformation: Once per dungeon day. Transformation takes 1 action in combat, and only a few seconds outside of combat. Duration: 15 minutes During the transformation, you gain the following  bonuses: +1 to spell skill checks, Attack spells deal +floor number damage, Maximum mana and current mana each gain + CHA modifier mana for the duration of the transformation <em>(extreme)</em></li><li>Shining Star: While in your Magical Girl form, you gain +1   Popularity whenever you achieve an Amazing Success  or a Critical Hit on a Spell Skill Check. This benefit can be triggered a maximum of twice per transformation. <em>(moderate)</em></li></ul><hr><p><em>Source: Community submission — Bruetel. From <a href="https://pointmongo.com/browse/classes/magical-idol">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - Bard
+  prerequisites: 3 Popularity
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2059
+    category: classes
+    slug: magical-idol
+    url: https://pointmongo.com/browse/classes/magical-idol
+    source: Community submission — Bruetel
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.1359249Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: ucfrs4gPgYJqmQKx
+_key: '!journal!ucfrs4gPgYJqmQKx'
+name: Yellow-Bellied Chickenshit!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: q83gDbvyhbhAv1ke
+    _key: '!journal.pages!ucfrs4gPgYJqmQKx.q83gDbvyhbhAv1ke'
+    name: Yellow-Bellied Chickenshit!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 13.</em></p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 13.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Yellow-Bellied_Chickenshit!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/yellow-bellied-chickenshit">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2124
+    category: achievements
+    slug: yellow-bellied-chickenshit
+    url: https://pointmongo.com/browse/achievements/yellow-bellied-chickenshit
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5125229Z'
+    needsRestat: false
+    missingFields: []

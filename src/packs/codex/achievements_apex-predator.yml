@@ -1,0 +1,23 @@
+_id: TI6XF2xprWjcx5DM
+_key: '!journal!TI6XF2xprWjcx5DM'
+name: Apex Predator
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: wprw9AjygfGt8M1J
+    _key: '!journal.pages!TI6XF2xprWjcx5DM.wprw9AjygfGt8M1J'
+    name: Apex Predator
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Apex_Predator_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/apex-predator">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2183
+    category: achievements
+    slug: apex-predator
+    url: https://pointmongo.com/browse/achievements/apex-predator
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.579035Z'
+    needsRestat: false
+    missingFields: []

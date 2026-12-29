@@ -1,0 +1,23 @@
+_id: SX0hKQAFokgXHrc8
+_key: '!journal!SX0hKQAFokgXHrc8'
+name: Brotein!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: qPO8pXObycBBV5Zi
+    _key: '!journal.pages!SX0hKQAFokgXHrc8.qPO8pXObycBBV5Zi'
+    name: Brotein!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 25.</em></p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/brotein">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2232
+    category: achievements
+    slug: brotein
+    url: https://pointmongo.com/browse/achievements/brotein
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6352131Z'
+    needsRestat: false
+    missingFields: []

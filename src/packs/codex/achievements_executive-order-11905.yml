@@ -1,0 +1,23 @@
+_id: IrLhSBlBQ5gTQCSc
+_key: '!journal!IrLhSBlBQ5gTQCSc'
+name: Executive Order 11905!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: pjF6P7fIsUhm89Jy
+    _key: '!journal.pages!IrLhSBlBQ5gTQCSc.pjF6P7fIsUhm89Jy'
+    name: Executive Order 11905!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 81.</em></p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 81.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Executive_Order_11905_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/executive-order-11905">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2225
+    category: achievements
+    slug: executive-order-11905
+    url: https://pointmongo.com/browse/achievements/executive-order-11905
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6271746Z'
+    needsRestat: false
+    missingFields: []

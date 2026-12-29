@@ -1,0 +1,23 @@
+_id: a6QbdBeDannmt15n
+_key: '!journal!a6QbdBeDannmt15n'
+name: Fight the Power! (x7)
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Ioru3KjkCqe7qjei
+    _key: '!journal.pages!a6QbdBeDannmt15n.Ioru3KjkCqe7qjei'
+    name: Fight the Power! (x7)
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Summary Judgement Box (x7). From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 28.</em></p><p>Reward: Silver Summary Judgement Box (x7)</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Fight_the_Power_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/fight-the-power-x7">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2157
+    category: achievements
+    slug: fight-the-power-x7
+    url: https://pointmongo.com/browse/achievements/fight-the-power-x7
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5490055Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: MsqSIACxOhMHQBBp
+_key: '!journal!MsqSIACxOhMHQBBp'
+name: Mass Layoffs!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: y7cQGIWRgDtl99xI
+    _key: '!journal.pages!MsqSIACxOhMHQBBp.y7cQGIWRgDtl99xI'
+    name: Mass Layoffs!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 48.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 48.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Mass_Layoffs_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/mass-layoffs">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2202
+    category: achievements
+    slug: mass-layoffs
+    url: https://pointmongo.com/browse/achievements/mass-layoffs
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6005541Z'
+    needsRestat: false
+    missingFields: []

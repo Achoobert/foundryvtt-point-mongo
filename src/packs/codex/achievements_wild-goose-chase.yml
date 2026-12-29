@@ -1,0 +1,23 @@
+_id: VdcWE8OmT8Q0cDrl
+_key: '!journal!VdcWE8OmT8Q0cDrl'
+name: Wild Goose Chase!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: iVbjirtpUHqoWxaS
+    _key: '!journal.pages!VdcWE8OmT8Q0cDrl.iVbjirtpUHqoWxaS'
+    name: Wild Goose Chase!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 16.</em></p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 16.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Wild_Goose_Chase!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/wild-goose-chase">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2152
+    category: achievements
+    slug: wild-goose-chase
+    url: https://pointmongo.com/browse/achievements/wild-goose-chase
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5431681Z'
+    needsRestat: false
+    missingFields: []

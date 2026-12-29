@@ -1,0 +1,23 @@
+_id: TSaO9tVBb26JK9B4
+_key: '!journal!TSaO9tVBb26JK9B4'
+name: You read a book!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 2uQwFpfhRny2hbl6
+    _key: '!journal.pages!TSaO9tVBb26JK9B4.2uQwFpfhRny2hbl6'
+    name: You read a book!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), the closing pages.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), the closing pages.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-read-a-book">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2118
+    category: achievements
+    slug: you-read-a-book
+    url: https://pointmongo.com/browse/achievements/you-read-a-book
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5053759Z'
+    needsRestat: false
+    missingFields: []

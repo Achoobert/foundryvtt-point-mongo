@@ -1,0 +1,23 @@
+_id: KPHM3LOa5I3SB27V
+_key: '!journal!KPHM3LOa5I3SB27V'
+name: You’ve inflicted damage on a mob
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: EWF5WU5trdjwNrSJ
+    _key: '!journal.pages!KPHM3LOa5I3SB27V.EWF5WU5trdjwNrSJ'
+    name: You’ve inflicted damage on a mob
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Inflicted_Damage_on_a_Mob_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-inflicted-damage-on-a-mob">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2089
+    category: achievements
+    slug: you-ve-inflicted-damage-on-a-mob
+    url: https://pointmongo.com/browse/achievements/you-ve-inflicted-damage-on-a-mob
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4720288Z'
+    needsRestat: false
+    missingFields: []

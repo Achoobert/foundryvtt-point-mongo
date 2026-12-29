@@ -1,0 +1,23 @@
+_id: faBRVVIOLwaH4CIu
+_key: '!journal!faBRVVIOLwaH4CIu'
+name: Extinction Event
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ElqkjwtRYvsHg1pC
+    _key: '!journal.pages!faBRVVIOLwaH4CIu.ElqkjwtRYvsHg1pC'
+    name: Extinction Event
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Asshole’s Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 2.</em></p><p>Reward: Platinum Asshole’s Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Extinction_Event_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/extinction-event">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2148
+    category: achievements
+    slug: extinction-event
+    url: https://pointmongo.com/browse/achievements/extinction-event
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5385171Z'
+    needsRestat: false
+    missingFields: []

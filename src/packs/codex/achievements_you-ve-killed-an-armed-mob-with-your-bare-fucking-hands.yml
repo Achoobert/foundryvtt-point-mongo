@@ -1,0 +1,23 @@
+_id: ZawHhsnmW6K8ilyW
+_key: '!journal!ZawHhsnmW6K8ilyW'
+name: You’ve killed an armed mob with your bare fucking hands!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 0ZubrknTNqTRxrU9
+    _key: '!journal.pages!ZawHhsnmW6K8ilyW.0ZubrknTNqTRxrU9'
+    name: You’ve killed an armed mob with your bare fucking hands!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Weapon Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>Reward: Bronze Weapon Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Killed_an_Armed_Mob_with_Your_Bare_Fucking_Hands!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-killed-an-armed-mob-with-your-bare-fucking-hands">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2091
+    category: achievements
+    slug: you-ve-killed-an-armed-mob-with-your-bare-fucking-hands
+    url: https://pointmongo.com/browse/achievements/you-ve-killed-an-armed-mob-with-your-bare-fucking-hands
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4741872Z'
+    needsRestat: false
+    missingFields: []

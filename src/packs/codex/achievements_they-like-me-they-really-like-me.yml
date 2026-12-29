@@ -1,0 +1,23 @@
+_id: HETaOZUvUL4kJS93
+_key: '!journal!HETaOZUvUL4kJS93'
+name: They like me! They really like me!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: igCwFHt4uwgUvwva
+    _key: '!journal.pages!HETaOZUvUL4kJS93.igCwFHt4uwgUvwva'
+    name: They like me! They really like me!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Fan Box. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 2.</em></p><p>Reward: Platinum Fan Box</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/They_like_me!_They_really_like_me!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/they-like-me-they-really-like-me">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2132
+    category: achievements
+    slug: they-like-me-they-really-like-me
+    url: https://pointmongo.com/browse/achievements/they-like-me-they-really-like-me
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5209771Z'
+    needsRestat: false
+    missingFields: []

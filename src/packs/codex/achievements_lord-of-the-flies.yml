@@ -1,0 +1,23 @@
+_id: KOZA4SkjywfXUobp
+_key: '!journal!KOZA4SkjywfXUobp'
+name: Lord of the Flies!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Ob7RgPGGrSgmcb5h
+    _key: '!journal.pages!KOZA4SkjywfXUobp.Ob7RgPGGrSgmcb5h'
+    name: Lord of the Flies!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold I Have the Conch Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Gold I Have the Conch Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Lord_of_the_Flies_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/lord-of-the-flies">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2207
+    category: achievements
+    slug: lord-of-the-flies
+    url: https://pointmongo.com/browse/achievements/lord-of-the-flies
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6063241Z'
+    needsRestat: false
+    missingFields: []

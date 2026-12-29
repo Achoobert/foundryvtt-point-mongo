@@ -1,0 +1,23 @@
+_id: IgI6p5ZEzGYcKFi6
+_key: '!journal!IgI6p5ZEzGYcKFi6'
+name: Who Let the Gods Out?
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: OW8eCSlTkGQOZozM
+    _key: '!journal.pages!IgI6p5ZEzGYcKFi6.OW8eCSlTkGQOZozM'
+    name: Who Let the Gods Out?
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 27.</em></p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 27.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Who_Let_the_Gods_Out%3F_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/who-let-the-gods-out">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2155
+    category: achievements
+    slug: who-let-the-gods-out
+    url: https://pointmongo.com/browse/achievements/who-let-the-gods-out
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5466724Z'
+    needsRestat: false
+    missingFields: []

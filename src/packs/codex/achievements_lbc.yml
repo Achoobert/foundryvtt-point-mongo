@@ -1,0 +1,23 @@
+_id: wu0QJyoEx5wD4CXG
+_key: '!journal!wu0QJyoEx5wD4CXG'
+name: LBC!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 3d1dKO4j6nytB0tq
+    _key: '!journal.pages!wu0QJyoEx5wD4CXG.3d1dKO4j6nytB0tq'
+    name: LBC!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Talk of the Town Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 48.</em></p><p>Reward: Gold Talk of the Town Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 48.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/LBC_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/lbc">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2199
+    category: achievements
+    slug: lbc
+    url: https://pointmongo.com/browse/achievements/lbc
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5970609Z'
+    needsRestat: false
+    missingFields: []

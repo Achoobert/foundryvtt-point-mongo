@@ -1,0 +1,43 @@
+_id: 9qQqvUrXs308nVzw
+_key: '!items!9qQqvUrXs308nVzw'
+name: BUUUUUUUURRRRN
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Roast a target so hard it hurts: a Charisma-versus-Intelligence insult that deals psychic damage and leaves them unable to look at anyone but you.</em></p><p>BUUUUUUUUUUURRRRRRRRRNNNNNNN, the classic saying one says when someone gets so irrevocably roasted that there is nothing they can do but cry themselves to sleep later. When you cast this spell, you will insult the target and you will have to make an opposed check against their Intelligence using your Charisma. If you succeed, the target will take 2d6 psychic damage and become Taunted, meaning they will only target you. If you fail, they will take 1d6 psychic damage but will not react.</p><table><tbody><tr><th>Base damage</th><td>2d6</td></tr><tr><th>AI favor</th><td>1</td></tr><tr><th>Limitations</th><td>Does not work on enemies that can''t hear.</td></tr></tbody></table><hr><p><em>Source: Community submission — SpiritLotus. From <a href="https://pointmongo.com/browse/spells/buuuuuuuurrrrn">Point Mongo</a>.</em></p>'
+  governingStat: cha
+  manaCost: 10
+  range: Hearing
+  duration: Instant
+  cooldown: ''
+  isPassive: false
+  castingKeywords:
+    - attack
+  favoredClasses:
+    - Bard
+  baseDamage:
+    dice: 2d6
+    stat: ''
+    damageType: psychic
+  upgrades:
+    - id: HtKXrb2aFwibwLkd
+      rankThreshold: 5
+      description: <p>This spell will now deal 3d6 on a success and will also inflict the Burned Debuff</p>
+    - id: RuqXTDGaNlMoObDz
+      rankThreshold: 10
+      description: <p>This spell can now also inflict the Berserker debuff</p>
+    - id: 5ECtV1A4saG9AVVK
+      rankThreshold: 15
+      description: <p>This spell can now inflict The Taint, if chosen this makes it cost 30 mana</p>
+flags:
+  point-mongo:
+    id: 2074
+    category: spells
+    slug: buuuuuuuurrrrn
+    url: https://pointmongo.com/browse/spells/buuuuuuuurrrrn
+    source: Community submission — SpiritLotus
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3137777Z'
+    needsRestat: false
+    missingFields: []

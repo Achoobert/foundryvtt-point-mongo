@@ -1,0 +1,23 @@
+_id: xjEe38bPHDQQTbEC
+_key: '!journal!xjEe38bPHDQQTbEC'
+name: Menagerie!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Yq12qwdceceqQSAb
+    _key: '!journal.pages!xjEe38bPHDQQTbEC.Yq12qwdceceqQSAb'
+    name: Menagerie!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A key that opens one cage in the pet room. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 46.</em></p><p>Reward: A key that opens one cage in the pet room</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 46.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Menagerie_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/menagerie">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2116
+    category: achievements
+    slug: menagerie
+    url: https://pointmongo.com/browse/achievements/menagerie
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5032807Z'
+    needsRestat: false
+    missingFields: []

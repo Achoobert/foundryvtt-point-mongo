@@ -1,0 +1,23 @@
+_id: 0Sv3Pnbs73JkWvzZ
+_key: '!journal!0Sv3Pnbs73JkWvzZ'
+name: Hail Mary!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: PGIWOtpX62IoK287
+    _key: '!journal.pages!0Sv3Pnbs73JkWvzZ.PGIWOtpX62IoK287'
+    name: Hail Mary!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Sniper''s Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 2.</em></p><p>Reward: Gold Sniper''s Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Hail_Mary_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/hail-mary">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2147
+    category: achievements
+    slug: hail-mary
+    url: https://pointmongo.com/browse/achievements/hail-mary
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5371823Z'
+    needsRestat: false
+    missingFields: []

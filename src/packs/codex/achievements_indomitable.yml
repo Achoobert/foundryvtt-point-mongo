@@ -1,0 +1,23 @@
+_id: NZHtw4snu1EPHNJE
+_key: '!journal!NZHtw4snu1EPHNJE'
+name: Indomitable
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ieKdwlDvk1pdc2lb
+    _key: '!journal.pages!NZHtw4snu1EPHNJE.ieKdwlDvk1pdc2lb'
+    name: Indomitable
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Legendary Deity’s Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 2.</em></p><p>Reward: Legendary Deity’s Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Indomitable_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/indomitable">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2145
+    category: achievements
+    slug: indomitable
+    url: https://pointmongo.com/browse/achievements/indomitable
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5350587Z'
+    needsRestat: false
+    missingFields: []

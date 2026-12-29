@@ -1,0 +1,23 @@
+_id: G9DZhyojcRSeNGN4
+_key: '!journal!G9DZhyojcRSeNGN4'
+name: Early Adopter
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: HcT2FzD2CxIeKJj4
+    _key: '!journal.pages!G9DZhyojcRSeNGN4.HcT2FzD2CxIeKJj4'
+    name: Early Adopter
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Adventurer Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>Reward: Silver Adventurer Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Early_Adopter_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/early-adopter">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2082
+    category: achievements
+    slug: early-adopter
+    url: https://pointmongo.com/browse/achievements/early-adopter
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4637832Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: t8kxJnB2lEobF5qF
+_key: '!journal!t8kxJnB2lEobF5qF'
+name: Loner
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 687hWX18kv41NkWX
+    _key: '!journal.pages!t8kxJnB2lEobF5qF.687hWX18kv41NkWX'
+    name: Loner
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Loner_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/loner">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2086
+    category: achievements
+    slug: loner
+    url: https://pointmongo.com/browse/achievements/loner
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4688097Z'
+    needsRestat: false
+    missingFields: []

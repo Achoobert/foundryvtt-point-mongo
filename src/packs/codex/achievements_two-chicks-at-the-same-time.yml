@@ -1,0 +1,23 @@
+_id: PynH2nhtzOO8HSh6
+_key: '!journal!PynH2nhtzOO8HSh6'
+name: Two Chicks at the Same Time
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Z8e9UruL2hgZ23yS
+    _key: '!journal.pages!PynH2nhtzOO8HSh6.Z8e9UruL2hgZ23yS'
+    name: Two Chicks at the Same Time
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Brawler Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 25.</em></p><p>Reward: Gold Brawler Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Two_Chicks_at_the_Same_Time_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/two-chicks-at-the-same-time">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2103
+    category: achievements
+    slug: two-chicks-at-the-same-time
+    url: https://pointmongo.com/browse/achievements/two-chicks-at-the-same-time
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.487658Z'
+    needsRestat: false
+    missingFields: []

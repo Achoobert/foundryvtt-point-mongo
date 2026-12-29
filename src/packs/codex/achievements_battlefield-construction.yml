@@ -1,0 +1,23 @@
+_id: pqK4r8xO5GrnPaR6
+_key: '!journal!pqK4r8xO5GrnPaR6'
+name: Battlefield Construction!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: TbM7UL0VsdgheDr5
+    _key: '!journal.pages!pqK4r8xO5GrnPaR6.TbM7UL0VsdgheDr5'
+    name: Battlefield Construction!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Mechanic’s Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 30.</em></p><p>Reward: Silver Mechanic’s Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 30.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Battlefield_Construction_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/battlefield-construction">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2106
+    category: achievements
+    slug: battlefield-construction
+    url: https://pointmongo.com/browse/achievements/battlefield-construction
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4909492Z'
+    needsRestat: false
+    missingFields: []

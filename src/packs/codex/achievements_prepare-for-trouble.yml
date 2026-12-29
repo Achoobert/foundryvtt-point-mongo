@@ -1,0 +1,23 @@
+_id: BEXAb6qCMWQ2tXaK
+_key: '!journal!BEXAb6qCMWQ2tXaK'
+name: Prepare for Trouble!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: wIsvuchP4kqgHsNC
+    _key: '!journal.pages!BEXAb6qCMWQ2tXaK.wIsvuchP4kqgHsNC'
+    name: Prepare for Trouble!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: If you survive: a turkey deep-fryer and some archived recipe posts. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 41.</em></p><p>Reward: If you survive: a turkey deep-fryer and some archived recipe posts</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 41.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Prepare_for_Trouble!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/prepare-for-trouble">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2198
+    category: achievements
+    slug: prepare-for-trouble
+    url: https://pointmongo.com/browse/achievements/prepare-for-trouble
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5959143Z'
+    needsRestat: false
+    missingFields: []

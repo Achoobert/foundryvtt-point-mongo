@@ -1,0 +1,23 @@
+_id: H3FhFwK1mgIwrQyv
+_key: '!journal!H3FhFwK1mgIwrQyv'
+name: Man of God!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 32oe1YDFKObv7IjJ
+    _key: '!journal.pages!H3FhFwK1mgIwrQyv.32oe1YDFKObv7IjJ'
+    name: Man of God!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 32.</em></p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 32.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Man_of_God_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/man-of-god">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2161
+    category: achievements
+    slug: man-of-god
+    url: https://pointmongo.com/browse/achievements/man-of-god
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5535656Z'
+    needsRestat: false
+    missingFields: []

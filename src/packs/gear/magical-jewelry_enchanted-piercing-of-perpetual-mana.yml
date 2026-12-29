@@ -1,0 +1,19 @@
+_id: OolkRfmlgANxkVmq
+_key: '!items!OolkRfmlgANxkVmq'
+name: Enchanted Piercing of Perpetual Mana
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A silver barbell built for casters: more mana up front, mana trickling back every ten minutes, and a full refill once per floor.</em></p><p>This silver barbell piercing is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits: +5% Intelligence, Replenish Buff (Regain Mana equal to your INT every 10 minutes, Restore (Restore Full Mana / once per floor).  This enchanted piercing is the perfect piece of equipment to augment a Caster build.  With the Intelligence boost granting extra mana up front, and the Replenish buff regenerating mana at an accelerated speed, coupled with a Restore providing once per floor full mana refill, this body jewellery will allow a clever Crawler to really focus on their magical talents.  Go for broke, leave it all on the table.  Go big, or go home.  Well, okay, you can''t go home...so get creative.  Come on, it''ll be fun for the viewers at home.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Once per floor: Restore (full Mana)</li><li>Replenish Buff</li><li>+5% Intelligence</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-perpetual-mana">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2070
+    category: magical-jewelry
+    slug: enchanted-piercing-of-perpetual-mana
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-perpetual-mana
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2872448Z'
+    needsRestat: false
+    missingFields: []

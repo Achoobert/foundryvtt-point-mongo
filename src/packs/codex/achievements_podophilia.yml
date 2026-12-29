@@ -1,0 +1,23 @@
+_id: ofEmD9BXrkx2Qi2V
+_key: '!journal!ofEmD9BXrkx2Qi2V'
+name: Podophilia!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 2zVlcOBWGNQMwLKD
+    _key: '!journal.pages!ofEmD9BXrkx2Qi2V.2zVlcOBWGNQMwLKD'
+    name: Podophilia!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Shoe Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>Reward: Gold Shoe Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Podophilia!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/podophilia">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2094
+    category: achievements
+    slug: podophilia
+    url: https://pointmongo.com/browse/achievements/podophilia
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.477698Z'
+    needsRestat: false
+    missingFields: []

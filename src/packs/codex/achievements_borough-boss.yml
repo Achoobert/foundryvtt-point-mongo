@@ -1,0 +1,23 @@
+_id: 74ZBwWlcFTL949Nn
+_key: '!journal!74ZBwWlcFTL949Nn'
+name: Borough Boss!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: aNR7pNVsjgjDRw1m
+    _key: '!journal.pages!74ZBwWlcFTL949Nn.aNR7pNVsjgjDRw1m'
+    name: Borough Boss!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 30.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 30.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Borough_Boss!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/borough-boss">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2104
+    category: achievements
+    slug: borough-boss
+    url: https://pointmongo.com/browse/achievements/borough-boss
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4887285Z'
+    needsRestat: false
+    missingFields: []

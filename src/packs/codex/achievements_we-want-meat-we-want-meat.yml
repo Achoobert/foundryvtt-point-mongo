@@ -1,0 +1,23 @@
+_id: F9X63yxOKEsDtFs9
+_key: '!journal!F9X63yxOKEsDtFs9'
+name: “We Want Meat! We Want Meat!”
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 8GSAXkVaFnoST7Xq
+    _key: '!journal.pages!F9X63yxOKEsDtFs9.8GSAXkVaFnoST7Xq'
+    name: “We Want Meat! We Want Meat!”
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: 10 gold pieces to use as tips. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 23.</em></p><p>Reward: 10 gold pieces to use as tips</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 23.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/We_Want_Meat!_We_Want_Meat!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/we-want-meat-we-want-meat">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2193
+    category: achievements
+    slug: we-want-meat-we-want-meat
+    url: https://pointmongo.com/browse/achievements/we-want-meat-we-want-meat
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5902171Z'
+    needsRestat: false
+    missingFields: []

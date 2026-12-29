@@ -1,0 +1,23 @@
+_id: kj5q32RbXfPe9Pzt
+_key: '!journal!kj5q32RbXfPe9Pzt'
+name: Come to Daddy
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ZuwUBbQWizxb9PZK
+    _key: '!journal.pages!kj5q32RbXfPe9Pzt.ZuwUBbQWizxb9PZK'
+    name: Come to Daddy
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Daddy’s Little Secret Box. From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 10.</em></p><p>Reward: Bronze Daddy’s Little Secret Box</p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 10.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Come_to_Daddy_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/come-to-daddy">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2229
+    category: achievements
+    slug: come-to-daddy
+    url: https://pointmongo.com/browse/achievements/come-to-daddy
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.631737Z'
+    needsRestat: false
+    missingFields: []

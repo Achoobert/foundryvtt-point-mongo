@@ -1,0 +1,23 @@
+_id: 4mRUmhy43Py8Sraj
+_key: '!journal!4mRUmhy43Py8Sraj'
+name: Bitchmeat!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 1LMxLIl0oKYBZy6y
+    _key: '!journal.pages!4mRUmhy43Py8Sraj.1LMxLIl0oKYBZy6y'
+    name: Bitchmeat!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 21.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 21.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Bitchmeat!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/bitchmeat">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2102
+    category: achievements
+    slug: bitchmeat
+    url: https://pointmongo.com/browse/achievements/bitchmeat
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4865909Z'
+    needsRestat: false
+    missingFields: []

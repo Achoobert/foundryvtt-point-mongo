@@ -1,0 +1,23 @@
+_id: tsaHm9EqV4OrhSfR
+_key: '!journal!tsaHm9EqV4OrhSfR'
+name: Wastrel
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: tGBjx1riDi7AKFud
+    _key: '!journal.pages!tsaHm9EqV4OrhSfR.tGBjx1riDi7AKFud'
+    name: Wastrel
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 10.</em></p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 10.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Wastrel_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/wastrel">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2228
+    category: achievements
+    slug: wastrel
+    url: https://pointmongo.com/browse/achievements/wastrel
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6305914Z'
+    needsRestat: false
+    missingFields: []

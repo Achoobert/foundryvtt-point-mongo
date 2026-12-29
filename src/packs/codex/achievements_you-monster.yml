@@ -1,0 +1,23 @@
+_id: Sfh5rJu1f4iLVkgZ
+_key: '!journal!Sfh5rJu1f4iLVkgZ'
+name: You Monster!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: M0ValyJiNC2gy8oI
+    _key: '!journal.pages!Sfh5rJu1f4iLVkgZ.M0ValyJiNC2gy8oI'
+    name: You Monster!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 19.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 19.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_Monster!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-monster">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2100
+    category: achievements
+    slug: you-monster
+    url: https://pointmongo.com/browse/achievements/you-monster
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4845115Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: VDuhlhM27cReBuha
+_key: '!journal!VDuhlhM27cReBuha'
+name: Sex Pervert!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: UBHsEyfIHuB8H9KZ
+    _key: '!journal.pages!VDuhlhM27cReBuha.UBHsEyfIHuB8H9KZ'
+    name: Sex Pervert!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 55.</em></p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 55.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Sex_Pervert_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/sex-pervert">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2179
+    category: achievements
+    slug: sex-pervert
+    url: https://pointmongo.com/browse/achievements/sex-pervert
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5743547Z'
+    needsRestat: false
+    missingFields: []

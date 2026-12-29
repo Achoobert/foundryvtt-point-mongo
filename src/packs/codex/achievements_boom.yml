@@ -1,0 +1,23 @@
+_id: afiQFdcXM6J4FoRq
+_key: '!journal!afiQFdcXM6J4FoRq'
+name: Boom!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: R6t9QFbv6orEGIYy
+    _key: '!journal.pages!afiQFdcXM6J4FoRq.R6t9QFbv6orEGIYy'
+    name: Boom!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Goblin Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>Reward: Silver Goblin Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Boom!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/boom">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2095
+    category: achievements
+    slug: boom
+    url: https://pointmongo.com/browse/achievements/boom
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4789178Z'
+    needsRestat: false
+    missingFields: []

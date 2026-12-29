@@ -1,0 +1,23 @@
+_id: tomQDAFiEgsQSQCt
+_key: '!journal!tomQDAFiEgsQSQCt'
+name: Celestial Thorn Room
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: iDu2ricNx1H4YbJt
+    _key: '!journal.pages!tomQDAFiEgsQSQCt.iDu2ricNx1H4YbJt'
+    name: Celestial Thorn Room
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 15.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 15.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_have_discovered_a_Celestial_Thorn_Room!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/celestial-thorn-room">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2191
+    category: achievements
+    slug: celestial-thorn-room
+    url: https://pointmongo.com/browse/achievements/celestial-thorn-room
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5878954Z'
+    needsRestat: false
+    missingFields: []

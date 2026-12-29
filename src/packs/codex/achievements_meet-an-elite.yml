@@ -1,0 +1,23 @@
+_id: 83lRjpD3zbBGJjGS
+_key: '!journal!83lRjpD3zbBGJjGS'
+name: Meet an Elite
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: UVasqYm8iKBSCjvq
+    _key: '!journal.pages!83lRjpD3zbBGJjGS.UVasqYm8iKBSCjvq'
+    name: Meet an Elite
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Elites show on your map. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 6.</em></p><p>Reward: Elites show on your map</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 6.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Meet_an_Elite_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/meet-an-elite">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2120
+    category: achievements
+    slug: meet-an-elite
+    url: https://pointmongo.com/browse/achievements/meet-an-elite
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5081247Z'
+    needsRestat: false
+    missingFields: []

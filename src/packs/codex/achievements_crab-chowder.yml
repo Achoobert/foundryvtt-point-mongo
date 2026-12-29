@@ -1,0 +1,23 @@
+_id: HVNs1Y7v3sw87IXn
+_key: '!journal!HVNs1Y7v3sw87IXn'
+name: Crab Chowder!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: u2OyCXBM45ICHzn4
+    _key: '!journal.pages!HVNs1Y7v3sw87IXn.u2OyCXBM45ICHzn4'
+    name: Crab Chowder!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Food from your food boxes can be served chowder style. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Food from your food boxes can be served chowder style</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Crab_Chowder_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/crab-chowder">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2214
+    category: achievements
+    slug: crab-chowder
+    url: https://pointmongo.com/browse/achievements/crab-chowder
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6145325Z'
+    needsRestat: false
+    missingFields: []

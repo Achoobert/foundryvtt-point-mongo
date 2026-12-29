@@ -1,0 +1,23 @@
+_id: 339sqdlJvUsj3M4e
+_key: '!journal!339sqdlJvUsj3M4e'
+name: Bandit!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 1ni9qFlQriH9prZv
+    _key: '!journal.pages!339sqdlJvUsj3M4e.1ni9qFlQriH9prZv'
+    name: Bandit!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Your quest box is upgraded twice, to a Celestial Quest Box. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Epilogue.</em></p><p>Reward: Your quest box is upgraded twice, to a Celestial Quest Box</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Epilogue.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Bandit_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/bandit">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2130
+    category: achievements
+    slug: bandit
+    url: https://pointmongo.com/browse/achievements/bandit
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5187776Z'
+    needsRestat: false
+    missingFields: []

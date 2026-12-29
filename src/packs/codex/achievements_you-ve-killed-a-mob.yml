@@ -1,0 +1,23 @@
+_id: TCvuJc9fTq5FXmet
+_key: '!journal!TCvuJc9fTq5FXmet'
+name: You’ve killed a mob!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: hBonRYoDDtQ2C97w
+    _key: '!journal.pages!TCvuJc9fTq5FXmet.hBonRYoDDtQ2C97w'
+    name: You’ve killed a mob!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: You can now gain experience. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 5.</em></p><p>Reward: You can now gain experience</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 5.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Killed_a_Mob!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-killed-a-mob">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2090
+    category: achievements
+    slug: you-ve-killed-a-mob
+    url: https://pointmongo.com/browse/achievements/you-ve-killed-a-mob
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4731191Z'
+    needsRestat: false
+    missingFields: []

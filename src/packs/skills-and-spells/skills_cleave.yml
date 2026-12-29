@@ -1,0 +1,42 @@
+_id: KK0ulYithcin3jVj
+_key: '!items!KK0ulYithcin3jVj'
+name: Cleave
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><strong>Missing:</strong> base damage</p><p><em>Swing a two-handed weapon through one enemy and into the next, splitting the damage on a great success. Strength-based.</em></p><p>When attacking with a two-handed weapon, you may declare you are using cleave once per round. You are able to deal half damage dealt by your attack to another target that is adjacent to both you and your attack''s target on a great success or better with that attack.</p><p>May only be used if your attack''s target has an additional enemy that is adjacent to you and your target.</p><table><tbody><tr><th>Category</th><td>Melee Attack</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/skills/cleave">Point Mongo</a>.</em></p>'
+  governingStat: str
+  category: attack
+  attackType: melee
+  isPassive: false
+  range: Melee
+  cooldown: 1 round
+  limitations: Two-handed weapons
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: DpCcJtwdG0gBChy6
+      rankThreshold: 5
+      description: <p>You may cleave an additional adjacent target.</p>
+    - id: fuuvb4GkPlGkUJ69
+      rankThreshold: 10
+      description: <p>Add double your strength modifier when attacking with a cleave attack.</p>
+    - id: IdF0Hg6KSuUPFm3B
+      rankThreshold: 15
+      description: <p>Your cleave deals full damage to all targets hit, unless you score a critical hit. On critical you may cleave all enemies adjacent to you. For critical hits you deal full base damage to cleaved enemies.</p>
+flags:
+  point-mongo:
+    id: 2077
+    category: skills
+    slug: cleave
+    url: https://pointmongo.com/browse/skills/cleave
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3251273Z'
+    needsRestat: false
+    missingFields:
+      - base damage

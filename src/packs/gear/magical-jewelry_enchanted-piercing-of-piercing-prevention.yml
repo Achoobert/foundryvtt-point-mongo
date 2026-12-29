@@ -1,0 +1,19 @@
+_id: QrxaN5MQuYvIKDRm
+_key: '!items!QrxaN5MQuYvIKDRm'
+name: Enchanted Piercing of Piercing Prevention
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A surgical steel hoop that makes you immune to piercing damage, an irony that is not lost on anyone.</em></p><p>This surgical steel hoop is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits: Immunity to Piercing Damage, +5% Dexterity, +5% Intelligence.  The irony of piercing your body with this enchanted hoop to protect yourself from piercing attacks is not lost on me.  With any luck the added intelligence boost will help you make better decisions next time.  Slut.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Immunity to Piercing damage</li><li>+5% Intelligence</li><li>+5% Constitution</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-piercing-prevention">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2066
+    category: magical-jewelry
+    slug: enchanted-piercing-of-piercing-prevention
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-piercing-prevention
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2833745Z'
+    needsRestat: false
+    missingFields: []

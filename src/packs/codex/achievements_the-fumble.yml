@@ -1,0 +1,23 @@
+_id: XzPOHExt8jw8mC88
+_key: '!journal!XzPOHExt8jw8mC88'
+name: The Fumble
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: m5BJ7YngxhDlniYf
+    _key: '!journal.pages!XzPOHExt8jw8mC88.m5BJ7YngxhDlniYf'
+    name: The Fumble
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 56.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 56.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Fumble_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/the-fumble">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2204
+    category: achievements
+    slug: the-fumble
+    url: https://pointmongo.com/browse/achievements/the-fumble
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6028569Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: XZFYVATcQYSZIwyQ
+_key: '!journal!XZFYVATcQYSZIwyQ'
+name: The Quarry Sees Another Spring
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: jpxUUCzCvxIIBecr
+    _key: '!journal.pages!XZFYVATcQYSZIwyQ.jpxUUCzCvxIIBecr'
+    name: The Quarry Sees Another Spring
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Venison Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 1.</em></p><p>Reward: Gold Venison Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 1.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Quarry_Sees_Another_Spring_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/the-quarry-sees-another-spring">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2142
+    category: achievements
+    slug: the-quarry-sees-another-spring
+    url: https://pointmongo.com/browse/achievements/the-quarry-sees-another-spring
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.531658Z'
+    needsRestat: false
+    missingFields: []

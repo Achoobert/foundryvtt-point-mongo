@@ -1,0 +1,23 @@
+_id: rDpRKpx6Uxs8GkaJ
+_key: '!items!rDpRKpx6Uxs8GkaJ'
+name: Island Survivor
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Ranger class for everyone who was sure they could win on a desert island, complete with an immunity totem that saves you from elimination.</em></p><p>For as long as there has been land and water, you humans have had a thing about being stranded on islands without supplies. You wrote stories about it. You punished each other with it. You generated years worth of media detailing humans of varying levels of competency competing and trying to survive in these environments.</p><p>And an ungodly amount of you think you could actually pull it off, surviving on your own. Bunch of idiots.</p><p>Now is your chance to show us what you''re made of. This versatile class allows you to improve your survival skills and become the ultimate island, or dungeon, Survivor complete with an immunity totem to save you from elimination.</p><p><strong>Stat bonuses</strong></p><ul><li>+2 strength</li><li>+2 dexterity</li><li>+2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 to survival skill</li><li>+2 to swimming skill</li><li>+2 endurance skill</li><li>+2 cooking or repair skill</li><li>+2 ropework or tracking skill</li><li>+2 to one weapon skill from the following list: club, bow, axe, spear, dagger, javelin, quarterstaff, or slingshot</li></ul><p><strong>Benefits</strong></p><ul><li>Immunity Totem benefit - once per floor if you would receive the Dying condition you may instead teleport to the last safe room you visited instantaneously. <em>(major)</em></li><li>resistance to one uncommon damage type <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>when someone intervenes on your behalf you only receive half the bonus, rounded up. <em>(1 pt)</em></li><li>weapons are limited to unarmed combat, clubs, axes, spears, daggers, bows, javelins, slingshots, and quarterstaffs <em>(2 pt)</em></li><li>+3 mana cost for all spells that are not preferred by rangers or druids <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/island-survivor">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Ranger
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2062
+    category: classes
+    slug: island-survivor
+    url: https://pointmongo.com/browse/classes/island-survivor
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2001274Z'
+    needsRestat: false
+    missingFields: []

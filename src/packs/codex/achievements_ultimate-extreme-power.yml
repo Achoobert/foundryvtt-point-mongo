@@ -1,0 +1,23 @@
+_id: T7ADmqkxjfjhf5WQ
+_key: '!journal!T7ADmqkxjfjhf5WQ'
+name: Ultimate Extreme Power!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: bimXU9erokUhc8Sh
+    _key: '!journal.pages!T7ADmqkxjfjhf5WQ.bimXU9erokUhc8Sh'
+    name: Ultimate Extreme Power!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Tyrant''s Box, and control of the settlement. From Carl''s Doomsday Scenario (Dungeon Crawler Carl, Book 2), Chapter 22.</em></p><p>Reward: Platinum Tyrant''s Box, and control of the settlement</p><p>From <em>Carl''s Doomsday Scenario</em> (Dungeon Crawler Carl, Book 2), Chapter 22.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Ultimate_Extreme_Power_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/ultimate-extreme-power">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2128
+    category: achievements
+    slug: ultimate-extreme-power
+    url: https://pointmongo.com/browse/achievements/ultimate-extreme-power
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5167037Z'
+    needsRestat: false
+    missingFields: []

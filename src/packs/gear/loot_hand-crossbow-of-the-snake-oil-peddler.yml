@@ -1,0 +1,19 @@
+_id: 9zFSVczKDqir1wVI
+_key: '!items!9zFSVczKDqir1wVI'
+name: Hand Crossbow of the Snake Oil Peddler
+type: item
+img: icons/svg/item-bag.svg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>A chromed-out hand crossbow for woo and violence alike, which announces "Snake Eyes" over your head every time you roll a 1.</em></p><p>This chromed out, extra luxurious hand crossbow will help you woo the ladies (or fellas, am I right?) and strike your opponents at the same time. Wow! If only there was a certain all-powerful something constantly looking at you and observing your every move, right? Right?</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Hand Crossbow</td></tr><tr><th>Tier</th><td>Bronze</td></tr><tr><th>Weapon skill</th><td>Crossbow</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Snake Oil Aficionado: Every time you score a 1 on an Attack Roll with this weapon, the words "Snake Eyes" flash over you for the next five seconds. Everyone can see you now, silly. So don''t miss, okay?</li></ul><hr><p><em>Source: Community submission — mycerilium. From <a href="https://pointmongo.com/browse/loot/hand-crossbow-of-the-snake-oil-peddler">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2079
+    category: loot
+    slug: hand-crossbow-of-the-snake-oil-peddler
+    url: https://pointmongo.com/browse/loot/hand-crossbow-of-the-snake-oil-peddler
+    source: Community submission — mycerilium
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3596072Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: 6CeaVb9VWUuVj6IN
+_key: '!items!6CeaVb9VWUuVj6IN'
+name: Enchanted Piercing of Shredded Leaping
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A curved steel barbell that makes you stronger, tougher and able to leap like a mid-tier Olympian.</em></p><p>This U curved stainless steel circular barbell piercing is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits: +2 Jumping Skill, +5% Strength, +5% Constitution.  This enchanted piercing will make you stronger, tougher, and able to leap like an mid tier Olympic Athlete.  You Crawlers will do anything to get ahead.  Get to the pokey business...people love to watch the blooper tunnels of piercings gone wrong.  Don''t worry, I''m certain nothing like that could ever happen to you.  It will be fine...</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Constitution</li><li>+5% Strength</li><li>+2 Jumping Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-shredded-leaping">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2067
+    category: magical-jewelry
+    slug: enchanted-piercing-of-shredded-leaping
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-shredded-leaping
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.2843738Z'
+    needsRestat: false
+    missingFields: []

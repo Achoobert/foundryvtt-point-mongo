@@ -1,0 +1,23 @@
+_id: 85QQwc1WjSEBBGWU
+_key: '!journal!85QQwc1WjSEBBGWU'
+name: Premature Questjaculation!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 7bUr45o9n6EtMi0t
+    _key: '!journal.pages!85QQwc1WjSEBBGWU.7bUr45o9n6EtMi0t'
+    name: Premature Questjaculation!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 28.</em></p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Premature_Questjaculation_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/premature-questjaculation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2169
+    category: achievements
+    slug: premature-questjaculation
+    url: https://pointmongo.com/browse/achievements/premature-questjaculation
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5627757Z'
+    needsRestat: false
+    missingFields: []

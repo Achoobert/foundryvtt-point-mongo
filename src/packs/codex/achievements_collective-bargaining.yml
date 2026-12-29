@@ -1,0 +1,23 @@
+_id: k7q0BQax8Kcjgvdm
+_key: '!journal!k7q0BQax8Kcjgvdm'
+name: Collective Bargaining!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: G4KH2x8cBfqWhCzY
+    _key: '!journal.pages!k7q0BQax8Kcjgvdm.G4KH2x8cBfqWhCzY'
+    name: Collective Bargaining!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Scab Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 2.</em></p><p>Reward: Gold Scab Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/collective-bargaining">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2187
+    category: achievements
+    slug: collective-bargaining
+    url: https://pointmongo.com/browse/achievements/collective-bargaining
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5836475Z'
+    needsRestat: false
+    missingFields: []

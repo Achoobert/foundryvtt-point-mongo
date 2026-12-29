@@ -1,0 +1,23 @@
+_id: jWX1Stcgsjl8k3En
+_key: '!journal!jWX1Stcgsjl8k3En'
+name: Cascadia’s Turquoise Taco!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 3vAdXdJopnOUhsX1
+    _key: '!journal.pages!jWX1Stcgsjl8k3En.3vAdXdJopnOUhsX1'
+    name: Cascadia’s Turquoise Taco!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Prepotente Box. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 40.</em></p><p>Reward: Gold Prepotente Box</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 40.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Cascadia''s_Turquoise_Taco_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/cascadia-s-turquoise-taco">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2195
+    category: achievements
+    slug: cascadia-s-turquoise-taco
+    url: https://pointmongo.com/browse/achievements/cascadia-s-turquoise-taco
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5925065Z'
+    needsRestat: false
+    missingFields: []

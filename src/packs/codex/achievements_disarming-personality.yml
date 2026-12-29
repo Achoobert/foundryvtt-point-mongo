@@ -1,0 +1,23 @@
+_id: QYl3kwOSq8zFjCiK
+_key: '!journal!QYl3kwOSq8zFjCiK'
+name: Disarming Personality!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: gMQVnz3klsRXEMri
+    _key: '!journal.pages!QYl3kwOSq8zFjCiK.gMQVnz3klsRXEMri'
+    name: Disarming Personality!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Savage Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 32.</em></p><p>Reward: Silver Savage Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 32.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Disarming_Personality_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/disarming-personality">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2162
+    category: achievements
+    slug: disarming-personality
+    url: https://pointmongo.com/browse/achievements/disarming-personality
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5546989Z'
+    needsRestat: false
+    missingFields: []

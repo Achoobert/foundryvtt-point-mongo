@@ -1,0 +1,23 @@
+_id: C5ymbF2SiQw6lvYl
+_key: '!journal!C5ymbF2SiQw6lvYl'
+name: Liquified
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: PkIM6BNyjNBzdxVj
+    _key: '!journal.pages!C5ymbF2SiQw6lvYl.PkIM6BNyjNBzdxVj'
+    name: Liquified
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Legendary Lucky Bitch Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 57.</em></p><p>Reward: Legendary Lucky Bitch Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 57.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Liquified_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/liquified">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2219
+    category: achievements
+    slug: liquified
+    url: https://pointmongo.com/browse/achievements/liquified
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6203139Z'
+    needsRestat: false
+    missingFields: []

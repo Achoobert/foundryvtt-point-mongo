@@ -1,0 +1,23 @@
+_id: WWdDyq7n96LE4W9d
+_key: '!journal!WWdDyq7n96LE4W9d'
+name: Columbia House!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 9RCfxwQC64Pz2FT0
+    _key: '!journal.pages!WWdDyq7n96LE4W9d.9RCfxwQC64Pz2FT0'
+    name: Columbia House!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 56.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 56.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Columbia_House_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/columbia-house">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2203
+    category: achievements
+    slug: columbia-house
+    url: https://pointmongo.com/browse/achievements/columbia-house
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6016846Z'
+    needsRestat: false
+    missingFields: []

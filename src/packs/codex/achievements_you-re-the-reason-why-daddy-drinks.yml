@@ -1,0 +1,23 @@
+_id: sa4a26zrzmoipGxL
+_key: '!journal!sa4a26zrzmoipGxL'
+name: You’re the reason why daddy drinks!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: MENkXekD4iBNCycx
+    _key: '!journal.pages!sa4a26zrzmoipGxL.MENkXekD4iBNCycx'
+    name: You’re the reason why daddy drinks!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Makeup Sex is the Best Sex Box. From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 13.</em></p><p>Reward: Gold Makeup Sex is the Best Sex Box</p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 13.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''re_the_Reason_Why_Daddy_Drinks!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-re-the-reason-why-daddy-drinks">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2151
+    category: achievements
+    slug: you-re-the-reason-why-daddy-drinks
+    url: https://pointmongo.com/browse/achievements/you-re-the-reason-why-daddy-drinks
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5420939Z'
+    needsRestat: false
+    missingFields: []

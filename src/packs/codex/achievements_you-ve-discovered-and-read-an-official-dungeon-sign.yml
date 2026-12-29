@@ -1,0 +1,23 @@
+_id: Ck636vFwAuWopOq0
+_key: '!journal!Ck636vFwAuWopOq0'
+name: You’ve discovered and read an official dungeon sign
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: LtCBkT1iFM20bSp1
+    _key: '!journal.pages!Ck636vFwAuWopOq0.LtCBkT1iFM20bSp1'
+    name: You’ve discovered and read an official dungeon sign
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Official dungeon signs are highlighted, and nearby guilds show on your minimap. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>Reward: Official dungeon signs are highlighted, and nearby guilds show on your minimap</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You''ve_Discovered_and_Read_an_Official_Dungeon_Sign_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-ve-discovered-and-read-an-official-dungeon-sign">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2088
+    category: achievements
+    slug: you-ve-discovered-and-read-an-official-dungeon-sign
+    url: https://pointmongo.com/browse/achievements/you-ve-discovered-and-read-an-official-dungeon-sign
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4709635Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: pwjM6OrnYGwAotpl
+_key: '!journal!pwjM6OrnYGwAotpl'
+name: Flex in the City!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: wMSCdlpz4XjLe90l
+    _key: '!journal.pages!pwjM6OrnYGwAotpl.wMSCdlpz4XjLe90l'
+    name: Flex in the City!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Gate of the Feral Gods (Dungeon Crawler Carl, Book 4), Chapter 28.</em></p><p>From <em>The Gate of the Feral Gods</em> (Dungeon Crawler Carl, Book 4), Chapter 28.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Flex_in_the_City_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/flex-in-the-city">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2160
+    category: achievements
+    slug: flex-in-the-city
+    url: https://pointmongo.com/browse/achievements/flex-in-the-city
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5524448Z'
+    needsRestat: false
+    missingFields: []

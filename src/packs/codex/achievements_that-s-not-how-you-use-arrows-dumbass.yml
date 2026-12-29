@@ -1,0 +1,23 @@
+_id: zJ9pErnGGdYq4VrW
+_key: '!journal!zJ9pErnGGdYq4VrW'
+name: That’s not how you use arrows, dumbass
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Z6GcBrgipPNciJFg
+    _key: '!journal.pages!zJ9pErnGGdYq4VrW.Z6GcBrgipPNciJFg'
+    name: That’s not how you use arrows, dumbass
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Ranged Weapon Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 36.</em></p><p>Reward: Gold Ranged Weapon Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 36.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/That''s_not_how_you_use_arrows,_dumbass_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/that-s-not-how-you-use-arrows-dumbass">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2174
+    category: achievements
+    slug: that-s-not-how-you-use-arrows-dumbass
+    url: https://pointmongo.com/browse/achievements/that-s-not-how-you-use-arrows-dumbass
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5684455Z'
+    needsRestat: false
+    missingFields: []

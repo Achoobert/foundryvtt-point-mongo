@@ -1,0 +1,23 @@
+_id: UNy7UH939EoB6UQj
+_key: '!journal!UNy7UH939EoB6UQj'
+name: ’76 Buccaneers!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: DnXT9u6r0DrCr4fe
+    _key: '!journal.pages!UNy7UH939EoB6UQj.DnXT9u6r0DrCr4fe'
+    name: ’76 Buccaneers!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A job application for a Big Shot Chicken in Tucson, Arizona. From A Parade of Horribles (Dungeon Crawler Carl, Book 8), Chapter 25.</em></p><p>Reward: A job application for a Big Shot Chicken in Tucson, Arizona</p><p>From <em>A Parade of Horribles</em> (Dungeon Crawler Carl, Book 8), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Achievement">See the achievements list on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/76-buccaneers">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2233
+    category: achievements
+    slug: 76-buccaneers
+    url: https://pointmongo.com/browse/achievements/76-buccaneers
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6364193Z'
+    needsRestat: false
+    missingFields: []

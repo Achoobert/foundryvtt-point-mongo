@@ -1,0 +1,23 @@
+_id: vAnMwV8BsBpVEI1T
+_key: '!journal!vAnMwV8BsBpVEI1T'
+name: You Crossed a Line You Didn’t Even Know Was There
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: EFY2ZoLNlQfKWoaM
+    _key: '!journal.pages!vAnMwV8BsBpVEI1T.EFY2ZoLNlQfKWoaM'
+    name: You Crossed a Line You Didn’t Even Know Was There
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Junkie''s Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 6.</em></p><p>Reward: Gold Junkie''s Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 6.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/You_Crossed_a_Line_You_Didn''t_Even_Know_Was_There_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/you-crossed-a-line-you-didn-t-even-know-was-there">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2164
+    category: achievements
+    slug: you-crossed-a-line-you-didn-t-even-know-was-there
+    url: https://pointmongo.com/browse/achievements/you-crossed-a-line-you-didn-t-even-know-was-there
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5570735Z'
+    needsRestat: false
+    missingFields: []

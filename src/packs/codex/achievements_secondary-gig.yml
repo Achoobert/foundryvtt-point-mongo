@@ -1,0 +1,23 @@
+_id: AUFNeQ5J0O5ojqs4
+_key: '!journal!AUFNeQ5J0O5ojqs4'
+name: Secondary Gig!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: XmJdf4XFiknatmHB
+    _key: '!journal.pages!AUFNeQ5J0O5ojqs4.XmJdf4XFiknatmHB'
+    name: Secondary Gig!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A new Guild Jobs tab under quests. From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 19.</em></p><p>Reward: A new Guild Jobs tab under quests</p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 19.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Secondary_Gig_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/secondary-gig">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2192
+    category: achievements
+    slug: secondary-gig
+    url: https://pointmongo.com/browse/achievements/secondary-gig
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5890385Z'
+    needsRestat: false
+    missingFields: []

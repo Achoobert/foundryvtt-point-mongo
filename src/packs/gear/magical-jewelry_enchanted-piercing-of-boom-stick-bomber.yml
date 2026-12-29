@@ -1,0 +1,19 @@
+_id: TYOCMPMe0OQ844Gv
+_key: '!items!TYOCMPMe0OQ844Gv'
+name: Enchanted Piercing of Boom Stick Bomber
+type: item
+img: icons/svg/item-bag.svg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A silver stud for anyone who never got to play with a combat shotgun and C4 before the Collapse. Now''s your chance. Go big.</em></p><p>This silver stud is a Platinum tier enchanted item.  All piercings must be manually installed when first equipped.  When equipped it bestows the following benefits:  +5% Constitution, +4 Shotgun Skill, +4 Incendiary Device Handling Skill.  Someone once said "A dream is a wish your heart makes"...so...you want to carry a combat shotgun and blow shit up?  ...Sounds like somebody never got the chance to experiment with C4 or a pump action Mossberg 590 for shits and giggles before the Collapse.  This enchanted item can help make all those dreams come true....now''s your chance.  Go big.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5% Constitution</li><li>+4 Shotgun Skill</li><li>+4 Incendiary Device Handling Skill</li></ul><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-boom-stick-bomber">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2073
+    category: magical-jewelry
+    slug: enchanted-piercing-of-boom-stick-bomber
+    url: https://pointmongo.com/browse/magical-jewelry/enchanted-piercing-of-boom-stick-bomber
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.29104Z'
+    needsRestat: false
+    missingFields: []

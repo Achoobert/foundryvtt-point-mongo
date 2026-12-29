@@ -1,0 +1,23 @@
+_id: v0qLy1tZHZDKwOkg
+_key: '!journal!v0qLy1tZHZDKwOkg'
+name: Used Pet!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 9DQCD5aZdpEU5BYY
+    _key: '!journal.pages!v0qLy1tZHZDKwOkg.9DQCD5aZdpEU5BYY'
+    name: Used Pet!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Gold Pet Box. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 2.</em></p><p>Reward: Gold Pet Box</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Used_Pet_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/used-pet">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2211
+    category: achievements
+    slug: used-pet
+    url: https://pointmongo.com/browse/achievements/used-pet
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.610912Z'
+    needsRestat: false
+    missingFields: []

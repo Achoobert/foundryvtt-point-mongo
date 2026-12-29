@@ -1,0 +1,23 @@
+_id: QUoGad4HMaDlkbVP
+_key: '!journal!QUoGad4HMaDlkbVP'
+name: Fashion of the Gods!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: g56toSZXWuygI6Pv
+    _key: '!journal.pages!QUoGad4HMaDlkbVP.g56toSZXWuygI6Pv'
+    name: Fashion of the Gods!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Eye of the Bedlam Bride (Dungeon Crawler Carl, Book 6), Chapter 3.</em></p><p>From <em>The Eye of the Bedlam Bride</em> (Dungeon Crawler Carl, Book 6), Chapter 3.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Fashion_of_the_Gods!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/fashion-of-the-gods">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2188
+    category: achievements
+    slug: fashion-of-the-gods
+    url: https://pointmongo.com/browse/achievements/fashion-of-the-gods
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5847054Z'
+    needsRestat: false
+    missingFields: []

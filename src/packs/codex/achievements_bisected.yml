@@ -1,0 +1,23 @@
+_id: 2QSWdhQk1aMfUHXR
+_key: '!journal!2QSWdhQk1aMfUHXR'
+name: Bisected!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 0syloGFS2ZrcCF7Y
+    _key: '!journal.pages!2QSWdhQk1aMfUHXR.0syloGFS2ZrcCF7Y'
+    name: Bisected!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Silver Lucky Bastard Box. From The Butcher''s Masquerade (Dungeon Crawler Carl, Book 5), Chapter 36.</em></p><p>Reward: Silver Lucky Bastard Box</p><p>From <em>The Butcher''s Masquerade</em> (Dungeon Crawler Carl, Book 5), Chapter 36.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Bisected_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/bisected">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2171
+    category: achievements
+    slug: bisected
+    url: https://pointmongo.com/browse/achievements/bisected
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5650314Z'
+    needsRestat: false
+    missingFields: []

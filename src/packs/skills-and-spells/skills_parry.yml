@@ -1,0 +1,41 @@
+_id: 2sy9xJVFwjXKL7uJ
+_key: '!items!2sy9xJVFwjXKL7uJ'
+name: Parry
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Meet a same-size enemy''s blade with your own to turn the hit aside, and at higher ranks punish them for trying.</em></p><p>It’s not a battle without the sound of blades clashing. When targeted by a melee attack made by an enemy that is the same size as you, as an interrupt action, you may attempt to parry. Make a parry skill check (1d20+rank in parry skill) opposed by the enemy''s to hit for their melee attack. On a success, the attack doesn''t hit you.</p><table><tbody><tr><th>Category</th><td>Passive, Interrupt</td></tr></tbody></table><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/skills/parry">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  category: passive
+  attackType: ''
+  isPassive: true
+  range: ''
+  cooldown: ''
+  limitations: Must be wielding a weapon
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: hTtd0l2vkW64aJHt
+      rankThreshold: 5
+      description: <p>After you succeed on a parry, and if your next action is a melee attack against the enemy who you just parried, if it hits, it is upgraded to an amazing success.</p>
+    - id: SsBOAWgGaU8X1ZSj
+      rankThreshold: 10
+      description: <p>After you succeed on a parry, you can make a free melee attack with disadvantage against the enemy you just parried. This does not count as your next action being a melee attack against the enemy you just parried.</p>
+    - id: 2hspbkUZ1V3NiAd9
+      rankThreshold: 15
+      description: <p>After you succeed on a parry, and if your next action is a melee attack against the enemy who you just parried, if it hits, it is upgraded to a critical hit.</p>
+flags:
+  point-mongo:
+    id: 2076
+    category: skills
+    slug: parry
+    url: https://pointmongo.com/browse/skills/parry
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-29T07:07:11.3241349Z'
+    needsRestat: false
+    missingFields: []

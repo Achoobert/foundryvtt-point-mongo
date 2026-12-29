@@ -1,0 +1,23 @@
+_id: G6xTigFPboJEja71
+_key: '!journal!G6xTigFPboJEja71'
+name: Three Cheers for Slaughter!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: 7Xvq5xEp9p8E335z
+    _key: '!journal.pages!G6xTigFPboJEja71.7Xvq5xEp9p8E335z'
+    name: Three Cheers for Slaughter!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Big Daddy Box. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 14.</em></p><p>Reward: Platinum Big Daddy Box</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 14.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Three_Cheers_for_Slaughter_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/three-cheers-for-slaughter">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2140
+    category: achievements
+    slug: three-cheers-for-slaughter
+    url: https://pointmongo.com/browse/achievements/three-cheers-for-slaughter
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.529478Z'
+    needsRestat: false
+    missingFields: []

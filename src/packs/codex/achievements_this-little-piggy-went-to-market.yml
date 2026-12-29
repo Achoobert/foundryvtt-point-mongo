@@ -1,0 +1,23 @@
+_id: 5kI95UeTf7YtgtIB
+_key: '!journal!5kI95UeTf7YtgtIB'
+name: This Little Piggy Went to Market!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: fypoyCeXJ3wHWZOE
+    _key: '!journal.pages!5kI95UeTf7YtgtIB.fypoyCeXJ3wHWZOE'
+    name: This Little Piggy Went to Market!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Shoe Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 30.</em></p><p>Reward: Platinum Shoe Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 30.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/This_Little_Piggy_Went_to_Market!_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/this-little-piggy-went-to-market">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2107
+    category: achievements
+    slug: this-little-piggy-went-to-market
+    url: https://pointmongo.com/browse/achievements/this-little-piggy-went-to-market
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.492128Z'
+    needsRestat: false
+    missingFields: []

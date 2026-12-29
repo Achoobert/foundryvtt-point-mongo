@@ -1,0 +1,23 @@
+_id: 8Th3NVzojrsHKKbG
+_key: '!journal!8Th3NVzojrsHKKbG'
+name: Varg Vikernes!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ewBykrgCK8KriFFH
+    _key: '!journal.pages!8Th3NVzojrsHKKbG.ewBykrgCK8KriFFH'
+    name: Varg Vikernes!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A permanent ban from Club Vanquisher and from most temples. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 57.</em></p><p>Reward: A permanent ban from Club Vanquisher and from most temples</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 57.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Varg_Vikernes_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/varg-vikernes">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2218
+    category: achievements
+    slug: varg-vikernes
+    url: https://pointmongo.com/browse/achievements/varg-vikernes
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.619201Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: Y7QdcywFO2nCM9Np
+_key: '!journal!Y7QdcywFO2nCM9Np'
+name: Fall into an obvious trap
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: ldyamRDHsmY2bG5v
+    _key: '!journal.pages!Y7QdcywFO2nCM9Np.ldyamRDHsmY2bG5v'
+    name: Fall into an obvious trap
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 2.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 2.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Fall_Into_an_Obvious_Trap_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/fall-into-an-obvious-trap">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2087
+    category: achievements
+    slug: fall-into-an-obvious-trap
+    url: https://pointmongo.com/browse/achievements/fall-into-an-obvious-trap
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.46987Z'
+    needsRestat: false
+    missingFields: []

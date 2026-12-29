@@ -1,0 +1,23 @@
+_id: wuVGlLwkLh2wu844
+_key: '!journal!wuVGlLwkLh2wu844'
+name: Martha Stewart!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Z6TfscLw6vCL3kXW
+    _key: '!journal.pages!wuVGlLwkLh2wu844.Z6TfscLw6vCL3kXW'
+    name: Martha Stewart!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Bronze Crafter’s Box. From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 4.</em></p><p>Reward: Bronze Crafter’s Box</p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 4.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Martha_Stewart_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/martha-stewart">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2137
+    category: achievements
+    slug: martha-stewart
+    url: https://pointmongo.com/browse/achievements/martha-stewart
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5263723Z'
+    needsRestat: false
+    missingFields: []

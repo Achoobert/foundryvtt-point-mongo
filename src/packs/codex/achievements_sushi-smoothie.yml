@@ -1,0 +1,23 @@
+_id: V8YM0ek415XVx3Hf
+_key: '!journal!V8YM0ek415XVx3Hf'
+name: Sushi Smoothie!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: CKxCYvatmLQDP8da
+    _key: '!journal.pages!V8YM0ek415XVx3Hf.CKxCYvatmLQDP8da'
+    name: Sushi Smoothie!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: A sushi-making kit. From This Inevitable Ruin (Dungeon Crawler Carl, Book 7), Chapter 1.</em></p><p>Reward: A sushi-making kit</p><p>From <em>This Inevitable Ruin</em> (Dungeon Crawler Carl, Book 7), Chapter 1.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Sushi_Smoothie_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/sushi-smoothie">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2206
+    category: achievements
+    slug: sushi-smoothie
+    url: https://pointmongo.com/browse/achievements/sushi-smoothie
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.6051847Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: Pde2qBksAFynWdba
+_key: '!journal!Pde2qBksAFynWdba'
+name: Boss Babe
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Z0RSpAwWgWnyGiQL
+    _key: '!journal.pages!Pde2qBksAFynWdba.Z0RSpAwWgWnyGiQL'
+    name: Boss Babe
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 11.</em></p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 11.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Boss_Babe_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/boss-babe">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2099
+    category: achievements
+    slug: boss-babe
+    url: https://pointmongo.com/browse/achievements/boss-babe
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4834475Z'
+    needsRestat: false
+    missingFields: []

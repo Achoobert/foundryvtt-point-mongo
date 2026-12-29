@@ -1,0 +1,23 @@
+_id: PaOVrODd0JfWMjGy
+_key: '!journal!PaOVrODd0JfWMjGy'
+name: Mentally Unstable Clothing Hoarder!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: Vb4QFSPrakm8Knu6
+    _key: '!journal.pages!PaOVrODd0JfWMjGy.Vb4QFSPrakm8Knu6'
+    name: Mentally Unstable Clothing Hoarder!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>From The Dungeon Anarchist''s Cookbook (Dungeon Crawler Carl, Book 3), Chapter 25.</em></p><p>From <em>The Dungeon Anarchist''s Cookbook</em> (Dungeon Crawler Carl, Book 3), Chapter 25.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Mentally_Unstable_Clothing_Hoarder_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/mentally-unstable-clothing-hoarder">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2141
+    category: achievements
+    slug: mentally-unstable-clothing-hoarder
+    url: https://pointmongo.com/browse/achievements/mentally-unstable-clothing-hoarder
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.5305035Z'
+    needsRestat: false
+    missingFields: []

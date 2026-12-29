@@ -1,0 +1,23 @@
+_id: 1XxBSWe7nRFIveQ0
+_key: '!journal!1XxBSWe7nRFIveQ0'
+name: Like a Moth to the Flame
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: E3ZFGgDO4OT3zEzb
+    _key: '!journal.pages!1XxBSWe7nRFIveQ0.E3ZFGgDO4OT3zEzb'
+    name: Like a Moth to the Flame
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Reward: Platinum Lucky Bastard Box. From Dungeon Crawler Carl (Dungeon Crawler Carl, Book 1), Chapter 39.</em></p><p>Reward: Platinum Lucky Bastard Box</p><p>From <em>Dungeon Crawler Carl</em> (Dungeon Crawler Carl, Book 1), Chapter 39.</p><p><a href="https://dungeon-crawler-carl.fandom.com/wiki/Like_a_Moth_to_the_Flame_Achievement">Read the full achievement on the Dungeon Crawler Carl Wiki</a></p><hr><p><em>Source: Matt Dinniman. From <a href="https://pointmongo.com/browse/achievements/like-a-moth-to-the-flame">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2112
+    category: achievements
+    slug: like-a-moth-to-the-flame
+    url: https://pointmongo.com/browse/achievements/like-a-moth-to-the-flame
+    source: Matt Dinniman
+    tags: []
+    updatedAt: '2026-12-29T07:13:51.4976041Z'
+    needsRestat: false
+    missingFields: []
