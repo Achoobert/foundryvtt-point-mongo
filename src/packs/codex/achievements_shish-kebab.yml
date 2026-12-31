@@ -1,0 +1,23 @@
+_id: h26fzTy29gT0sGH2
+_key: '!journal!h26fzTy29gT0sGH2'
+name: Shish kebab
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: jotSqMUxrUHTJlHG
+    _key: '!journal.pages!h26fzTy29gT0sGH2.jotSqMUxrUHTJlHG'
+    name: Shish kebab
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you are run through and impaled by a weapon.</em></p><p>"You were run through with a weapon in my dungeon. I could feel it push all the way through your warm, wet insides.</p><p>Oooo, Daddy likes! You are in so much trouble..."</p><p>Reward: a platinum spicy box (typically with an item that grants regeneration and resistance to piercing damage).</p><p>Awarded for being impaled</p><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/achievements/shish-kebab">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2258
+    category: achievements
+    slug: shish-kebab
+    url: https://pointmongo.com/browse/achievements/shish-kebab
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2910442Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,19 @@
+_id: izKBqk4XGwlHpzsd
+_key: '!items!izKBqk4XGwlHpzsd'
+name: Legendary Silver Tongue Ring of The Serpent-Soother
+type: item
+img: https://pointmongo.com/img/entries/magical-jewelry-legendary-silver-tongue-ring-of-the-serpent-soother.jpg
+folder: bsWg3RcCqIUz15Ti
+system:
+  description: '<p><em>A rattlesnake tongue ring for serpent-like crawlers that charms other snakes, sprouts poison fangs on command, and draws out your S''s a little.</em></p><p>All piercings must be manually affixed the first time they are equipped. Item is a silver tongue ring with the base being designed to look like a five button rattlesnake tip and the top being the head</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Platinum</td></tr><tr><th>Damage type</th><td>Piercing</td></tr><tr><th>Duration</th><td>Vanish after use</td></tr><tr><th>Cooldown</th><td>Per syndicate standard day (30hr) upon depletion</td></tr><tr><th>Charges</th><td>3</td></tr><tr><th>Limitations</th><td>Intended to be used by serpent-like crawlers, can''t get more snake than you already are, and occasionally your S''s are a little more drawn out</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 cha</li><li>Gain Advantage on conversation with serpent based creatures</li><li>grants the ability: RATTLERS BITE: summon snake-like fangs and do 2d6+Cha piercing and apply poison its duration (F+Cha minutes).  Fangs vanish immediately after use.</li></ul><hr><p><em>Source: Community submission — Y0URM4J15TY. From <a href="https://pointmongo.com/browse/magical-jewelry/legendary-silver-tongue-ring-of-the-serpent-soother">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2244
+    category: magical-jewelry
+    slug: legendary-silver-tongue-ring-of-the-serpent-soother
+    url: https://pointmongo.com/browse/magical-jewelry/legendary-silver-tongue-ring-of-the-serpent-soother
+    source: Community submission — Y0URM4J15TY
+    tags: []
+    updatedAt: '2026-12-31T05:26:58.5145368Z'
+    needsRestat: false
+    missingFields: []

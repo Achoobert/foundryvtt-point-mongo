@@ -1,0 +1,23 @@
+_id: aRlydmcBx0M7yJ2b
+_key: '!journal!aRlydmcBx0M7yJ2b'
+name: Enhanced Pet Biscuit Table
+folder: LgXPy7DgMLD2Fvug
+pages:
+  - _id: RJkSp7aqGBmtVEsi
+    _key: '!journal.pages!aRlydmcBx0M7yJ2b.RJkSp7aqGBmtVEsi'
+    name: Enhanced Pet Biscuit Table
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A d100 of everything an Enhanced Pet Biscuit can do to your pet, from wings and kaiju growth to living glass and a sudden case of the zoomies.</em></p><blockquote><p>“Enhanced treats have over 100 different possible effects. Half of them are good. The rest are... neutral... or decidedly bad.”</p><p>-Mordecai</p></blockquote><p>An Enhanced Pet Biscuit is a very, very yummy little biscuit, smaller than a fingernail, brown, hard, and round, with a crumbly texture, and consuming it causes a magical transformation to take place. The pet consuming it turns into a gelatinous, roiling pile of goo for five to ten minutes as the process takes hold. At the end of that time, one of many miraculous, incredible, and maybe emotionally devastating effects occur. One biscuit per pet… normally!</p><p>Using this table, after that time ends, you can roll 1d100 to simulate random results. Or you can sell it. It’ll earn you a couple thousand gold.</p><p>An asterisk (*) marks a thing the DM needs to figure out, but you know, mostly just copy something and rename it. Additional DM note: remember that pets might be important to your players. Use this table wisely.</p><p>P.S. HEY. Don’t reveal the hidden spoilers if you haven’t read all the books. Why do you think they were hidden? C’mon.</p><p><strong>The item:</strong> <em>Enhanced Pet Biscuit. So, it looks like a regular pet biscuit. It’s not. Feed to your pet at your own risk. What’s the worst that can happen?</em></p><h3>Enhancement Trees</h3><p>Each result is tagged with its tree, colored to match the key above the table.</p><p><strong>PARTY COMPANION TREE:</strong> Bad news! Your pet isn''t your pet anymore! Good news! Your pet is a sentient being and has become a full crawler! A curse they might hate you for, forever.</p><ul><li><strong>Humanoid Subtree:</strong> Not only are they sentient, they’re person-shaped! Please don’t have sex with them. Oh, nevermind, who am I to get in the way of love?</li><li><strong>Standard Subtree:</strong> Your pet is still pet-like. Maybe they can talk! Maybe they can’t. But unless this thing was a monkey, their life is going to be a little annoying without thumbs.</li><li><strong>Altered Subtree:</strong> They got changed, but iiiiiit probably isn’t too good.</li></ul><p><strong>PET TREE:</strong> Your pet is still a pet! Let’s see what kind of fuckery we’re going to get up to with them.</p><ul><li><strong>Dungeon Pet Subtree:</strong> They are now a functional dungeon pet, gaining pet leveling benefits that dungeon pets enjoy.</li><li><strong>Enhanced Subtree:</strong> Still a Pet, with a buff. If it is a poorly-designed pet, these buffs might help, but they might not. (Most gerbils are gonna have a hard time.)</li><li><strong>Inconvenience Subtree:</strong> If your pet did not become a companion, and did not have a beneficial enhancement, it is considered an Inconvenience. Try again next time!</li></ul><p>Rows were gathered from many crawlers; each one credits its author at the end.</p><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/roll-tables/enhanced-pet-biscuit-table">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2264
+    category: roll-tables
+    slug: enhanced-pet-biscuit-table
+    url: https://pointmongo.com/browse/roll-tables/enhanced-pet-biscuit-table
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2026-12-31T07:11:51.6673792Z'
+    needsRestat: false
+    missingFields: []

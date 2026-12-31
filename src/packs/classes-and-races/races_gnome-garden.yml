@@ -1,0 +1,23 @@
+_id: 1gcEtimcwelp4wRw
+_key: '!items!1gcEtimcwelp4wRw'
+name: Gnome, Garden
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The lawn ornament brought to life: a plump, jolly nature spirit with a knack for potions, cooking, a good tune and a sharp eye for value.</em></p><p>The ubiquitous garden gnome is actually more fae than gnome. It''s also more dwarf than gnome. Really, the whole thing is a big misnomer. They are short, plump, jolly looking creatures who were originally associated with mining and have since adopted a broader role as nature spirits. In this capacity they are found in gardens throughout your western culture doing fuck-all and looking dumb as hell.</p><p>We''ve brought them to life, leaning in to their associations with alchemy, nature, good-naturedness, and the hearth. These little guys tap into nature magics, can craft powerful potions or delicious meals, can carry a tune, and have an eye for value. They''re also just so damn cute you wanna just . . . Smush ''em.</p><table><tbody><tr><th>Size</th><td>Small (2)</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 constitution</li><li>+2 intelligence</li><li>+2 charisma</li><li>-2 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 alchemy or cooking skill</li><li>+3 Good First Impression skill</li><li>+2 Nature''s Breath spell</li><li>+2 performance skill or determine value skill</li></ul><p><strong>Benefits</strong></p><ul><li>one of the above class skills or spells can be raised to rank 20 <em>(minor)</em></li><li>small size <em>(major)</em></li></ul><p><strong>Detriments</strong></p><ul><li>all intimidate checks are made at a disadvantage <em>(1 pt)</em></li><li>may not apply STR mod to melee weapons that use that stat <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/gnome-garden">Point Mongo</a>.</em></p>'
+  size: Small (2)
+  prerequisites: ''
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 2254
+    category: races
+    slug: gnome-garden
+    url: https://pointmongo.com/browse/races/gnome-garden
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.274709Z'
+    needsRestat: false
+    missingFields: []

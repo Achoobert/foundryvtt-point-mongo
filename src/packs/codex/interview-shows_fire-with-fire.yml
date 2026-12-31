@@ -1,0 +1,23 @@
+_id: VqtzQp5Bz5SfeQQm
+_key: '!journal!VqtzQp5Bz5SfeQQm'
+name: Fire with Fire
+folder: 60wNl7vBu4R8G6qF
+pages:
+  - _id: rgTz1HBEKT6MA7Md
+    _key: '!journal.pages!VqtzQp5Bz5SfeQQm.rgTz1HBEKT6MA7Md'
+    name: Fire with Fire
+    type: text
+    text:
+      format: 1
+      content: '<p><em>An endurance game show where crawlers sit in the firepit answering hard questions while the challenges get hotter, spicier and more monster-filled.</em></p><p>Fire with Fire is a endurance based game/talk show, where contestants placed into the firepit, and are asked increasingly deep and well researched questions, while both the hosts and contestants are forced to make constitution (endurance) checks, as they are placed in increasing painful and uncomfortable situations, such as eating food so spicy it damages you, being placed in a increasing smaller growing ring of fire, and being lowered into a pit of monsters. Contestants on the show are given a one time tier 5 cockroach buff, and failing the constitution checks causes you to take damage, normally 4 hb slots per fail, and once they drop to zero they are taken out of the firepit. If one of the crawlers is the last one standing, they are gifted a reward by the hosts, and gain +1 popularity. The hosts of the show are as follows</p><p>-Breaker Bram: A relatively popular gnoll former crawler, who was a vanguard (speed based barbarian fighter combo) during his own dungeon run, who was the only one that season to get his constitution to 300 before taking a deal on the 11th floor. Even outside the dungeon enhancement zone, he is still plenty tough.</p><p>-Redoubtable</p><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/interview-shows/fire-with-fire">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2247
+    category: interview-shows
+    slug: fire-with-fire
+    url: https://pointmongo.com/browse/interview-shows/fire-with-fire
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9853486Z'
+    needsRestat: false
+    missingFields: []

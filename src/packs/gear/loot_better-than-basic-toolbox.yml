@@ -5,7 +5,7 @@ type: item
 img: icons/svg/item-bag.svg
 folder: DQe5zLLcJ9ViGbgq
 system:
-  description: '<p><strong>Missing:</strong> slot, item type</p><p><em>A black clamshell kit of blue-handled tools, from pliers to the ever-important stud finder, for turning junk into something that works.</em></p><p>Move over rudimentary multitools! This kit contains everything you need for basic D.I.Y. projects and beyond! It has everything you need to craft basic junk into something functional! This black clamshell carrier is filled with every kind of tool you may need, each one adorned with vibrant blue handles. You have scissors, pliers, a screwdriver handle with thirty bits, a measuring tape, levelers, a robust hammer, the ever-important stud finder, and more!</p><table><tbody><tr><th>Tier</th><td>Bronze</td></tr><tr><th>Charges</th><td>Unlimited</td></tr></tbody></table><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/loot/better-than-basic-toolbox">Point Mongo</a>.</em></p>'
+  description: '<p><em>A black clamshell kit of blue-handled tools, from pliers to the ever-important stud finder, for turning junk into something that works.</em></p><p>Move over rudimentary multitools! This kit contains everything you need for basic D.I.Y. projects and beyond! It has everything you need to craft basic junk into something functional! This black clamshell carrier is filled with every kind of tool you may need, each one adorned with vibrant blue handles. You have scissors, pliers, a screwdriver handle with thirty bits, a measuring tape, levelers, a robust hammer, the ever-important stud finder, and more!</p><table><tbody><tr><th>Slot</th><td>N/A</td></tr><tr><th>Type</th><td>Support Tool</td></tr><tr><th>Tier</th><td>Bronze</td></tr><tr><th>Charges</th><td>Unlimited</td></tr></tbody></table><hr><p><em>Source: Community submission — Xenostitch. From <a href="https://pointmongo.com/browse/loot/better-than-basic-toolbox">Point Mongo</a>.</em></p>'
 flags:
   point-mongo:
     id: 1895
@@ -14,8 +14,6 @@ flags:
     url: https://pointmongo.com/browse/loot/better-than-basic-toolbox
     source: Community submission — Xenostitch
     tags: []
-    updatedAt: '2026-12-27T21:49:49.3012352Z'
+    updatedAt: '2026-12-31T05:27:53.242939Z'
     needsRestat: false
-    missingFields:
-      - slot
-      - item type
+    missingFields: []

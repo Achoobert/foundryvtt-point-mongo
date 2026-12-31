@@ -1,0 +1,24 @@
+_id: lWdMeVpNzwU1MLVH
+_key: '!items!lWdMeVpNzwU1MLVH'
+name: Toynimator
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage/Bard summoner who builds toys for everyone, then tosses them into battle to grow full-size and fight, with material deciding what each can do.</em></p><p>This class is an Earth Based Class. Base class is the Mage/Bard. This class is known to build tons of toys for everyone who wishes. They sometimes build the toys to fight for them. The materials and what they form do different things which makes this class a versatile summoner class.</p><table><tbody><tr><th>Prerequisites</th><td>15 Intelligence, 15 Charisma</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 intelligence</li><li>+4 charisma</li><li>+2 dexterity</li><li>-4 strength</li><li>-2 constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 fabricate skill</li><li>+3 performance skill</li><li>+1 Clockwork Triplicate</li><li>+1 Repair Toy (Heal Critter reflavor)</li></ul><p><strong>Benefits</strong></p><ul><li>Toybox- start with 3 fabricated toys. <em>(minor)</em></li><li>Animate Toy- action, 10 mana, toss toy up to 30 ft, animates full-size for Charisma mod rounds (min 2). One active at a time. Toy HP 10 + Intelligence mod x2, attacks use Charisma mod, material matters. <em>(major)</em></li><li>Fabricate/Repair Toys: craft new toys from materials/loot. Repair 10 min, destroyed remake 1 hr + materials. <em>(minor)</em></li><li>Cute Distraction- once per day, opposed Performance check up to Cha Mod enemies within 30 ft, distracted by animated toy for 1 round. <em>(moderate)</em></li><li>Toy Shield - Interrupt, animated toy takes a hit for an ally within 10 ft. <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Toys are fragile/flammable by material. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Jason Wilkinson. From <a href="https://pointmongo.com/browse/classes/toynimator">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - Bard
+  prerequisites: 15 Intelligence, 15 Charisma
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2261
+    category: classes
+    slug: toynimator
+    url: https://pointmongo.com/browse/classes/toynimator
+    source: Community submission — Jason Wilkinson
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.3095616Z'
+    needsRestat: false
+    missingFields: []

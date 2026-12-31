@@ -1,0 +1,23 @@
+_id: glxoWZYMriAT1M6Q
+_key: '!journal!glxoWZYMriAT1M6Q'
+name: Lightning Bolt Formation
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: oKgbhLeZzpzaQgtD
+    _key: '!journal.pages!glxoWZYMriAT1M6Q.oKgbhLeZzpzaQgtD'
+    name: Lightning Bolt Formation
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when your whole party lines up neatly enough to get hit by the same lightning bolt.</em></p><p>You all managed to line up so that you all got hit by a lightning bolt. Wow, way to make it easy for the mobs.</p><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/achievements/lightning-bolt-formation">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2260
+    category: achievements
+    slug: lightning-bolt-formation
+    url: https://pointmongo.com/browse/achievements/lightning-bolt-formation
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2932726Z'
+    needsRestat: false
+    missingFields: []

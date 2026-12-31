@@ -1,0 +1,41 @@
+_id: zVvUZkgiBTlgeu1q
+_key: '!items!zVvUZkgiBTlgeu1q'
+name: Friendly Fire
+type: skill
+img: icons/svg/book.svg
+folder: RdHeMykKiwaJidGt
+system:
+  description: '<p><em>Dodge an attack and let it land on the enemy standing next to you instead.</em></p><p>Incoming friendly fire! Dodge… or don’t. Your call.</p><p>Once per turn, when you successfully evade an attack, and an enemy is within 5 ft of you (this can''t be the enemy whose attack you just evaded), compare the to hit of the attack you just evaded to the evade of the enemy next to you. If the to hit is equal to or higher than the evade, then the attack you successfully evaded hits the enemy next to you, doing full damage.</p><table><tbody><tr><th>Category</th><td>Passive</td></tr></tbody></table><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/skills/friendly-fire">Point Mongo</a>.</em></p>'
+  governingStat: ''
+  category: passive
+  attackType: ''
+  isPassive: true
+  range: ''
+  cooldown: Once per round
+  limitations: This limited skill can only be gained via a race, class, or item. After you have one rank, it may be trained up normally.
+  aiFavor: 0
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: cy0NnplzKWLMlPpx
+      rankThreshold: 5
+      description: <p>Enemies have +2 to hits when comparing the to hit to evade for friendly fire</p>
+    - id: nDGic6fSrjxAzKLm
+      rankThreshold: 10
+      description: <p>Enemies do +2 damage when a friendly fire attack hits</p>
+    - id: ZzgUW7kQXczK2GYe
+      rankThreshold: 15
+      description: <p>When a friendly fire attack hits, add one rank damage dice to the damage it does</p>
+flags:
+  point-mongo:
+    id: 2240
+    category: skills
+    slug: friendly-fire
+    url: https://pointmongo.com/browse/skills/friendly-fire
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9475435Z'
+    needsRestat: false
+    missingFields: []

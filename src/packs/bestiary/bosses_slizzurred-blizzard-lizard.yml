@@ -1,0 +1,92 @@
+_id: 5W2ZfXq4v71ADKAH
+_key: '!actors!5W2ZfXq4v71ADKAH'
+name: Slizzurred Blizzard Lizard
+type: mob
+img: icons/svg/mystery-man.svg
+folder: iQNs6vbNOySXoz7Q
+system:
+  biography: '<p><em>A lizard of slush gone wrong after too much dungeon hooch hit the vat, kept on ice until it breaks containment spewing boozy slushie and thrashing its tail.</em></p><p>Not quite lizard, not quite slushie, not quite sober. The Iceez got in over their head with this one. Normally when they create their Blizzard Lizards they manage to carefully shape the slush and keep it relatively tame as they bring it to life.</p><p>Occasionally someone gets a little wild and crazy with the ingredients. In this case, a whole lot of dungeon hooch was dumped into the vat. What''s resulted is an ungovernable mass of mostly lizard-shaped slush that has to be kept in deep freeze to keep it from breaking out of containment and wreaking havoc on the whole operation. When threatened it spews flavored alcoholic slush at opponents, to say nothing of its frigid jaws and thrashing tail.</p><p>If you''re reading this, that means either containment has failed or you''re really not where you ought to be.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/bosses/slizzurred-blizzard-lizard">Point Mongo</a>.</em></p>'
+  mobTier: neighborhood
+  level: 7
+  size: Large (5)
+  creatureType: Reptilian, Ice
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 11
+    max: 11
+  dr: 1
+  stats:
+    str:
+      value: 12
+    dex:
+      value: 14
+    con:
+      value: 10
+    int:
+      value: 5
+    cha:
+      value: 5
+items:
+  - _id: OCHFjBtoptmZ4SsQ
+    _key: '!actors.items!5W2ZfXq4v71ADKAH.OCHFjBtoptmZ4SsQ'
+    name: Spiked Slushie
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 2d4+3
+      damageType: ice
+      range: 10 ft cone
+      isArea: true
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On failing con check targets become shit faced. Will only use this at 5 Health bars and at 2 health bars.</p>
+  - _id: AajvO8IGb0EZrG42
+    _key: '!actors.items!5W2ZfXq4v71ADKAH.AajvO8IGb0EZrG42'
+    name: Frosted Tail Flail
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 2d6+3
+      damageType: bludgeoning
+      range: 5 ft arc around self
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On major fail or worse suffer Take Down.</p>
+  - _id: LRJtLwTmc25ykHlu
+    _key: '!actors.items!5W2ZfXq4v71ADKAH.LRJtLwTmc25ykHlu'
+    name: Icy Bite
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 2d6+3
+      damageType: piercing
+      range: Melee
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>Deals an additional d6 ice damage on major failure or worse.</p>
+prototypeToken:
+  name: Slizzurred Blizzard Lizard
+  actorLink: false
+flags:
+  point-mongo:
+    id: 2249
+    category: bosses
+    slug: slizzurred-blizzard-lizard
+    url: https://pointmongo.com/browse/bosses/slizzurred-blizzard-lizard
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9899509Z'
+    needsRestat: false
+    missingFields: []

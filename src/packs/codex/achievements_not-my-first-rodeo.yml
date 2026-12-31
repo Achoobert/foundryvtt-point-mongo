@@ -1,0 +1,23 @@
+_id: 3waMbFS7yVRGY5NI
+_key: '!journal!3waMbFS7yVRGY5NI'
+name: Not my first rodeo
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: HnkDjTWU0h4HoqQt
+    _key: '!journal.pages!3waMbFS7yVRGY5NI.HnkDjTWU0h4HoqQt'
+    name: Not my first rodeo
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you enter the dungeon already knowing how to handle yourself in a fight.</em></p><p>You obviously know how to handle yourself in a fight, unlike most of these soft monkeys. Just don''t get cocky. Or do, it''s fun to watch cocky people die horribly.</p><p>Reward: a bronze Rambo box</p><p>Typically awarded to a party member who entered the dungeon with significant combat skills.</p><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/achievements/not-my-first-rodeo">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2259
+    category: achievements
+    slug: not-my-first-rodeo
+    url: https://pointmongo.com/browse/achievements/not-my-first-rodeo
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2921506Z'
+    needsRestat: false
+    missingFields: []

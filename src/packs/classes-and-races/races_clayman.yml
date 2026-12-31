@@ -1,0 +1,23 @@
+_id: FrT3Daobrj7qBFfA
+_key: '!items!FrT3Daobrj7qBFfA'
+name: Clayman
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>Living lumps of clay that shrug off blades, bludgeons and points alike and can slowly sculpt themselves into new shapes, though always obviously clay.</em></p><p>The claymen are a race of asexual animated lumps of clay. So, really, they''re neither men nor women. In their natural state they look like an amorphous, earth-toned lump. But usually they assume some sort of humanoid form for convenience. They are quite hardy folk and are resistant to mechanical forms of damage.</p><p>Given their clay-based structure, they can change shape. However, this is only limited to their actual mass and does not include any armor or items they have equipped. The process is slow, as shaping clay takes time, but they can assume pretty much any form given time. Will these forms look different? Yes. But they''ll also look like they''re made of clay, so don''t expect to be fooling many people.</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Prerequisites</th><td>30 constitution minimum after buildout</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 constitution</li><li>-4 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Endurance skill</li><li>+2 dirt clod spell</li></ul><p><strong>Benefits</strong></p><ul><li>resist bludgeoning damage <em>(major)</em></li><li>resist slashing damage <em>(major)</em></li><li>resist piercing damage <em>(major)</em></li><li>Semisolid form - you can slowly sculpt yourself into different shapes. These shapes always appear to be made of the same color clay as your body and are limited by your mass. <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>kiln-cooked - when hit with fire damage reduce your move/step 10 ft for 1 round. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/races/clayman">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: 30 constitution minimum after buildout
+  isEarthBased: false
+  isAlien: false
+flags:
+  point-mongo:
+    id: 2237
+    category: races
+    slug: clayman
+    url: https://pointmongo.com/browse/races/clayman
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9298203Z'
+    needsRestat: false
+    missingFields: []

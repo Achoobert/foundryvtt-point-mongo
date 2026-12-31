@@ -1,0 +1,23 @@
+_id: 10MZo4WTqD77PDQs
+_key: '!journal!10MZo4WTqD77PDQs'
+name: Personality Hire
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: BPIkgXEf0YL21oeW
+    _key: '!journal.pages!10MZo4WTqD77PDQs.BPIkgXEf0YL21oeW'
+    name: Personality Hire
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you enter the dungeon as the least useful member of your party.</em></p><p>Your party must sure like your personality, because you obviously don''t bring any real skills to the team. Maybe this will build some resentment.</p><p>Reward: a platinum dead weight box</p><p>Awarded for being the least useful party member when entering the dungeon.</p><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/achievements/personality-hire">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2257
+    category: achievements
+    slug: personality-hire
+    url: https://pointmongo.com/browse/achievements/personality-hire
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2899079Z'
+    needsRestat: false
+    missingFields: []

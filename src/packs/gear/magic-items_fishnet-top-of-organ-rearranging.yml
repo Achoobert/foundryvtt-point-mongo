@@ -1,0 +1,19 @@
+_id: 5xfhBTcccJEX6wFT
+_key: '!items!5xfhBTcccJEX6wFT'
+name: Fishnet Top of Organ Rearranging
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A fishnet top that shuffles your organs out of the way of piercing attacks and knits your wounds back up, as long as you leave it on show.</em></p><p>It may be a top, but we all know you''re the bottom.</p><p>While wearing this fishnet top (and not covering it up!) your internal organs will move to avoid the worst damage of piercing attacks. Your wounds also heal quickly thanks to the regeneration skill.</p><p>Perfect for Daddy''s favorite little pin-cushion.</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Shirt</td></tr><tr><th>Tier</th><td>Legendary</td></tr><tr><th>DR</th><td>1</td></tr><tr><th>Limitations</th><td>Cannot cover it up (capes &amp; cloaks are ok though)</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Resistant to piercing damage</li><li>Constitution +3</li><li>Regeneration skill 5</li></ul><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/magic-items/fishnet-top-of-organ-rearranging">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2253
+    category: magic-items
+    slug: fishnet-top-of-organ-rearranging
+    url: https://pointmongo.com/browse/magic-items/fishnet-top-of-organ-rearranging
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.25751Z'
+    needsRestat: false
+    missingFields: []

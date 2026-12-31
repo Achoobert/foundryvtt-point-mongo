@@ -1,0 +1,24 @@
+_id: EkMcHI7AiMGnBkro
+_key: '!items!EkMcHI7AiMGnBkro'
+name: Arcade Game Hero
+type: class
+img: https://pointmongo.com/img/entries/classes-arcade-game-hero.jpg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Monk/Fighter class for gamers that turns old arcade habits into dungeon skills: stomping, wall-climbing, and a Prize Block that might give you a hammer, a star, or stale bread.</em></p><p>"So you''re a *gAmEr* wow. Fat lot of good that''s going to do you in the dungeon, so how about this, I''ve curated you something to put those *GaMiNg* skills to test. See if you can hack it scrub."</p><table><tbody><tr><th>Prerequisites</th><td>Gamer background</td></tr><tr><th>Bonus box</th><td>Silver earth box</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 Str</li><li>+3 Cha</li></ul><p><strong>Benefits</strong></p><ul><li>+1 to arcade hero skills: hand to hand, hammer, throwing, jumping, Stomping <em>(extreme)</em></li><li>gain the cockroach skill <em>(extreme)</em></li><li>gain climb movement, which automatically lets you stick to walls and ceilings. <em>(major)</em></li><li>manager benefit <em>(major)</em></li><li>ability to heal one health bar per kill with either a hammer, boomerang, or stomp kill. <em>(moderate)</em></li><li>resistance to fall damage <em>(moderate)</em></li><li>*Prize Block* ( 5 uses per LR) once per turn *optionally* roll a d6 and win a prize (a temporary one) could be a buff, a weapon, or just stale bread. 1. Stale mana toast - one bar of mana (immediate use) 2. A boomerang does 1d4 + str mod critical hit does an additional d4 + str mod on return (last until another use of prize block) 3.  Bubble shield - a 3x3 protective bubble expands following you, allies can pass through, but enemies cannot, +3 DR before popping. (Lasts 3 turns or 3 mins) 4. Prize Mushroom - +1d4 to your health bar (immediate use) 5. Power Hammer - 1d8 + str mod bludgeoning damage, on critical hit add 1d4 Force and do knockback (lasts until another use of prize block) 6. Speed Star - grants advantage on Evade checks and +5 step (lasts for 2 turns) <em>(epic)</em></li><li>All skills can be raised to Rank 20 <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>is restricted to using no weapons or weapons provided by *prize block* <em>(2 pt)</em></li><li>con stat locked at 10 <em>(3 pt)</em></li></ul><hr><p><em>Source: Community submission — Y0URM4J15TY. From <a href="https://pointmongo.com/browse/classes/arcade-game-hero">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Monk
+    - fighter
+  prerequisites: Gamer background
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2263
+    category: classes
+    slug: arcade-game-hero
+    url: https://pointmongo.com/browse/classes/arcade-game-hero
+    source: Community submission — Y0URM4J15TY
+    tags: []
+    updatedAt: '2026-12-31T05:45:23.9743789Z'
+    needsRestat: false
+    missingFields: []

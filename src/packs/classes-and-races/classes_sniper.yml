@@ -1,0 +1,24 @@
+_id: mK7SwwwDy7vCtm4g
+_key: '!items!mK7SwwwDy7vCtm4g'
+name: Sniper
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Fighter/Ranger class for the patient killers who prefer the enemy never sees them coming, with one weapon pushed toward Rank 20 and a once-a-day long shot.</em></p><p>The annals of warfare throughout space and time are filled with great heroes. Those who waded into the frenzy of battle and mounted bold offenses or desperate defenses, generals who led their armies against improbable odds, indomitable warriors. Then there are the pussies who sit back and shoot at their enemies from afar.</p><p>Invariably the most celebrated cadre of these ranged specialists is the sniper. Despite their obvious cowardice, they have generated their own weird hero culture built around the notion that it is not only smarter to wage war their way, but that it''s also somehow cool to kill some poor bastard from so far away he never knew his time was up.</p><p>If you''re afraid of losing blood and don''t mind being remembered across the universe as a huge wuss, this class is for you. Otherwise I suggest growing a pair and choosing something else.</p><table><tbody><tr><th>Prerequisites</th><td>Rank 5 Aiming skill</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+6 dexterity</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+5 in one ranged weapon skill</li><li>+3 Precision spell</li><li>+2 Aiming skill</li></ul><p><strong>Benefits</strong></p><ul><li>add one to advancement checks for your chosen ranged weapon skill <em>(minor)</em></li><li>Long shot - once per day you can make an attack at double your ranged weapon''s max range with no disadvantage. <em>(moderate)</em></li><li>Chosen ranged weapon skill can be raised to Rank 20 <em>(minor)</em></li><li>aiming can be raised to Rank 20 <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>melee weapons deal d4 less damage <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/sniper">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Fighter
+    - Ranger
+  prerequisites: Rank 5 Aiming skill
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 2242
+    category: classes
+    slug: sniper
+    url: https://pointmongo.com/browse/classes/sniper
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9687273Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: XrZfiLBrMY980H5l
+_key: '!journal!XrZfiLBrMY980H5l'
+name: Medjed
+folder: EC7wotocfEVDG1Mx
+pages:
+  - _id: MCHkqiohGtG4ZNbY
+    _key: '!journal.pages!XrZfiLBrMY980H5l.MCHkqiohGtG4ZNbY'
+    name: Medjed
+    type: text
+    text:
+      format: 1
+      content: '<p><em>The Smiter: an Egyptian god of the dead who looks like a kid in a bedsheet ghost costume and fires very real lasers from his goofy eyes.</em></p><p>The book of the dead speaks of the god Medjed, his true form never seen, blasting lasers out of his eyes, and fire from his mouth, while hidden under his cloak of invisibility. Medjed is a member of Osiris''s court of the dead, acting as his protector.</p><p>Ok, Imma cut this dignified crap, this guy looks like a 5 year old dressed up as a ghost for his first Halloween, with a “invisibility cloak” that looks like a bedsheet, and super goofy eyes, this guy looks more like a scrapped pac man design than a god. Don’t say that to his face though, cause what I said about those lasers was deadly serious, and to be honest, you could do a lot worse than worshipping him.</p><table><tbody><tr><th>title</th><td>The Smiter</td></tr><tr><th>temple</th><td>Smiteville</td></tr><tr><th>highCleric</th><td>Blinky</td></tr><tr><th>offering</th><td>A jar of oil lit by a spell that deals force damage</td></tr><tr><th>rival</th><td>Hapi</td></tr><tr><th>sponsor</th><td>Operatic Collective</td></tr><tr><th>skills</th><td>["Magic Missile","Solsplash"]</td></tr><tr><th>stat</th><td>Constitution</td></tr><tr><th>symbol</th><td>Cloak of Invisibility</td></tr><tr><th>acolyte</th><td>["All acolytes of Medjed are gifted a special cloak of invisibility. Once per day, you may activate the cloak, and for 5 minutes, while you are wrapped in the cloak, gain the invisible buff. This buff does not work in combat.","All force or holy damage spell attacks deal +floor damage"]</td></tr><tr><th>devotee</th><td>["The invisibility buff lasts for 10 minutes, and does work in combat.","Once per day, when you cast a spell that does force damage, cast it again for free, no action, no mana.","You may choose to add constitution to the damage dealt by a spell that does force or holy damage instead of adding your intelligence or charisma"]</td></tr><tr><th>zealot</th><td>["The invisibility buff lasts for 20 minutes","Once per day, cast a rank 20 magic Missile or solsplash spell","Rank 10 double tap skill. If you already have rank 10 double tap, +2 double tap skill"]</td></tr></tbody></table><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/deities/medjed">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2248
+    category: deities
+    slug: medjed
+    url: https://pointmongo.com/browse/deities/medjed
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9876632Z'
+    needsRestat: false
+    missingFields: []

@@ -5,10 +5,10 @@ type: spell
 img: icons/svg/explosion.svg
 folder: YWvCHgnBVolBDj0q
 system:
-  description: '<p><strong>Missing:</strong> range</p><p><em>Marks every portal nearby on your map, from personal spaces to club entrances. Governed by Intelligence.</em></p><p>You are able to triangulate the location of all portals within 10xINT meters of your location. They become marked on your map. Other than the location, no additional information is offered.</p><p>Portals include fun things like entries to personal spaces, entries to tutorial guilds, entries to Desperado Club and Club Vanquisher, etc.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/find-portal">Point Mongo</a>.</em></p>'
+  description: '<p><em>Marks every portal nearby on your map, from personal spaces to club entrances. Governed by Intelligence.</em></p><p>You are able to triangulate the location of all portals within 10xINT meters of your location. They become marked on your map. Other than the location, no additional information is offered.</p><p>Portals include fun things like entries to personal spaces, entries to tutorial guilds, entries to Desperado Club and Club Vanquisher, etc.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/find-portal">Point Mongo</a>.</em></p>'
   governingStat: int
   manaCost: 30
-  range: ''
+  range: 10x INT meters
   duration: Instant
   cooldown: 4 hours
   isPassive: true
@@ -27,10 +27,10 @@ system:
       description: <p>Labels the portals on your map (IE Entrance to Desperado Club)</p>
     - id: EFkZilaALx6fWskY
       rankThreshold: 10
-      description: <p>Expand range to 20 x INT meters</p>
+      description: <p>Expand range to 20x INT meters</p>
     - id: 31vzE6VlrfgKJMvd
       rankThreshold: 15
-      description: <p>See when the portal was last used. Extend range to 50 x INT meters</p>
+      description: <p>See when the portal was last used. Extend range to 50x INT meters</p>
 flags:
   point-mongo:
     id: 1436
@@ -39,7 +39,6 @@ flags:
     url: https://pointmongo.com/browse/spells/find-portal
     source: Community submission — Blankgood
     tags: []
-    updatedAt: '2026-11-30T18:00:09.5145331Z'
+    updatedAt: '2026-12-31T05:27:53.1544883Z'
     needsRestat: false
-    missingFields:
-      - range
+    missingFields: []

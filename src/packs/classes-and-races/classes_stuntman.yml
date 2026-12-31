@@ -1,0 +1,25 @@
+_id: E6SRpcxooERsoiSE
+_key: '!items!E6SRpcxooERsoiSE'
+name: Stuntman
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Rogue/Fighter/Barbarian class for the people who take the hits so the stars don''t, built to survive falls and traps while someone else takes the credit.</em></p><p>When actors are the cowards that they tend to be when shooting a dangerous scene, or a high action sequence, the stuntmen are called in. Trained for action, and special skills, stuntmen must also adapt their style on the fly, to fit whatever role the actor is too cowardly to play. Surviving on adrenaline, acrobatics, and calculated risks, and almost always overshadowed by the more popular actors they save the asses of,  stuntmen have a skill set which is almost perfectly catered to the dungeon, complete with a glory hogging party member.</p><table><tbody><tr><th>DR</th><td>1</td></tr><tr><th>Prerequisites</th><td>One member of your party must have at least 2 more popularity than you, and you must have at least one popularity.</td></tr><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+2 cha</li><li>+5 dex</li><li>+4 con</li><li>-2 intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 catcher Skill</li><li>+3 character actor skill</li></ul><p><strong>Benefits</strong></p><ul><li>The Manager Benefit <em>(major)</em></li><li>The first rank in the character actor skill costs 2 extra build points. Ignore this if you aren’t calculating the point costs. <em>(moderate)</em></li><li>Resistance to damage dealt by the environment (falling, drowning, traps, etc) <em>(moderate)</em></li></ul><p><strong>Detriments</strong></p><ul><li>When choosing classes for the character actor skill, you may only choose classes that have at least one part of the following classes: Barbarian, Fighter, Rogue, Monk <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/classes/stuntman">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Rogue
+    - Fighter
+    - Barbarian
+  prerequisites: One member of your party must have at least 2 more popularity than you, and you must have at least one popularity.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2241
+    category: classes
+    slug: stuntman
+    url: https://pointmongo.com/browse/classes/stuntman
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9677067Z'
+    needsRestat: false
+    missingFields: []

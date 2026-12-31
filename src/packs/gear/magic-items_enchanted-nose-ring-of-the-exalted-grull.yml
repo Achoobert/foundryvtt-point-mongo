@@ -1,0 +1,19 @@
+_id: 0rxyef6P023AVfSL
+_key: '!items!0rxyef6P023AVfSL'
+name: Enchanted Nose Ring of the Exalted Grull
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>An unreasonably large orcish nose ring modeled on Grull''s own, never wiped clean, that turns your headbutts holy and might just summon the god himself.</em></p><p>This item is an unreasonable large nose ring of orcish steel, resembling the nose ring worn by the god Grull himself. And no, we didn’t wipe it clean before we gave it to you, here’s a complimentary tissue.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Celestial</td></tr><tr><th>Limitations</th><td>All piercings must be manually affixed the first time they are equipped.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>+5 Noggin Knocker skill</li><li>+5 Skull cracker Skill</li><li>+10% con</li><li>+10% str</li><li>Hitting adherents of Grull with noggin knocker attacks while wearing this nose ring has a cumulative 1.5% chance of summoning the god himself. And while worshipping the god Grull, the con and str bonuses are increased to +15%.</li></ul><hr><p><em>Source: Community submission — Otto Stockton. From <a href="https://pointmongo.com/browse/magic-items/enchanted-nose-ring-of-the-exalted-grull">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2239
+    category: magic-items
+    slug: enchanted-nose-ring-of-the-exalted-grull
+    url: https://pointmongo.com/browse/magic-items/enchanted-nose-ring-of-the-exalted-grull
+    source: Community submission — Otto Stockton
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9338977Z'
+    needsRestat: false
+    missingFields: []

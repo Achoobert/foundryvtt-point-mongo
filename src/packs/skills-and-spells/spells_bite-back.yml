@@ -1,0 +1,42 @@
+_id: uWqZvW03gmiqDIEt
+_key: '!items!uWqZvW03gmiqDIEt'
+name: Bite Back
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Wrap yourself in a ravenous maw that bites back, returning half of a melee hit to whoever landed it.</em></p><p>Surround yourself with a ravenous maw of protection that deals 50% of damage received from a single melee attack back to the attacker as piercing damage.</p><table><tbody><tr><th>AI favor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/bite-back">Point Mongo</a>.</em></p>'
+  governingStat: con
+  manaCost: 6
+  range: Self
+  duration: Instant
+  cooldown: 30 seconds
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: piercing
+  upgrades:
+    - id: 6SDNiEGIktyH6H99
+      rankThreshold: 5
+      description: <p>The spell reflects 50% of damage taken to each attacker for 1 round of combat.</p>
+    - id: 50s0JlDXdhVCJPTX
+      rankThreshold: 10
+      description: <p>If an attacker is killed by Bite Back, refund the mana cost and reset the cooldown.</p>
+    - id: vRxkiTUeAMF2hFHR
+      rankThreshold: 15
+      description: <p>Deal 100% of damage back to attackers and ignore up to [1/2 CON rounded down] damage resistance.</p>
+flags:
+  point-mongo:
+    id: 2252
+    category: spells
+    slug: bite-back
+    url: https://pointmongo.com/browse/spells/bite-back
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.0915241Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 2EjPzHsmtlGcT4Ws
+_key: '!journal!2EjPzHsmtlGcT4Ws'
+name: Doom Scrolling
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: CdwoOJnA5mDDnk52
+    _key: '!journal.pages!2EjPzHsmtlGcT4Ws.CdwoOJnA5mDDnk52'
+    name: Doom Scrolling
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you kill multiple mobs with a scroll.</em></p><p>You killed multiple mobs with a scroll</p><hr><p><em>Source: Community submission — Frictorious. From <a href="https://pointmongo.com/browse/achievements/doom-scrolling">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2256
+    category: achievements
+    slug: doom-scrolling
+    url: https://pointmongo.com/browse/achievements/doom-scrolling
+    source: Community submission — Frictorious
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2887505Z'
+    needsRestat: false
+    missingFields: []

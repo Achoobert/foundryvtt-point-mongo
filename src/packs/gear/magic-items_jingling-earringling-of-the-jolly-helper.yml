@@ -1,0 +1,19 @@
+_id: 5LslGnEHYxO6Pknq
+_key: '!items!5LslGnEHYxO6Pknq'
+name: Jingling Earringling of the Jolly Helper
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A matched pair of bronze jingle-bell earrings that make you a better helper and a much worse sneak, and remind everyone how insufferable you are.</em></p><p>These earrings are annoying as fuck. They consist of a little round bell, bronze in coloration, affixed to a simple hoop earring. They jingle when you move, making stealth next to impossible and reminding everyone around you how insufferable you are.</p><p>Warning: piercings must be manually affixed the first time they are equipped.</p><table><tbody><tr><th>Slot</th><td>Accessory</td></tr><tr><th>Type</th><td>Piercing</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Limitations</th><td>Matched pair - must wear both earrings to receive its benefits.</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Helping Hand benefit - Intervene lets you roll 2d4 instead of 1d6</li><li>+3 fabricate skill</li><li>+3 heal others spell</li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/magic-items/jingling-earringling-of-the-jolly-helper">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2238
+    category: magic-items
+    slug: jingling-earringling-of-the-jolly-helper
+    url: https://pointmongo.com/browse/magic-items/jingling-earringling-of-the-jolly-helper
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2026-12-30T22:41:44.9329486Z'
+    needsRestat: false
+    missingFields: []

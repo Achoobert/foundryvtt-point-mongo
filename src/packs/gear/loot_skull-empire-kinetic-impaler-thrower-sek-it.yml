@@ -1,0 +1,19 @@
+_id: qHmi4ggxOZtgLuHX
+_key: '!items!qHmi4ggxOZtgLuHX'
+name: Skull Empire Kinetic Impaler Thrower [SEK-IT]
+type: item
+img: https://pointmongo.com/img/entries/loot-skull-empire-kinetic-impaler-thrower-sek-it.jpg
+folder: DQe5zLLcJ9ViGbgq
+system:
+  description: '<p><em>The orcish military''s standard sidearm, a knife and a 1911 rolled into one: a belt-fed impaler pistol with a meat-tenderizer hammer in the grip.</em></p><p>This weapon is not just standard issue in the skull empire, this weapon is standard issue amongst all orcish military, this is the equivalent of both your standard earth military k bar and Colt 1911 wrapped into one, it''s a powerful sidearm with a belt-fed magazine firing patented skull empire impaler rounds, and it sports a heavy grip with a meat tenderizer like Hammer base.</p><table><tbody><tr><th>Slot</th><td>Hands/Holding</td></tr><tr><th>Type</th><td>Handgun</td></tr><tr><th>Tier</th><td>Gold</td></tr><tr><th>Weapon skill</th><td>Handgun</td></tr><tr><th>Damage type</th><td>Piercing</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Shot: 1d8 Piercing + DEX</li><li>Bash: AI Favor: 1/ Dmg: 1d4 bludgeoning + STR Range: 60ft/120ft</li></ul><hr><p><em>Source: Community submission — Y0URM4J15TY. From <a href="https://pointmongo.com/browse/loot/skull-empire-kinetic-impaler-thrower-sek-it">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2251
+    category: loot
+    slug: skull-empire-kinetic-impaler-thrower-sek-it
+    url: https://pointmongo.com/browse/loot/skull-empire-kinetic-impaler-thrower-sek-it
+    source: Community submission — Y0URM4J15TY
+    tags: []
+    updatedAt: '2026-12-31T05:27:53.2415513Z'
+    needsRestat: false
+    missingFields: []
