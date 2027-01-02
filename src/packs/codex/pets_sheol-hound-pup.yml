@@ -1,0 +1,23 @@
+_id: Zzpkl94W1p3pVjMK
+_key: '!journal!Zzpkl94W1p3pVjMK'
+name: Sheol Hound Pup
+folder: mBT13Qr2Ij2CrxNP
+pages:
+  - _id: Q8b9Y2GIESD77DMK
+    _key: '!journal.pages!Zzpkl94W1p3pVjMK.Q8b9Y2GIESD77DMK'
+    name: Sheol Hound Pup
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A Sheol Hound puppy without the killer instinct, fireproof and adorable, that grows into a fire-breathing dungeon pet if you bond it young.</em></p><p>These adorable little hellspawn are a Dungeon Crawler world variation on the traditional Hell Hound.  They are modeled after the Earth-based Cavapoo, with smoldering, curly coats, and big adorb-able demonic eyes.  Sheol Hound Pups lack the killer instinct nature that has been bred into the adults of the breed.  Sheol Hound Pets are Pet Class Mobs, and if properly bonded and trained, the pups can become loyal Dungeon pets.</p><table><tbody><tr><th>infantSize</th><td>1</td></tr><tr><th>adultSize</th><td>3</td></tr><tr><th>role</th><td>Aggressive</td></tr><tr><th>origin</th><td>Dungeon-born</td></tr><tr><th>abilities</th><td>["Resistance: Fire"]</td></tr><tr><th>attacks</th><td>[{"name":"Claw","as":"Slice","damageType":"Slashing","notes":"On an Evade major fail or worse, the target gains the Take Down Debuff"},{"name":"Bite","as":"Bite","damageType":"Piercing"},{"name":"Claw Rake","as":"Back Claw","damageType":"Slashing"}]</td></tr><tr><th>level15</th><td>At Level 15 the Sheol Hound gains access to its breath weapon: Sheol Dog Breath:  Rank 1: 1d4+ INT Fire damage (As per Fire Fingers Spell: CRB Page: 205)</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/pets/sheol-hound-pup">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2276
+    category: pets
+    slug: sheol-hound-pup
+    url: https://pointmongo.com/browse/pets/sheol-hound-pup
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4919577Z'
+    needsRestat: false
+    missingFields: []

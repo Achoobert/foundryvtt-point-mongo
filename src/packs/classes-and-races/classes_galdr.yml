@@ -1,0 +1,25 @@
+_id: HQKfH3RC1js2brAN
+_key: '!items!HQKfH3RC1js2brAN'
+name: Galdr
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Bard/Druid/Mage class of old-magic singers whose incantations shatter minds and bodies, and whose songs can be raised all the way to Rank 20.</em></p><p>The Galdr are practitioners of old magic, channeling the powers of the arcane and nature through incantation and song. While the term has been associated with witchcraft in general, this neglects the long history of ritual magic that surrounds the tradition of galdr.  Galdr, in its historical context, was rooted in the power of words to change the physical world through rhythm to weave enchantments, curses, and wards. They were respected among their people, and for good reason.</p><p>The galdr bring their voice to bear in combat with terrible effect, shattering their enemies'' minds and bodies and bolstering their allies with haunting songs.</p><table><tbody><tr><th>Bonus box</th><td>Silver Earth Box</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+3 dexterity</li><li>+4 intelligence</li><li>+4 charisma</li><li>-3 strength</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Chant of Seasons</li><li>+2 performance skill</li><li>+2 Shout spell</li><li>+2 Lore skill</li></ul><p><strong>Benefits</strong></p><ul><li>you may add your CHA mod to INT mod for determining damage dealt by sonic effects and songs. <em>(moderate)</em></li><li>select up to six channeled song skills/spells to be unlocked for progression to level 20 <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>vulnerability to psychic damage <em>(1 pt)</em></li><li>+1 mana cost for spells not preferred by bards, druids, or mages <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/galdr">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Bard
+    - Druid
+    - Mage
+  prerequisites: ''
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2265
+    category: classes
+    slug: galdr
+    url: https://pointmongo.com/browse/classes/galdr
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.3201183Z'
+    needsRestat: false
+    missingFields: []

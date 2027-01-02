@@ -1,0 +1,60 @@
+_id: P5tcg3MIuELPRrAl
+_key: '!actors!P5tcg3MIuELPRrAl'
+name: 'Handsome Gary - GaryV Crawler #449,477 - The Track Suit Mafia'
+type: mob
+img: icons/svg/mystery-man.svg
+folder: qiYCTsz5olch4hb3
+system:
+  biography: '<p><em>The face of the Track Suit Mafia: a little past his prime but still a handsome fella, if you''re into hair cream, swinging a seven iron.</em></p><p>"Handsome Gary" is the moniker of Gary Vittreuveo - GaryV Crawler #449, 477.  A middle aged  Italian Canadian who may, or may not be connected, Gary entered the World Dungeon with his cousins "Fat Tony", and "Slick Vinny".  Each of the trio is dressed in matching blue Tom Ford designer tracksuits.  Together they have named their party The Track Suit Mafia.  Which they think is funny.  Why were they outside together when the Collapse happened?  "Forgettabout it." is their standard response.  Gary is the face of the operation.  Standing 5''7" tall, and weighing 170lbs, he may be a little past his prime, but he''s still a handsome fella, if you''re into brill creme.</p><p>Early on Floor 1, Handsome Gary carries a seven iron that he brought with him into the Dungeon.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/npcs/handsome-gary-garyv-crawler-449-477-the-track-suit-mafia">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 1
+  size: Medium (4)
+  creatureType: Human
+  move: '20'
+  hbSlotsOverride: 10
+  hb:
+    value: 10
+    max: 10
+  dr: 1
+  stats:
+    str:
+      value: 3
+    dex:
+      value: 3
+    con:
+      value: 2
+    int:
+      value: 3
+    cha:
+      value: 5
+items:
+  - _id: kd6r1fa4ehh4qMwp
+    _key: '!actors.items!P5tcg3MIuELPRrAl.kd6r1fa4ehh4qMwp'
+    name: 7 Iron
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: 12+F
+      damage: 1d4+2
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: 'Handsome Gary - GaryV Crawler #449,477 - The Track Suit Mafia'
+  actorLink: false
+flags:
+  point-mongo:
+    id: 2285
+    category: npcs
+    slug: handsome-gary-garyv-crawler-449-477-the-track-suit-mafia
+    url: https://pointmongo.com/browse/npcs/handsome-gary-garyv-crawler-449-477-the-track-suit-mafia
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2027-01-02T06:33:08.8604556Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,92 @@
+_id: Wsln8UspQouatO9a
+_key: '!actors!Wsln8UspQouatO9a'
+name: Sheol Hound
+type: mob
+img: icons/svg/mystery-man.svg
+folder: a9wZjOqXM73faWwf
+system:
+  biography: '<p><em>A hellhound bred from a Cavapoo: smoldering curls, big demonic eyes, and a Sheol master who trained it to treat crawlers as chew toys.</em></p><p>These savage, yet adorable little hellspawn are a Dungeon Crawler World variation on the traditional Hell Hound.  They are modeled after the Earth-based Cavapoo, with smoldering curly coats, and big, expressive demonic eyes.  They are bred strictly as guard &amp; attack animals by their Sheol masters.  Crawlers are their favourite chew toy.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/mobs/sheol-hound">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 4
+  size: Petite (3)
+  creatureType: Animal
+  move: '20'
+  hbSlotsOverride: null
+  hb:
+    value: 4
+    max: 4
+  dr: 1
+  stats:
+    str:
+      value: 2
+    dex:
+      value: 4
+    con:
+      value: 5
+    int:
+      value: 3
+    cha:
+      value: 3
+items:
+  - _id: W6liQhb33Pn2DwR1
+    _key: '!actors.items!Wsln8UspQouatO9a.W6liQhb33Pn2DwR1'
+    name: Bite
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: ''
+      damage: 1d6+1
+      damageType: piercing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+  - _id: WGQk3bjEUGSGIICo
+    _key: '!actors.items!Wsln8UspQouatO9a.WGQk3bjEUGSGIICo'
+    name: Claw
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 2000
+    system:
+      toHit: ''
+      damage: 1d4+1
+      damageType: slashing
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On a Evade major fail or worse, the Crawler gains the Take Down Debuff</p>
+  - _id: gaILsELAvC277YTm
+    _key: '!actors.items!Wsln8UspQouatO9a.gaILsELAvC277YTm'
+    name: Sheol Hound - Dog Breath
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 3000
+    system:
+      toHit: ''
+      damage: 1d10+F
+      damageType: fire
+      range: 10ft cone
+      isArea: true
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: <p>On a Evade major fail or worse, the crawler gains the Burned Debuff</p>
+prototypeToken:
+  name: Sheol Hound
+  actorLink: false
+flags:
+  point-mongo:
+    id: 2275
+    category: mobs
+    slug: sheol-hound
+    url: https://pointmongo.com/browse/mobs/sheol-hound
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4862809Z'
+    needsRestat: false
+    missingFields: []

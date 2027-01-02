@@ -1,0 +1,23 @@
+_id: w3EHkPsO23LxTQ12
+_key: '!journal!w3EHkPsO23LxTQ12'
+name: U Can't Touch This
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: mcvBpmbaLBQZQxUr
+    _key: '!journal.pages!w3EHkPsO23LxTQ12.mcvBpmbaLBQZQxUr'
+    name: U Can't Touch This
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you successfully Evade an enemy''s attack for the first time.</em></p><p>Triggered when you successfully Evade an enemy''s attack for the first time.</p><p>MC Hammer would be proud.</p><p>Reward: Bronze Adventurer''s Box</p><hr><p><em>Source: Community submission — SuperBob. From <a href="https://pointmongo.com/browse/achievements/u-can-t-touch-this">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2272
+    category: achievements
+    slug: u-can-t-touch-this
+    url: https://pointmongo.com/browse/achievements/u-can-t-touch-this
+    source: Community submission — SuperBob
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4735248Z'
+    needsRestat: false
+    missingFields: []

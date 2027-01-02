@@ -1,0 +1,24 @@
+_id: yG4uZ6r1IdbtrfEI
+_key: '!items!yG4uZ6r1IdbtrfEI'
+name: Psychic Vampire
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><strong>Missing:</strong> benefits</p><p><em>That one person who clears a room by walking into it, brilliant, tireless and insufferable, who literally feeds on everyone else''s boredom.</em></p><p>An absolute, positive blight on society, you could talk someone into anything else in the world, just for the privilege of getting away from the conversation you two are having. While appearing indistinguishable from a human, with the exception of a soft glow at the edges of their irises, these people are the literal worst. Often found as tour guides, customer service representatives, IT professionals, and at least one guy in every club or workplace you''ve ever joined who clears out a room by walking into it, they survive and prosper for a reason. The reason you''ve suspected all along: they feed on your misery.</p><p>Psychic Vampires drain life from others by being absolutely, insufferably boring, tedious, or awkward. Their vibes are just ''off''. They are almost invariably annoyingly smart, and have amazing endurance for talking despite everyone clearly hating it. This comes with it a loss to a lot of social skills. But hey, at least they had a good time doing it, and really, isn''t that what matters most?</p><table><tbody><tr><th>Size</th><td>Medium (4)</td></tr><tr><th>Prerequisites</th><td>Charisma cannot be higher than 3 when arriving for race selection. Intelligence must be greater than 5 at race selection.</td></tr><tr><th>Build points</th><td>25</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+10 Intelligence</li><li>+2 Constitution</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Mind Tickle (using Int)</li><li>+3 Drain Lifeforce (as Drain Life)</li><li>+3 Bad Aura (as Bad Faith [Int])</li></ul><p><strong>Detriments</strong></p><ul><li>Maximum Charisma of 10. <em>(3 pt)</em></li><li>Disadvantage in all Social skill checks and stat checks, except when trying to stall, bore, or lie. <em>(1 pt)</em></li><li>Banned from the Desperado Club. Way too boring. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/races/psychic-vampire">Point Mongo</a>.</em></p>'
+  size: Medium (4)
+  prerequisites: Charisma cannot be higher than 3 when arriving for race selection. Intelligence must be greater than 5 at race selection.
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 2280
+    category: races
+    slug: psychic-vampire
+    url: https://pointmongo.com/browse/races/psychic-vampire
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.5069311Z'
+    needsRestat: false
+    missingFields:
+      - benefits

@@ -1,0 +1,23 @@
+_id: SRIqS7ZCXfCjguOC
+_key: '!items!SRIqS7ZCXfCjguOC'
+name: Vampire (Cursed Race)
+type: race
+img: icons/svg/statue.svg
+folder: Cw7mqeUD08x4nYV3
+system:
+  description: '<p><em>The race you catch rather than choose: drink vampire blood, rise as Undead three nights later, and trade the sun for gas form and a bite.</em></p><p>You won''t glitter, but yeah, you''re a vampire now. Strap in. This transformation stops your heart from beating naturally, turns your skin ice cold, your eyes red, and makes you cry blood. Oh, and you''re on a juice cleanse 30/7, good ol'' heart juice.</p><p>This race cannot be selected at creation, it is inflicted. When you consume the blood of a Vampire, you gain the Vampirism debuff. The debuff will cause you to rise again as a Vampire, an Undead type race, after three nights, or if you die of blood loss with this debuff active.</p><p>While this race maintains the general appearance of your former form, you lose all benefits (unless you bribe your DM), and now enjoy these ones! Yay! You also may not change races without a Divine cure, which will usually just revert you to your prior race.</p><p>More bad news: I hope you don''t like the sun! Or nice jewelry!</p><table><tbody><tr><th>Size</th><td>Per original race</td></tr><tr><th>Prerequisites</th><td>Cursed race, not available for selection.</td></tr><tr><th>Build points</th><td>25</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>None</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Regeneration</li><li>+5 Vampire Bite</li></ul><p><strong>Benefits</strong></p><ul><li>See in Total Darkness <em>(minor)</em></li><li>Vampires double their Jump distances. <em>(moderate)</em></li><li>Climb Movement. <em>(major)</em></li><li>Gas Form (Floor * a day, for up to Floor minutes per change). Allows Flight at 1/4th current Movement, and though technically not intangible, you can move through the tiniest gaps. You have Immunity to all Damage. You are also, however, restricted to only taking Move and Intimidate actions in this form. <em>(epic)</em></li><li>Vampiric Ascension: Instead of the normal Level Up process, immediately gain +1 to all stats, and an additional +1 to Intelligence. <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Vulnerable to Fire, Holy, and Piercing attacks using Silver or Wood <em>(2 pt)</em></li><li>Sunlight Weakness (1 Health Bar slot of damage per round exposed to direct sunlight) <em>(2 pt)</em></li><li>Banned from Club Vanquisher <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/races/vampire-cursed-race">Point Mongo</a>.</em></p>'
+  size: Per original race
+  prerequisites: Cursed race, not available for selection.
+  isEarthBased: true
+  isAlien: false
+flags:
+  point-mongo:
+    id: 2281
+    category: races
+    slug: vampire-cursed-race
+    url: https://pointmongo.com/browse/races/vampire-cursed-race
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.5080183Z'
+    needsRestat: false
+    missingFields: []

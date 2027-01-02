@@ -1,0 +1,23 @@
+_id: XHdiqqH48LUz2iPh
+_key: '!items!XHdiqqH48LUz2iPh'
+name: Deathbed Hellcat
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>An Arcanist class that turns a caster into a sniper: quadruple spell range, invisibility while perched, and the hat and ghillie suit to match.</em></p><p>Named for a devastatingly effective tank, it was known for its powerful cannon and mobility. You, too, will be powerfully mobile, and also a cannon. You will not, however, be a tank. This long range, sniper-like class is what would happen if you took a sniper and gave them Magic Missile. Death from on high. Run from the Deathbed Hellcat if you want to, but you''ll only die tired.</p><table><tbody><tr><th>Prerequisites</th><td>Possess an attack spell at rank 5 with at least 50 feet of range. The Spell Sniper! achievement.</td></tr><tr><th>Bonus box</th><td>Silver Earth Lootbox</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+5 Dexterity</li><li>+5 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+1 Magic Missile</li><li>+1 Lightning Bolt</li><li>+1 Fireball</li></ul><p><strong>Benefits</strong></p><ul><li>Sniper Nest: Able to become invisible while remaining almost completely still. <em>(major)</em></li><li>Spell Sniper: Quadruple your spell range for attack spells. For melee spells, they now have Reach of 20'', even if it barely makes sense. <em>(epic)</em></li><li>Deathbed Hellcat Boonie Hat <em>(extreme)</em></li><li>Deathbed Hellcat Ghillie Suit <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Spells Only: Unable to use any Attack skills. <em>(2 pt)</em></li><li>Mana cost +1 for any non-damage dealing spells. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/classes/deathbed-hellcat">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Arcanist
+  prerequisites: Possess an attack spell at rank 5 with at least 50 feet of range. The Spell Sniper! achievement.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2266
+    category: classes
+    slug: deathbed-hellcat
+    url: https://pointmongo.com/browse/classes/deathbed-hellcat
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.3785469Z'
+    needsRestat: false
+    missingFields: []

@@ -1,0 +1,23 @@
+_id: 9aGsyf1RZ9gWVcPm
+_key: '!journal!9aGsyf1RZ9gWVcPm'
+name: Vampirism Debuff
+folder: th0EqN4kb6te4jni
+pages:
+  - _id: jpMyHwc1MlLVOxK6
+    _key: '!journal.pages!9aGsyf1RZ9gWVcPm.jpMyHwc1MlLVOxK6'
+    name: Vampirism Debuff
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Drink vampire blood and spend three sleepless nights turning: then you''re Undead, immortal, allergic to sunlight and banned from Club Vanquisher.</em></p><p>This debuff is traditionally applied by ingesting vampire blood. While afflicted with the Vampirism debuff, the newly infected initially suffer Disadvantage on all rolls during the day, and Disadvantage on all social and mental rolls during the night. They cannot sleep, and may begin to accrue stacks of Fatigue.</p><p>After three evenings pass, the debuff has fully incubated. The victim''s race now reads as ''Vampire'' on user displays. They are immortal, considered Undead, and now require blood to live, and can no longer consume normal food.</p><p>Once a full Vampire, being exposed to direct sunlight inflicts 1 Health Bar slot of damage each round.</p><p>They gain Vulnerability to Fire and Holy attacks, and any Piercing attack using Silver or Wood.</p><p>All Vampires are Banned from Club Vanquisher. Those bitches hate things this cool.</p><p>There are buckets of cool things about it, though!</p><p>When you gain a level, you now immediately add stat points: one to each, and then an additional increase in Intelligence.</p><p>You can see in total darkness.</p><p>You gain a Climb movement.</p><p>Your jump is doubled in distance.</p><p>You gain one rank of Regeneration.</p><p>You gain five ranks of the Vampire Bite skill.</p><p>Vampires usually also receive some kind of special and creepy power, such as raising other corpses, flight, hypnotism, increased sex appeal or charisma, or often various forms of shapeshifting.</p><p>Additionally, they now receive a permanent status that alternates between a buff and a debuff called Immortalized.</p><p>Lastly, if a vampire survives a Floor collapse, they gain an appropriate title. Examples previously have been ''Princess of Hell''.</p><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/buffs-debuffs/vampirism-debuff">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2278
+    category: buffs-debuffs
+    slug: vampirism-debuff
+    url: https://pointmongo.com/browse/buffs-debuffs/vampirism-debuff
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4968291Z'
+    needsRestat: false
+    missingFields: []

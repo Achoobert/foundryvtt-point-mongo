@@ -1,0 +1,23 @@
+_id: cYC5nM2rInuTjgXa
+_key: '!items!cYC5nM2rInuTjgXa'
+name: Glass Cannon
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>An Arcanist class for min-maxers with no sense of self-preservation: a burst of Constitution up front, then half-price spells and no more toughness ever.</em></p><p>It is usually strongly recommended to make yourself well-rounded to survive in the World Dungeon. After all, it''s going to test you in so many ways. Then again, I''m just the AI, who am I to tell you what to do? If you feel like your best chance of survival is just completely minmaxing with no sense of self-preservation, then I''m going to be here, cheering on your spectacular, awe-inspiring comeuppance like the protagonist in an after-school special.</p><p>For those who would see Gollum not as a cautionary tale but as a guy whose ring would look better on your finger, and thinks cutting off your hand and ripping out your eye to be a vessel of Vecna seems like an ideal retirement plan, we bring you: The Glass Cannon. After a small initial boost to sturdiness to make up for your long-term short-thinking, it makes your spellcasting good as hell.</p><p>Can''t wait to watch you burn bright and burn fast.</p><table><tbody><tr><th>Prerequisites</th><td>Intelligence 4 or higher, access to at least one Spell.</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+15 Constitution</li><li>+3 Intelligence</li></ul><p><strong>Benefits</strong></p><ul><li>Membership in the Dungeon Book of the Floor Club. <em>(moderate)</em></li><li>Advanced Placement: Roll with Advantage when making Advancement Checks for Spells. <em>(epic)</em></li><li>Half Mana cost of all spells, but cannot reduce a cost below 1. <em>(epic)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Cannot raise Constitution. <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/classes/glass-cannon">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Arcanist
+  prerequisites: Intelligence 4 or higher, access to at least one Spell.
+  isEarthBased: false
+flags:
+  point-mongo:
+    id: 2269
+    category: classes
+    slug: glass-cannon
+    url: https://pointmongo.com/browse/classes/glass-cannon
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.3821989Z'
+    needsRestat: false
+    missingFields: []

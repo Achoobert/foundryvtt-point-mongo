@@ -1,0 +1,42 @@
+_id: wQCjD0F21NVIHT4o
+_key: '!items!wQCjD0F21NVIHT4o'
+name: Entropic Shield
+type: spell
+img: icons/svg/explosion.svg
+folder: YWvCHgnBVolBDj0q
+system:
+  description: '<p><em>Throw an erratic swirling barrier around yourself or an ally that spoils the next ranged shot and blunts the next blow. Dexterity-based.</em></p><p>Summon an erratically swirling barrier around yourself or an ally. The next ranged attack against them this round is at disadvantage. The next melee attack against the target this round deals -d4 damage and they get +1 to their evade check.</p><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/spells/entropic-shield">Point Mongo</a>.</em></p>'
+  governingStat: dex
+  manaCost: 5
+  range: 30 ft
+  duration: Instant
+  cooldown: 30 seconds
+  isPassive: true
+  castingKeywords:
+    - passive
+  favoredClasses: []
+  baseDamage:
+    dice: ''
+    stat: ''
+    damageType: ''
+  upgrades:
+    - id: cO0v9ymVWhXb5Byy
+      rankThreshold: 5
+      description: <p>Shield lasts for one round, affecting all attacks against the target.</p>
+    - id: fYZBz3kvP0JBEGD9
+      rankThreshold: 10
+      description: <p>If a melee attack hits the target, that attack deals 1d4 less damage for the remainder of combat (non-stackable). Add d4 to Evade against melee attacks while shield is up.</p>
+    - id: 4qTwiAAmPluHdO2q
+      rankThreshold: 15
+      description: <p>Add caster's DEX mod to target's evade checks. Target takes 2d4+[caster's DEX] less damage from all sources while shield is up</p>
+flags:
+  point-mongo:
+    id: 2271
+    category: spells
+    slug: entropic-shield
+    url: https://pointmongo.com/browse/spells/entropic-shield
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4679839Z'
+    needsRestat: false
+    missingFields: []

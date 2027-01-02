@@ -1,0 +1,60 @@
+_id: OmHHPuxYCn1Ed61J
+_key: '!actors!OmHHPuxYCn1Ed61J'
+name: 'Fat Tony - TonyV Crawler #449,478 - The Track Suit Mafia'
+type: mob
+img: icons/svg/mystery-man.svg
+folder: qiYCTsz5olch4hb3
+system:
+  biography: '<p><em>The muscle of the Track Suit Mafia: a 340-pound Italian Canadian in a designer tracksuit who still knows how to take care of business with a tire iron.</em></p><p>"Fat Tony" is the moniker of Tony Vittreuveo - TonyV Crawler #449, 478.  A middle aged  Italian Canadian who may, or may not be connected, Tony entered the World Dungeon with his cousins "Handsome Gary", and "Slick Vinny".  Each of the trio is dressed in matching blue Tom Ford designer tracksuits.  Together they have named their party The Track Suit Mafia.  Which they think is funny.  Why were they outside together when the Collapse happened?  "Forgettabout it." is their standard response.  Tony is the muscle of the operation.  Standing 5''9" tall, and weighing 340lbs, he''s well past his prime, but still knows how to take care of business, if taking care of business means hitting things hard.</p><p>Early on Floor 1, Fat Tony carries a tire iron that he brought with him into the Dungeon.</p><table><tbody><tr><th>Floor</th><td>1</td></tr></tbody></table><hr><p><em>Source: Community submission — DeaDPaN79. From <a href="https://pointmongo.com/browse/npcs/fat-tony-tonyv-crawler-449-478-the-track-suit-mafia">Point Mongo</a>.</em></p>'
+  mobTier: ''
+  level: 1
+  size: Medium (4)
+  creatureType: Human
+  move: '20'
+  hbSlotsOverride: 10
+  hb:
+    value: 10
+    max: 10
+  dr: 1
+  stats:
+    str:
+      value: 5
+    dex:
+      value: 2
+    con:
+      value: 6
+    int:
+      value: 2
+    cha:
+      value: 2
+items:
+  - _id: 6F6zHg1axPWTnuCY
+    _key: '!actors.items!OmHHPuxYCn1Ed61J.6F6zHg1axPWTnuCY'
+    name: Tire Iron
+    type: mobAttack
+    img: icons/svg/sword.svg
+    sort: 1000
+    system:
+      toHit: 12+F
+      damage: 1d4+2
+      damageType: bludgeoning
+      range: 5ft
+      isArea: false
+      splash: false
+      armorPiercing: false
+      targetEffects: []
+      description: ''
+prototypeToken:
+  name: 'Fat Tony - TonyV Crawler #449,478 - The Track Suit Mafia'
+  actorLink: false
+flags:
+  point-mongo:
+    id: 2284
+    category: npcs
+    slug: fat-tony-tonyv-crawler-449-478-the-track-suit-mafia
+    url: https://pointmongo.com/browse/npcs/fat-tony-tonyv-crawler-449-478-the-track-suit-mafia
+    source: Community submission — DeaDPaN79
+    tags: []
+    updatedAt: '2027-01-02T06:33:08.8630145Z'
+    needsRestat: false
+    missingFields: []

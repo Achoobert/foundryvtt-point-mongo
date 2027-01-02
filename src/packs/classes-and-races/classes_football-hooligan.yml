@@ -1,0 +1,23 @@
+_id: kZpy0dOYQU79mNnA
+_key: '!items!kZpy0dOYQU79mNnA'
+name: Football Hooligan
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Barbarian class of chanting, drinking, pitch-invading fanatics who fight harder drunk, hit harder on the move, and bring their bad dogs along.</em></p><p>OI! OI! OI! The Football Hooligan is the most dreaded thing a casual fan, or a 9-to-5 post-work alcoholic, can ever imagine facing. These belligerent, loud, obnoxious ruiners of sports bars and sports stadiums are known well for their speed, their drinking, their chanting, and these ones in particular bring their dogs along, who are just as bad. They own the rare, dreaded bad dogs. These sufferers of fanaticism are as interested in sports athleticism as they are in fights, and if you don''t support Manchester United, then fuck you.</p><table><tbody><tr><th>Prerequisites</th><td>Suffered the Buzzed or Shit-Faced Debuff. Be bonded to a pet.</td></tr><tr><th>Bonus box</th><td>Silver Earth Lootbox</td></tr><tr><th>Build points</th><td>30</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+10 Constitution</li><li>-2 Intelligence</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+2 Improvised Weapons</li><li>+2 to a Hand-to-Hand Damage Effect of your choice</li><li>+1 Taunt</li></ul><p><strong>Benefits</strong></p><ul><li>Mascot benefit: If a pet deals damage to an enemy, everyone in the party gains a 1% bonus to Dexterity or Constitution. This effect can stack up to 5% each, and lasts for the length of combat. If the pet kills a mob then the bonuses last for 2 hours. <em>(major)</em></li><li>Guinness: Double STR while suffering an intoxication debuff. <em>(extreme)</em></li><li>Moving Riot: Double your Stat Mod bonus to damage while moving. <em>(major)</em></li><li>Group Chant: The Football Hooligan grants all party members and pets your choice of the Rooted in Place and Fightin'' Mad (as Good Sleep, does not stack) Buffs as long as each round they spend an Action chanting. <em>(extreme)</em></li></ul><p><strong>Detriments</strong></p><ul><li>Drunken Brawler: All uses of standard weapons (hand-to-hand, improvised, and spells not included) are at disadvantage. <em>(2 pt)</em></li><li>Banned to Club Vanquisher members. <em>(1 pt)</em></li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/classes/football-hooligan">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Barbarian
+  prerequisites: Suffered the Buzzed or Shit-Faced Debuff. Be bonded to a pet.
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2267
+    category: classes
+    slug: football-hooligan
+    url: https://pointmongo.com/browse/classes/football-hooligan
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.3800387Z'
+    needsRestat: false
+    missingFields: []

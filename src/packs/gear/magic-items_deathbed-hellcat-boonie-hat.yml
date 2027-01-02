@@ -1,0 +1,19 @@
+_id: TMzSE3yuqvQmUOrQ
+_key: '!items!TMzSE3yuqvQmUOrQ'
+name: Deathbed Hellcat Boonie Hat
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A sniper''s boonie hat that lets you zoom in on anything in sight, inspect targets a mile out, and doubles the range of every spell you cast.</em></p><p>This wide-brimmed boonie hat, made famous by Army and Marine snipers and, of course, millions of beer-swilling armchair warhawks at tailgates, is the signature of the Deathbed Hellcat. This hat gives the user access to the Forward Observer status.</p><p>Forward Observer allows you to enhance your vision to ''zoom in'' on anything in your line of sight, to the point of reading a book over someone''s shoulder from a half-mile away. This allows you to inspect a target from up to a mile away, and to target them for attack from up to nearly a mile and a half.</p><p>Forward Observer also grants the user a doubling of their maximum range on all spells. This is on top of any other multiplier, so for example, if an effect already quadruples range, this now octuples it in total.</p><table><tbody><tr><th>Slot</th><td>Head</td></tr><tr><th>Type</th><td>Hat</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>x2 Spell Range</li><li>Allows target inspection from a mile away and allows targeting from 1.5 miles.</li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/magic-items/deathbed-hellcat-boonie-hat">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2282
+    category: magic-items
+    slug: deathbed-hellcat-boonie-hat
+    url: https://pointmongo.com/browse/magic-items/deathbed-hellcat-boonie-hat
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.510826Z'
+    needsRestat: false
+    missingFields: []

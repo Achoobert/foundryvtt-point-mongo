@@ -1,0 +1,23 @@
+_id: A95SD4jUlIz1Nff9
+_key: '!journal!A95SD4jUlIz1Nff9'
+name: Just Like the Pioneers
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: L0hjupGCYfYFkTiu
+    _key: '!journal.pages!A95SD4jUlIz1Nff9.L0hjupGCYfYFkTiu'
+    name: Just Like the Pioneers
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you enter the dungeon from the wilderness of the surface.</em></p><p>Triggered when you enter the dungeon from the wilderness of the surface.</p><p>Reward: Bronze Adventurer''s Box</p><hr><p><em>Source: Community submission — SuperBob. From <a href="https://pointmongo.com/browse/achievements/just-like-the-pioneers">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2273
+    category: achievements
+    slug: just-like-the-pioneers
+    url: https://pointmongo.com/browse/achievements/just-like-the-pioneers
+    source: Community submission — SuperBob
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4745515Z'
+    needsRestat: false
+    missingFields: []

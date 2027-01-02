@@ -1,0 +1,23 @@
+_id: lW3wGnIx5htzZ6VL
+_key: '!journal!lW3wGnIx5htzZ6VL'
+name: Spell Sniper!
+folder: HmScHxfPtiEITZ4L
+pages:
+  - _id: f9F6b6xntMkIaHYQ
+    _key: '!journal.pages!lW3wGnIx5htzZ6VL.f9F6b6xntMkIaHYQ'
+    name: Spell Sniper!
+    type: text
+    text:
+      format: 1
+      content: '<p><em>Triggered when you kill an opponent with a spell before they can take a single action or even move.</em></p><p>BOOM! HEADSHOT!</p><p>You have killed an opponent with a spell before they were able to take a single action, or so much as move. Absolutely devastating! This is the kind of shit that makes the viewers across the universe pant with excitement. It makes highlight reels. It would''ve been clipped on Twitch, and maybe been in a YouTube video with an obnoxious meme as we watched them be vaporized. You should be proud! We should be disgusted. But we aren''t.</p><p>REWARD: You have received a Silver Assassin''s Box!</p><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/achievements/spell-sniper">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2274
+    category: achievements
+    slug: spell-sniper
+    url: https://pointmongo.com/browse/achievements/spell-sniper
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4756208Z'
+    needsRestat: false
+    missingFields: []

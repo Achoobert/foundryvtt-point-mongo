@@ -1,0 +1,19 @@
+_id: ZeoUDVOu14A6tz5D
+_key: '!items!ZeoUDVOu14A6tz5D'
+name: Deathbed Hellcat Ghillie Suit
+type: item
+img: icons/svg/item-bag.svg
+folder: IAic1C8xuCprLJVv
+system:
+  description: '<p><em>A shaggy color-changing ghillie suit that makes you nearly impossible to see or hear, and absolutely ridiculous once someone finally does.</em></p><p>Composed of long, shredded bits of color-changing fabric that blend into the background, it is a full suit that allows its user to completely disappear with ease, even when they are not invisible. This suit grants the user Blend into the Background and Cone of Silence, which so long as you wear it, make you practically gone from sight and hearing. Imagine how great it''d be if you were invisible on top of that! Especially because once someone does see you, you look absolutely ridiculous in this.</p><table><tbody><tr><th>Slot</th><td>Torso</td></tr><tr><th>Type</th><td>Jacket</td></tr><tr><th>Tier</th><td>Gold</td></tr></tbody></table><p><strong>Effects</strong></p><ul><li>Blend into the Background: You do not see them, and those actively trying to see the wearer have Disadvantage to notice them, so long as they move no more than their Step speed in distance each round.</li><li>Cone of Silence: You do not hear them, and those actively trying to hear them have Disadvantage to notice them, so long as they make an effort to be quiet.</li></ul><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/magic-items/deathbed-hellcat-ghillie-suit">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2283
+    category: magic-items
+    slug: deathbed-hellcat-ghillie-suit
+    url: https://pointmongo.com/browse/magic-items/deathbed-hellcat-ghillie-suit
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.5118555Z'
+    needsRestat: false
+    missingFields: []

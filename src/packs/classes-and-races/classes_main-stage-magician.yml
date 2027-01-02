@@ -1,0 +1,24 @@
+_id: ZZWqWQT6LbjBUJ0i
+_key: '!items!ZZWqWQT6LbjBUJ0i'
+name: Main Stage Magician
+type: class
+img: icons/svg/combat.svg
+folder: vdVnXkhQ0bcs7QUZ
+system:
+  description: '<p><em>A Mage/Bard class for stage illusionists with deft hands, a glib tongue and plenty of flair, at their best in front of a crowd.</em></p><p>Dai Vernon, Harry Houdini, David Copperfield. Your culture is full of men and women skilled at sleight of hand who have convinced you idiots that magic is real.</p><p>It''s not.</p><p>But you can keep on pretending. This class gives you what you need to be on-par with some of your planet''s greatest illusionists: deft hands, a glib tongue, and flair.</p><p>Trick your friends. Trick your enemies. Trick the fans. The universe is your stage.</p><table><tbody><tr><th>Prerequisites</th><td>Sleight of Hand skill rank 3+</td></tr></tbody></table><p><strong>Stat bonuses</strong></p><ul><li>+4 dexterity</li><li>+3 intelligence</li><li>+3 charisma</li></ul><p><strong>Skill bonuses</strong></p><ul><li>+3 Sleight of hand skill</li><li>+3 Grand Illusion spell</li><li>+3 perform skill</li><li>+3 deception skill</li></ul><p><strong>Benefits</strong></p><ul><li>double stat mod on the first deception, sleight of hand, or performance check you perform in front of a crowd of 10 or more each scene <em>(minor)</em></li></ul><p><strong>Detriments</strong></p><ul><li>disadvantage to all charisma based checks against anyone you have failed a sleight of hand or deception check against until end of floor <em>(1 pt)</em></li><li>-1 to advancement checks for str and con based skills <em>(2 pt)</em></li><li>may only use daggers, one handed swords, and small thrown weapons <em>(2 pt)</em></li></ul><hr><p><em>Source: Community submission — Blankgood. From <a href="https://pointmongo.com/browse/classes/main-stage-magician">Point Mongo</a>.</em></p>'
+  classTypes:
+    - Mage
+    - Bard
+  prerequisites: Sleight of Hand skill rank 3+
+  isEarthBased: true
+flags:
+  point-mongo:
+    id: 2268
+    category: classes
+    slug: main-stage-magician
+    url: https://pointmongo.com/browse/classes/main-stage-magician
+    source: Community submission — Blankgood
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.3810894Z'
+    needsRestat: false
+    missingFields: []

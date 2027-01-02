@@ -1,0 +1,23 @@
+_id: 4uSXlNbpMPnLBp4w
+_key: '!journal!4uSXlNbpMPnLBp4w'
+name: Immortalized Status Condition
+folder: th0EqN4kb6te4jni
+pages:
+  - _id: Ec574gfyXwZq5ctw
+    _key: '!journal.pages!4uSXlNbpMPnLBp4w.Ec574gfyXwZq5ctw'
+    name: Immortalized Status Condition
+    type: text
+    text:
+      format: 1
+      content: '<p><em>A vampire''s status that weakens you in sunlight, does nothing in shade, and makes you stronger and faster-healing under the moon.</em></p><p>Creatures affected - or recently cured - of Vampirism suffer (or benefit!) from the Immortalized status. This is a pretty great effect! But like many great things, it also sucks.</p><p>When exposed to direct sunlight, the creature suffers from Immortalized as a Debuff. The effects are:</p><p>Strength reduced by 50%.</p><p>Mana reduced by 50%.</p><p>Unable to heal.</p><p>When the creature is not directly exposed to anything - in shadows, under an overcast cloud cover, or inside, Immortalized is a neutral status with no effect.</p><p>When exposed to direct moonlight, the creature benefits from Immortalized as a Buff. The effects are:</p><p>+50% Strength.</p><p>+50% Mana.</p><p>+5 ranks of Regeneration.</p><hr><p><em>Source: Community submission — Asher. From <a href="https://pointmongo.com/browse/buffs-debuffs/immortalized-status-condition">Point Mongo</a>.</em></p>'
+flags:
+  point-mongo:
+    id: 2279
+    category: buffs-debuffs
+    slug: immortalized-status-condition
+    url: https://pointmongo.com/browse/buffs-debuffs/immortalized-status-condition
+    source: Community submission — Asher
+    tags: []
+    updatedAt: '2027-01-02T05:32:35.4979268Z'
+    needsRestat: false
+    missingFields: []
